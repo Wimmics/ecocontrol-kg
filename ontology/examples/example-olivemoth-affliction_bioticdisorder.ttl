@@ -29,7 +29,7 @@ ecd:BioticDisorder_PraysOleae_OleaEuropaea a eco:BioticDisorder ;
     eco:disease ecd:OliveMoth_Disease ;
     eco:hostPlant ecd:OleaEuropaea .
 
-ecd:Afflication_PraysOleae_OleaEuropaea a eco:Afflication ;
+ecd:Affliction_PraysOleae_OleaEuropaea a eco:Affliction ;
     rdfs:label "The olive moth disease affects the olive tree", "La teigne de l'olivier affecte l'olivier"@fr ;
     eco:disorder ecd:OliveMoth_Disease ;
     eco:affects ecd:OleaEuropaea ;

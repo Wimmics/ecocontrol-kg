@@ -188,7 +188,7 @@ eco:sign a owl:ObjectProperty ;
     rdfs:domain eco:Manifestation ;
     rdfs:range eco:Symptom .
 
-eco:hasDiagnosis a owl:ObjectProperty ;
+eco:diagnosis a owl:ObjectProperty ;
     rdfs:label "has diagnosis" ;
     rdfs:comment "A disorder or disease diagnosed for the manifestation of a symptom." ;
     rdfs:domain eco:Manifestation ;

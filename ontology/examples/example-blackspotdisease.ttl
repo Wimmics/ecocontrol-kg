@@ -3,7 +3,7 @@
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 
 @prefix eco: <http://ns.inria.fr/ecocontrol/ontology/> .
-@prefix ecd: <http://ns.inria.fr/ecocontrol/data> .
+@prefix ecd: <http://ns.inria.fr/ecocontrol/data/> .
 
 ecd:black_spot_affection a eco:Affliction ;
     eco:disorder ecd:BlackSpotDisease ; # CABI ?
@@ -13,7 +13,7 @@ ecd:black_spot_affection a eco:Affliction ;
 
 ecd:black_spot_manifestation a eco:Manifestation ;
     eco:sign ecd:BlackSpotSymptom ;
-    eco:hasDiagnosis ecd:BlackSpotDisease ;
+    eco:diagnosis ecd:BlackSpotDisease ;
     eco:affects ecd:RoseLeaf ;
     eco:affects ecd:RosierVegetativeGrowth .
 

@@ -45,7 +45,7 @@ ecd:Symptom_LeafFeeding a eco:Symptom ;
 ecd:Manifestation_LeafFeeding a eco:Manifestation ;
     rdfs:label "olive moth leaf-feeding" ;
     eco:sign ecd:Symptom_LeafFeeding ;
-    eco:hasDiagnosis ecd:OliveMoth_Disease ;
+    eco:diagnosis ecd:OliveMoth_Disease ;
     eco:affects ecd:OliveLeaf .
 
 ecd:Symptom_FlowerFeeding a eco:Symptom ;
@@ -55,7 +55,7 @@ ecd:Symptom_FlowerFeeding a eco:Symptom ;
 ecd:Manifestation_FlowerFeeding a eco:Manifestation ;
     rdfs:label "olive moth flower-feeding" ;
     eco:sign ecd:Symptom_FlowerFeeding ;
-    eco:hasDiagnosis ecd:OliveMoth_Disease ;
+    eco:diagnosis ecd:OliveMoth_Disease ;
     eco:affects ecd:OliveFlower, ecd:OliveBud .
 
 ecd:Symptom_FruitFeeding a eco:Symptom ;
@@ -65,5 +65,5 @@ ecd:Symptom_FruitFeeding a eco:Symptom ;
 ecd:Manifestation_FruitFeeding a eco:Manifestation ;
     rdfs:label "olive moth fruit-feeding" ;
     eco:sign ecd:Symptom_FruitFeeding ;
-    eco:hasDiagnosis ecd:OliveMoth_Disease ;
+    eco:diagnosis ecd:OliveMoth_Disease ;
     eco:affects ecd:OliveFruit .

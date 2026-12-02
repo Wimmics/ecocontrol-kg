@@ -85,7 +85,7 @@ ecd:BioticDisorder_PraysOleae_OleaEuropaea a eco:BioticDisorder ;
     eco:disease ecd:OliveMoth_Disease ;
     eco:hostPlant ecd:OleaEuropaea .
 
-ecd:Afflication_PraysOleae_OleaEuropaea a eco:Afflication ;
+ecd:Affliction_PraysOleae_OleaEuropaea a eco:Affliction ;
     rdfs:label "The olive moth disease affects the olive tree", "La teigne de l'olivier affecte l'olivier"@fr ;
     eco:disorder ecd:OliveMoth_Disease ;
     eco:affects ecd:OleaEuropaea ;
@@ -100,7 +100,7 @@ ecd:Symptom_LeafFeeding a eco:Symptom ;
 ecd:Manifestation_LeafFeeding a eco:Manifestation ;
     rdfs:label "olive moth leaf-feeding" ;
     eco:sign ecd:Symptom_LeafFeeding ;
-    eco:hasDiagnosis ecd:OliveMoth_Disease ;
+    eco:diagnosis ecd:OliveMoth_Disease ;
     eco:affects ecd:OliveLeaf .
 
 ecd:Symptom_FlowerFeeding a eco:Symptom ;
@@ -110,7 +110,7 @@ ecd:Symptom_FlowerFeeding a eco:Symptom ;
 ecd:Manifestation_FlowerFeeding a eco:Manifestation ;
     rdfs:label "olive moth flower-feeding" ;
     eco:sign ecd:Symptom_FlowerFeeding ;
-    eco:hasDiagnosis ecd:OliveMoth_Disease ;
+    eco:diagnosis ecd:OliveMoth_Disease ;
     eco:affects ecd:OliveFlower, ecd:OliveBud .
 
 ecd:Symptom_FruitFeeding a eco:Symptom ;
@@ -120,7 +120,7 @@ ecd:Symptom_FruitFeeding a eco:Symptom ;
 ecd:Manifestation_FruitFeeding a eco:Manifestation ;
     rdfs:label "olive moth fruit-feeding" ;
     eco:sign ecd:Symptom_FruitFeeding ;
-    eco:hasDiagnosis ecd:OliveMoth_Disease ;
+    eco:diagnosis ecd:OliveMoth_Disease ;
     eco:affects ecd:OliveFruit .
 
 # --- Attack of the olive moth on the olive tree (3 steps)
