@@ -57,16 +57,22 @@ ecd:Attacks_Caterpillar_OliveBud a eco:Attacks ;
     rdfs:label "In April, the caterpillars of Prays oleae gnaw the olive buds" ;
     eco:pest ecd:PraysOleae_Caterpillar ;
     eco:hostPlant ecd:OliveBud ;
-    eco:periodicity [ a eco:Periodicity ; rdfs:label "April" ] .
+    eco:periodicity ecd:april .
+
+ecd:april a eco:Periodicity ; rdfs:label "April" .
 
 ecd:Attacks_Caterpillar_OliveFlower a eco:Attacks ;
     rdfs:label "In May, the caterpillars of Prays oleae nibble the olive flowers" ;
     eco:pest ecd:PraysOleae_Caterpillar ;
     eco:hostPlant ecd:OliveFlower ;
-    eco:periodicity [ a eco:Periodicity ; rdfs:label "May" ] .
+    eco:periodicity ecd:may .
+
+ecd:may a eco:Periodicity ; rdfs:label "May" .
 
 ecd:Attacks_Adult_OliveFruit a eco:Attacks ;
     rdfs:label "In July, the adult moth of Prays oleae lays its eggs in the olive fruits" ;
     eco:pest ecd:PraysOleae_Adult ;
     eco:hostPlant ecd:OliveFruit ;
-    eco:periodicity [ a eco:Periodicity ; rdfs:label "July" ] .
+    eco:periodicity ecd:july .
+
+ecd:july a eco:Periodicity ; rdfs:label "July" .
