@@ -164,7 +164,7 @@ eco:AbioticFactor a owl:Class ;
 
 eco:Periodicity a owl:Class ;
     rdfs:label "time periodicity" ;
-    rdfs:comment "A period of time, e.g. a seasonal, a month of the year, or other type of repetition." .
+    rdfs:comment "Broad term denoting a period of time, e.g. a season, a month of the year, or other type of repetition, but also a refuge function like overwintering, aestivation, diapause." .
 
 # -----------------------------------------------------------
 # --- Object Properties
