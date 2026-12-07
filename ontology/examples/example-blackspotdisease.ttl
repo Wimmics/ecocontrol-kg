@@ -6,7 +6,7 @@
 @prefix ecd: <http://ns.inria.fr/ecocontrol/data/> .
 
 ecd:black_spot_affection a eco:Affliction ;
-    eco:disorder ecd:BlackSpotDisease ; # CABI ?
+    eco:condition ecd:BlackSpotDisease ; # CABI ?
     eco:affects ecd:Rosier ; # NCBI ?
     eco:affects ecd:RoseLeaf ;
     eco:hasLethality "0.3"^^xsd:decimal .

@@ -98,7 +98,7 @@
       213,
       543
     ],
-    "http://ns.inria.fr/ecocontrol/data/Symptom_LeafFeeding": [
+    "http://ns.inria.fr/ecocontrol/data/Damage_LeafFeeding": [
       641,
       256
     ],
@@ -106,11 +106,11 @@
       112,
       -46
     ],
-    "http://ns.inria.fr/ecocontrol/data/Symptom_FlowerFeeding": [
+    "http://ns.inria.fr/ecocontrol/data/Damage_FlowerFeeding": [
       204,
       260
     ],
-    "http://ns.inria.fr/ecocontrol/ontology/Symptom": [
+    "http://ns.inria.fr/ecocontrol/ontology/Damage": [
       159,
       370
     ],
@@ -118,7 +118,7 @@
       347,
       377
     ],
-    "http://ns.inria.fr/ecocontrol/data/Symptom_FruitFeeding": [
+    "http://ns.inria.fr/ecocontrol/data/Damage_FruitFeeding": [
       448,
       260
     ],
@@ -170,7 +170,7 @@
         213,
         543
       ],
-      "http://ns.inria.fr/ecocontrol/data/Symptom_LeafFeeding": [
+      "http://ns.inria.fr/ecocontrol/data/Damage_LeafFeeding": [
         641,
         256
       ],
@@ -178,11 +178,11 @@
         112,
         -46
       ],
-      "http://ns.inria.fr/ecocontrol/data/Symptom_FlowerFeeding": [
+      "http://ns.inria.fr/ecocontrol/data/Damage_FlowerFeeding": [
         204,
         260
       ],
-      "http://ns.inria.fr/ecocontrol/ontology/Symptom": [
+      "http://ns.inria.fr/ecocontrol/ontology/Damage": [
         159,
         370
       ],
@@ -190,7 +190,7 @@
         347,
         377
       ],
-      "http://ns.inria.fr/ecocontrol/data/Symptom_FruitFeeding": [
+      "http://ns.inria.fr/ecocontrol/data/Damage_FruitFeeding": [
         448,
         260
       ],

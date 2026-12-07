@@ -8,27 +8,27 @@
 eco: a owl:Ontology .
 
 # -----------------------------------------------------------
-# --- Relations between plants, disorders and symptoms
+# --- Relations between plants, conditions and alterations
 # -----------------------------------------------------------
 
 eco:Affliction a owl:Class ;
     rdfs:label "affliction" ;
-    rdfs:comment "An affliction is the result of a disorder or disease that affects a plant (or a plant part, possibly at a development stage) and eventually kills it or not." ;
+    rdfs:comment "An affliction is the result of an unhealthy condition (disease, disorder, or non-pathological condition) that affects a plant (or a plant part, possibly at a development stage) and eventually kills it or not." ;
     skos:example "Septoriosis affects soft wheat.", "Rose leaf affected by black spot disease.", "Brown spot is a harmful disease caused by Alternaria alternata, a pathogenic fungus. It is moderately infectious but not lethal for potato (Solanum tuberosum)." .
 
 eco:Manifestation a owl:Class ;
     rdfs:label "manifestation" ;
-    rdfs:comment "A symptom is the manifestation of a disorder or disease for a particular plant (or a plant part, possibly at a development stage)." ;
+    rdfs:comment "A plant alteration (symptom or damage) is the manifestation of a condition for a particular plant (or a plant part, possibly at a development stage). A symptom is the manifestation of a disease or disorder, whereas a damage is the manifestation of an unhealthy state that is not necessarily pathological." ;
     skos:example "Symptoms manifest as the appearance of punctiform spots visible on both sides of the orange tree leaf.", "Leaf chlorosis affects the leaf of the grapevine." .
 
-eco:BioticDisorder a owl:Class ;
-    rdfs:label "biotic disorder" ;
-    rdfs:comment "An animal or a microbe (possibly at a development stage) causes a disease for a host plant (or a plant part, possibly at a development stage). Constraint: either the disease or the plant must be explicitly known (both cannot be anonymous at the same time)." ;
+eco:BioticCondition a owl:Class ;
+    rdfs:label "biotic condition" ;
+    rdfs:comment "An organism (possibly at a development stage) causes a condition for a host plant (or a plant part, possibly at a development stage). The condition may be a disease or a simple damage. Constraint: either the condition or the plant must be explicitly known (both cannot be anonymous at the same time)." ;
     skos:example "Xylella fastidiosa causes Pierce's disease of the grapevine.", "The citrus mite causes acoriosis of the lemon tree." .
 
-eco:AbioticDisorder a owl:Class ;
-    rdfs:label "abiotic disorder" ;
-    rdfs:comment "An abiotic factor causes a disorder for a plant (or a plant part, possibly at a development stage)." ;
+eco:AbioticCondition a owl:Class ;
+    rdfs:label "abiotic condition" ;
+    rdfs:comment "An abiotic factor causes a condition for a plant (or a plant part, possibly at a development stage). The condition may be a disorder or a simple damage." ;
     skos:example "The leaves burned/dried because of frost.", "The plants are affected by leaf chlorosis, it is due to lack of sunlight." .
 
 # -----------------------------------------------------------
@@ -123,14 +123,33 @@ eco:IsAlternativeHostPlantOf a owl:Class ;
 # --- Parameter classes
 # -----------------------------------------------------------
 
-eco:Disorder a owl:Class ;
-    rdfs:label "disorder" ;
-    rdfs:comment "Pathological state resulting from a biotic cause (disease) or an abiotic or physiological cause (nutritional disorder, drought)." .
+eco:Condition a owl:Class ;
+    rdfs:label "condition" ;
+    rdfs:comment "State of a plant (or a plant part, possibly at a development stage) that deviates from the healthy state. It may be a disease or a disorder, but may also be a simple local damage." .
 
 eco:Disease a owl:Class ;
-    rdfs:subClassOf eco:Disorder ;
+    rdfs:subClassOf eco:Condition ;
     rdfs:label "disease" ;
     rdfs:comment "Pathological state resulting from a biotic cause." .
+
+eco:Disorder a owl:Class ;
+    rdfs:subClassOf eco:Condition ;
+    rdfs:label "disorder" ;
+    rdfs:comment "Pathological state resulting from an abiotic or physiological cause." .
+
+eco:PlantAlteration a owl:Class ;
+    rdfs:label "plant alteration" ;
+    rdfs:comment "A plant alteration is either a symptom, i.e. the observable manifestation of a disease or disorder, or a damage, i.e. an alteration that does not necessarily lead to a pathological state." .
+
+eco:Symptom a owl:Class ;
+    rdfs:subClassOf eco:PlantAlteration ;
+    rdfs:label "symptom" ;
+    rdfs:comment "Observable manifestation of a disease or a disorder." .
+
+eco:Damage a owl:Class ;
+    rdfs:subClassOf eco:PlantAlteration ;
+    rdfs:label "damage" ;
+    rdfs:comment "Alteration resulting from an attack (e.g. a lesion, a blister) or an abiotic factor, but that does not lead to a pathological state." .
 
 eco:Taxon a owl:Class ;
     rdfs:label "taxon" ;
@@ -154,10 +173,6 @@ eco:PlantOrPlantPart a owl:Class ;
     rdfs:label "plant or plant part" ;
     rdfs:comment "Either a plant or a part of a plant." .
 
-eco:Symptom a owl:Class ;
-    rdfs:label "symptom" ;
-    rdfs:comment "A sign of a disease or disorder." .
-
 eco:AbioticFactor a owl:Class ;
     rdfs:label "abiotic factor" ;
     rdfs:comment "A non-biological factor affecting an organism or ecosystem." .
@@ -170,11 +185,11 @@ eco:Periodicity a owl:Class ;
 # --- Object Properties
 # -----------------------------------------------------------
 
-eco:disorder a owl:ObjectProperty ;
-    rdfs:label "disorder" ;
-    rdfs:comment "A disorder resulting from an affliction or abiotic factor." ;
-    rdfs:domain [ a owl:Class ; owl:unionOf ( eco:Affliction eco:AbioticDisorder ) ] ;
-    rdfs:range eco:Disorder .
+eco:condition a owl:ObjectProperty ;
+    rdfs:label "condition" ;
+    rdfs:comment "The plant health condition involved in an affliction, caused by a biotic or abiotic factor." ;
+    rdfs:domain [ a owl:Class ; owl:unionOf ( eco:Affliction eco:BioticCondition eco:AbioticCondition ) ] ;
+    rdfs:range eco:Condition .
 
 eco:affects a owl:ObjectProperty ;
     rdfs:label "affects" ;
@@ -184,27 +199,21 @@ eco:affects a owl:ObjectProperty ;
 
 eco:sign a owl:ObjectProperty ;
     rdfs:label "sign" ;
-    rdfs:comment "A symptom associated with a disorder or disease." ;
+    rdfs:comment "A plant alteration (symptom or damage) associated with a condition." ;
     rdfs:domain eco:Manifestation ;
-    rdfs:range eco:Symptom .
+    rdfs:range eco:PlantAlteration .
 
 eco:diagnosis a owl:ObjectProperty ;
     rdfs:label "has diagnosis" ;
-    rdfs:comment "A disorder or disease diagnosed for the manifestation of a symptom." ;
+    rdfs:comment "A condition diagnosed from the manifestation of a plant alteration." ;
     rdfs:domain eco:Manifestation ;
-    rdfs:range eco:Disorder .
+    rdfs:range eco:Condition .
 
 eco:agent a owl:ObjectProperty ;
     rdfs:label "agent" ;
-    rdfs:comment "The organism causing a disease." ;
-    rdfs:domain eco:BioticDisorder ;
+    rdfs:comment "The organism (possibly at a development stage) causing a condition." ;
+    rdfs:domain eco:BioticCondition ;
     rdfs:range eco:Taxon .
-
-eco:disease a owl:ObjectProperty ;
-    rdfs:label "disease" ;
-    rdfs:comment "The disease caused by an organism to a plant." ;
-    rdfs:domain eco:BioticDisorder ;
-    rdfs:range eco:Disease .
 
 eco:host a owl:ObjectProperty ;
     rdfs:label "host" ;
@@ -217,7 +226,7 @@ eco:hostPlant a owl:ObjectProperty ;
     rdfs:comment "The plant that harbors another organism." ;
     rdfs:domain [
         a owl:Class ;
-        owl:unionOf ( eco:BioticDisorder eco:Attacks eco:IsVectorOf eco:IsHostPlantOf )
+        owl:unionOf ( eco:BioticCondition eco:Attacks eco:IsVectorOf eco:IsHostPlantOf )
     ] ;
     rdfs:range eco:PlantOrPlantPart .
 
@@ -230,14 +239,14 @@ eco:hostAnimal a owl:ObjectProperty ;
 
 eco:cause a owl:ObjectProperty ;
     rdfs:label "cause" ;
-    rdfs:comment "The abiotic factor that causes a disorder." ;
-    rdfs:domain eco:AbioticDisorder ;
+    rdfs:comment "The abiotic factor that causes a condition." ;
+    rdfs:domain eco:AbioticCondition ;
     rdfs:range eco:AbioticFactor .
 
 eco:object a owl:ObjectProperty ;
     rdfs:label "object" ;
     rdfs:comment "The plant (or a plant part) that is affected by an abiotic factor." ;
-    rdfs:domain eco:AbioticDisorder ;
+    rdfs:domain eco:AbioticCondition ;
     rdfs:range eco:PlantOrPlantPart .
 
 eco:pest a owl:ObjectProperty ;
