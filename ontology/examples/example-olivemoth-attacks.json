@@ -1,9 +1,9 @@
 {
   "ontoink_view": 1,
-  "saved": "2026-11-25T08:46:55.961Z",
+  "saved": "2026-12-07T17:03:22.800Z",
   "ontology": {
-    "fingerprint": "6nv05-32",
-    "nodes": 32,
+    "fingerprint": "3tuj25-24",
+    "nodes": 24,
     "title": ""
   },
   "level": 6,
@@ -137,6 +137,22 @@
     "http://ns.inria.fr/ecocontrol/data/OliveFruit": [
       764,
       88
+    ],
+    "http://ns.inria.fr/ecocontrol/data/april": [
+      917,
+      -182
+    ],
+    "http://ns.inria.fr/ecocontrol/ontology/Periodicity": [
+      921,
+      -258
+    ],
+    "http://ns.inria.fr/ecocontrol/data/may": [
+      827,
+      -182
+    ],
+    "http://ns.inria.fr/ecocontrol/data/july": [
+      992,
+      -177
     ]
   },
   "pinnedByLayout": {
@@ -208,6 +224,22 @@
       "http://ns.inria.fr/ecocontrol/data/OliveFruit": [
         764,
         88
+      ],
+      "http://ns.inria.fr/ecocontrol/data/april": [
+        917,
+        -182
+      ],
+      "http://ns.inria.fr/ecocontrol/ontology/Periodicity": [
+        921,
+        -258
+      ],
+      "http://ns.inria.fr/ecocontrol/data/may": [
+        827,
+        -182
+      ],
+      "http://ns.inria.fr/ecocontrol/data/july": [
+        992,
+        -177
       ]
     }
   },
@@ -216,10 +248,10 @@
   "satFolded": [],
   "manualFolds": false,
   "viewport": {
-    "zoom": 0.91202,
+    "zoom": 0.78561,
     "pan": {
-      "x": -83,
-      "y": 177
+      "x": 33,
+      "y": 165
     }
   }
 }

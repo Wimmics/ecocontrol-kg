@@ -1,9 +1,9 @@
 {
   "ontoink_view": 1,
-  "saved": "2026-11-25T10:09:33.790Z",
+  "saved": "2026-12-07T17:06:43.673Z",
   "ontology": {
-    "fingerprint": "1mep9k9-34",
-    "nodes": 34,
+    "fingerprint": "1bkoen5-22",
+    "nodes": 22,
     "title": ""
   },
   "level": 6,
@@ -137,6 +137,14 @@
     "http://ns.inria.fr/ecocontrol/data/OliveFruit": [
       604,
       378
+    ],
+    "http://ns.inria.fr/ecocontrol/ontology/Condition": [
+      147,
+      -41
+    ],
+    "http://ns.inria.fr/ecocontrol/data/OliveMoth_Condition": [
+      346,
+      -42
     ]
   },
   "pinnedByLayout": {
@@ -209,6 +217,14 @@
       "http://ns.inria.fr/ecocontrol/data/OliveFruit": [
         604,
         378
+      ],
+      "http://ns.inria.fr/ecocontrol/ontology/Condition": [
+        147,
+        -41
+      ],
+      "http://ns.inria.fr/ecocontrol/data/OliveMoth_Condition": [
+        346,
+        -42
       ]
     }
   },
@@ -219,8 +235,8 @@
   "viewport": {
     "zoom": 0.85203,
     "pan": {
-      "x": 202,
-      "y": 88
+      "x": 89,
+      "y": 103
     }
   }
 }
