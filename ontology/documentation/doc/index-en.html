@@ -17,7 +17,7 @@
 
 
 <!-- SCHEMA.ORG METADATA -->
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","url":"http://ns.inria.fr/ecocontrol/ontology/","image":"http://vowl.visualdataweb.org/webvowl/#iri=http://ns.inria.fr/ecocontrol/ontology/","name":"EcoControl-KG Ontology", "headline":"Document describing the ontology http://ns.inria.fr/ecocontrol/ontology/", "dateReleased":"2026-11-23", "version":"0.1", "license":"https://www.apache.org/licenses/LICENSE-2.0", "author":[{"@type":"Person","name":"Franck Michel"},{"@type":"Person","name":"Catherine Faron"},{"@type":"Person","name":"Claire Nedellec"},{"@type":"Person","name":"Robet Bossy"},{"@type":"Person","name":"Marine Courtin"}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","url":"http://ns.inria.fr/ecocontrol/ontology/","image":"http://vowl.visualdataweb.org/webvowl/#iri=http://ns.inria.fr/ecocontrol/ontology/","name":"EcoControl-KG Ontology", "headline":"The EcoControl-KG Ontology describes biological interactions between cultivated plants, pests and auxiliaries, together with the conditions and alterations that affect plants.", "dateReleased":"2026-12-07", "version":"0.1", "license":"https://www.apache.org/licenses/LICENSE-2.0", "author":[{"@type":"Person","name":"Franck Michel"},{"@type":"Person","name":"Catherine Faron"},{"@type":"Person","name":"Claire Nedellec"},{"@type":"Person","name":"Robet Bossy"},{"@type":"Person","name":"Marine Courtin"}]}</script>
 
 <script src="resources/jquery.js"></script> 
 <script src="resources/marked.min.js"></script> 
@@ -66,14 +66,12 @@ $(function(){
 <div class="head">
 <div style="float:right">language <a href="index-en.html"><b>en</b></a> </div>
 <h1>EcoControl-KG Ontology</h1>
-<h2>Release: 2026-11-23</h2>
+<h2>Release: 2026-12-07</h2>
 
 
 <dl>
 <dt>This version:</dt>
 <dd><a href="http://ns.inria.fr/ecocontrol/ontology/v0.1">http://ns.inria.fr/ecocontrol/ontology/v0.1</a></dd>
-<dt>Latest version:</dt>
-<dd><a href="http://ns.inria.fr/ecocontrol/ontology/">http://ns.inria.fr/ecocontrol/ontology/</a></dd>
 <dt>Revision:</dt>
 <dd>0.1</dd>
 <dt>Authors:</dt>
@@ -88,13 +86,16 @@ $(function(){
 </dd><dt>Visualization:</dt><dd><a href="webvowl/index.html#" target="_blank"><img src="https://img.shields.io/badge/Visualize_with-WebVowl-blue.svg" alt="Visualize with WebVowl" /></a></dd>
 <!-- <dt>Evaluation:</dt><dd><a href="OOPSevaluation/oopsEval.html#" target="_blank"><img src="https://img.shields.io/badge/Evaluate_with-OOPS! (OntOlogy Pitfall Scanner!)-blue.svg" alt="Evaluate with OOPS!" /></a></dd> --></dl>
 
-<hr/>
+<a href="provenance/provenance-en.html" target="_blank">Provenance of this page</a><hr/>
 </div>
 <div class="status">
 <div>
 <span>Draft</span>
 </div>
-</div><div id="toc"></div>  
+</div>     <div id="abstract"><h2>Abstract</h2><span class="markdown">
+The EcoControl-KG Ontology describes biological interactions between cultivated plants, pests and auxiliaries, together with the conditions and alterations that affect plants.</span>
+</div>
+<div id="toc"></div>  
 
 <!--OVERVIEW SECTION-->
     <div id="overview"><h2 id="overv" class="list">EcoControl-KG Ontology: Overview <span class="backlink"> back to <a href="#toc">ToC</a></span></h2>
@@ -105,8 +106,8 @@ This ontology has the following classes and properties.</span>
     xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
     class="hlist">
    <li>
-      <a href="#AbioticDisorder"
-         title="http://ns.inria.fr/ecocontrol/ontology/AbioticDisorder">abiotic disorder</a>
+      <a href="#AbioticCondition"
+         title="http://ns.inria.fr/ecocontrol/ontology/AbioticCondition">abiotic condition</a>
    </li>
    <li>
       <a href="#AbioticFactor"
@@ -120,8 +121,14 @@ This ontology has the following classes and properties.</span>
       <a href="#Attacks" title="http://ns.inria.fr/ecocontrol/ontology/Attacks">attacks</a>
    </li>
    <li>
-      <a href="#BioticDisorder"
-         title="http://ns.inria.fr/ecocontrol/ontology/BioticDisorder">biotic disorder</a>
+      <a href="#BioticCondition"
+         title="http://ns.inria.fr/ecocontrol/ontology/BioticCondition">biotic condition</a>
+   </li>
+   <li>
+      <a href="#Condition" title="http://ns.inria.fr/ecocontrol/ontology/Condition">condition</a>
+   </li>
+   <li>
+      <a href="#Damage" title="http://ns.inria.fr/ecocontrol/ontology/Damage">damage</a>
    </li>
    <li>
       <a href="#DevelopmentStage"
@@ -190,6 +197,10 @@ This ontology has the following classes and properties.</span>
          title="http://ns.inria.fr/ecocontrol/ontology/Manifestation">manifestation</a>
    </li>
    <li>
+      <a href="#PlantAlteration"
+         title="http://ns.inria.fr/ecocontrol/ontology/PlantAlteration">plant alteration</a>
+   </li>
+   <li>
       <a href="#PlantOrPlantPart"
          title="http://ns.inria.fr/ecocontrol/ontology/PlantOrPlantPart">plant or plant part</a>
    </li>
@@ -233,10 +244,7 @@ This ontology has the following classes and properties.</span>
       <a href="#commensal" title="http://ns.inria.fr/ecocontrol/ontology/commensal">commensal</a>
    </li>
    <li>
-      <a href="#disease" title="http://ns.inria.fr/ecocontrol/ontology/disease">disease</a>
-   </li>
-   <li>
-      <a href="#disorder" title="http://ns.inria.fr/ecocontrol/ontology/disorder">disorder</a>
+      <a href="#condition" title="http://ns.inria.fr/ecocontrol/ontology/condition">condition</a>
    </li>
    <li>
       <a href="#enemy" title="http://ns.inria.fr/ecocontrol/ontology/enemy">enemy</a>
@@ -245,8 +253,7 @@ This ontology has the following classes and properties.</span>
       <a href="#harbored" title="http://ns.inria.fr/ecocontrol/ontology/harbored">harbored</a>
    </li>
    <li>
-      <a href="#hasDiagnosis"
-         title="http://ns.inria.fr/ecocontrol/ontology/hasDiagnosis">has diagnosis</a>
+      <a href="#diagnosis" title="http://ns.inria.fr/ecocontrol/ontology/diagnosis">has diagnosis</a>
    </li>
    <li>
       <a href="#hasStage" title="http://ns.inria.fr/ecocontrol/ontology/hasStage">has stage</a>
@@ -334,11 +341,13 @@ This section provides details for each class and property defined by EcoControl-
 <div xmlns:widoco="https://w3id.org/widoco/vocab#" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" id="classes">
  <h3 id="classes-headline" class="list">Classes</h3>
  <ul class="hlist">
-  <li><a href="#AbioticDisorder" title="http://ns.inria.fr/ecocontrol/ontology/AbioticDisorder">abiotic disorder</a></li>
+  <li><a href="#AbioticCondition" title="http://ns.inria.fr/ecocontrol/ontology/AbioticCondition">abiotic condition</a></li>
   <li><a href="#AbioticFactor" title="http://ns.inria.fr/ecocontrol/ontology/AbioticFactor">abiotic factor</a></li>
   <li><a href="#Affliction" title="http://ns.inria.fr/ecocontrol/ontology/Affliction">affliction</a></li>
   <li><a href="#Attacks" title="http://ns.inria.fr/ecocontrol/ontology/Attacks">attacks</a></li>
-  <li><a href="#BioticDisorder" title="http://ns.inria.fr/ecocontrol/ontology/BioticDisorder">biotic disorder</a></li>
+  <li><a href="#BioticCondition" title="http://ns.inria.fr/ecocontrol/ontology/BioticCondition">biotic condition</a></li>
+  <li><a href="#Condition" title="http://ns.inria.fr/ecocontrol/ontology/Condition">condition</a></li>
+  <li><a href="#Damage" title="http://ns.inria.fr/ecocontrol/ontology/Damage">damage</a></li>
   <li><a href="#DevelopmentStage" title="http://ns.inria.fr/ecocontrol/ontology/DevelopmentStage">development stage</a></li>
   <li><a href="#Disease" title="http://ns.inria.fr/ecocontrol/ontology/Disease">disease</a></li>
   <li><a href="#Disorder" title="http://ns.inria.fr/ecocontrol/ontology/Disorder">disorder</a></li>
@@ -356,6 +365,7 @@ This section provides details for each class and property defined by EcoControl-
   <li><a href="#IsReservoirOf" title="http://ns.inria.fr/ecocontrol/ontology/IsReservoirOf">is reservoir of</a></li>
   <li><a href="#IsVectorOf" title="http://ns.inria.fr/ecocontrol/ontology/IsVectorOf">is vector of</a></li>
   <li><a href="#Manifestation" title="http://ns.inria.fr/ecocontrol/ontology/Manifestation">manifestation</a></li>
+  <li><a href="#PlantAlteration" title="http://ns.inria.fr/ecocontrol/ontology/PlantAlteration">plant alteration</a></li>
   <li><a href="#PlantOrPlantPart" title="http://ns.inria.fr/ecocontrol/ontology/PlantOrPlantPart">plant or plant part</a></li>
   <li><a href="#PlantPart" title="http://ns.inria.fr/ecocontrol/ontology/PlantPart">plant part</a></li>
   <li><a href="#PreysOn" title="http://ns.inria.fr/ecocontrol/ontology/PreysOn">preys on</a></li>
@@ -364,11 +374,11 @@ This section provides details for each class and property defined by EcoControl-
   <li><a href="#TaxonInStage" title="http://ns.inria.fr/ecocontrol/ontology/TaxonInStage">taxon in stage</a></li>
   <li><a href="#Periodicity" title="http://ns.inria.fr/ecocontrol/ontology/Periodicity">time periodicity</a></li>
  </ul>
- <div class="entity" id="AbioticDisorder">
-  <h3>abiotic disorder<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
-  <p><strong>IRI:</strong> http://ns.inria.fr/ecocontrol/ontology/AbioticDisorder</p>
+ <div class="entity" id="AbioticCondition">
+  <h3>abiotic condition<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
+  <p><strong>IRI:</strong> http://ns.inria.fr/ecocontrol/ontology/AbioticCondition</p>
   <div class="comment">
-   <span class="markdown">An abiotic factor causes a disorder for a plant (or a plant part, possibly at a development stage).</span>
+   <span class="markdown">An abiotic factor causes a condition for a plant (or a plant part, possibly at a development stage). The condition may be a disorder or a simple damage.</span>
   </div>
   <dl>
    <dt>
@@ -386,7 +396,7 @@ This section provides details for each class and property defined by EcoControl-
     is in domain of
    </dt>
    <dd>
-    <a href="#cause" title="http://ns.inria.fr/ecocontrol/ontology/cause">cause</a> <sup class="type-op" title="object property">op</sup>, <a href="#disorder" title="http://ns.inria.fr/ecocontrol/ontology/disorder">disorder</a> <sup class="type-op" title="object property">op</sup>, <a href="#object" title="http://ns.inria.fr/ecocontrol/ontology/object">object</a> <sup class="type-op" title="object property">op</sup>
+    <a href="#cause" title="http://ns.inria.fr/ecocontrol/ontology/cause">cause</a> <sup class="type-op" title="object property">op</sup>, <a href="#condition" title="http://ns.inria.fr/ecocontrol/ontology/condition">condition</a> <sup class="type-op" title="object property">op</sup>, <a href="#object" title="http://ns.inria.fr/ecocontrol/ontology/object">object</a> <sup class="type-op" title="object property">op</sup>
    </dd>
   </dl>
  </div>
@@ -409,7 +419,7 @@ This section provides details for each class and property defined by EcoControl-
   <h3>affliction<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
   <p><strong>IRI:</strong> http://ns.inria.fr/ecocontrol/ontology/Affliction</p>
   <div class="comment">
-   <span class="markdown">An affliction is the result of a disorder or disease that affects a plant (or a plant part, possibly at a development stage) and eventually kills it or not.</span>
+   <span class="markdown">An affliction is the result of an unhealthy condition (disease, disorder, or non-pathological condition) that affects a plant (or a plant part, possibly at a development stage) and eventually kills it or not.</span>
   </div>
   <dl>
    <dt>
@@ -430,7 +440,7 @@ This section provides details for each class and property defined by EcoControl-
     is in domain of
    </dt>
    <dd>
-    <a href="#affects" title="http://ns.inria.fr/ecocontrol/ontology/affects">affects</a> <sup class="type-op" title="object property">op</sup>, <a href="#disorder" title="http://ns.inria.fr/ecocontrol/ontology/disorder">disorder</a> <sup class="type-op" title="object property">op</sup>, <a href="#hasLethality" title="http://ns.inria.fr/ecocontrol/ontology/hasLethality">has lethality</a> <sup class="type-dp" title="data property">dp</sup>
+    <a href="#affects" title="http://ns.inria.fr/ecocontrol/ontology/affects">affects</a> <sup class="type-op" title="object property">op</sup>, <a href="#condition" title="http://ns.inria.fr/ecocontrol/ontology/condition">condition</a> <sup class="type-op" title="object property">op</sup>, <a href="#hasLethality" title="http://ns.inria.fr/ecocontrol/ontology/hasLethality">has lethality</a> <sup class="type-dp" title="data property">dp</sup>
    </dd>
   </dl>
  </div>
@@ -457,11 +467,11 @@ This section provides details for each class and property defined by EcoControl-
    </dd>
   </dl>
  </div>
- <div class="entity" id="BioticDisorder">
-  <h3>biotic disorder<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
-  <p><strong>IRI:</strong> http://ns.inria.fr/ecocontrol/ontology/BioticDisorder</p>
+ <div class="entity" id="BioticCondition">
+  <h3>biotic condition<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
+  <p><strong>IRI:</strong> http://ns.inria.fr/ecocontrol/ontology/BioticCondition</p>
   <div class="comment">
-   <span class="markdown">An animal or a microbe (possibly at a development stage) causes a disease for a host plant (or a plant part, possibly at a development stage). Constraint: either the disease or the plant must be explicitly known (both cannot be anonymous at the same time).</span>
+   <span class="markdown">An organism (possibly at a development stage) causes a condition for a host plant (or a plant part, possibly at a development stage). The condition may be a disease or a simple damage. Constraint: either the condition or the plant must be explicitly known (both cannot be anonymous at the same time).</span>
   </div>
   <dl>
    <dt>
@@ -479,7 +489,43 @@ This section provides details for each class and property defined by EcoControl-
     is in domain of
    </dt>
    <dd>
-    <a href="#agent" title="http://ns.inria.fr/ecocontrol/ontology/agent">agent</a> <sup class="type-op" title="object property">op</sup>, <a href="#disease" title="http://ns.inria.fr/ecocontrol/ontology/disease">disease</a> <sup class="type-op" title="object property">op</sup>, <a href="#hostPlant" title="http://ns.inria.fr/ecocontrol/ontology/hostPlant">host plant</a> <sup class="type-op" title="object property">op</sup>
+    <a href="#agent" title="http://ns.inria.fr/ecocontrol/ontology/agent">agent</a> <sup class="type-op" title="object property">op</sup>, <a href="#condition" title="http://ns.inria.fr/ecocontrol/ontology/condition">condition</a> <sup class="type-op" title="object property">op</sup>, <a href="#hostPlant" title="http://ns.inria.fr/ecocontrol/ontology/hostPlant">host plant</a> <sup class="type-op" title="object property">op</sup>
+   </dd>
+  </dl>
+ </div>
+ <div class="entity" id="Condition">
+  <h3>condition<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
+  <p><strong>IRI:</strong> http://ns.inria.fr/ecocontrol/ontology/Condition</p>
+  <div class="comment">
+   <span class="markdown">State of a plant (or a plant part, possibly at a development stage) that deviates from the healthy state. It may be a disease or a disorder, but may also be a simple local damage.</span>
+  </div>
+  <dl class="description">
+   <dt>
+    has sub-classes
+   </dt>
+   <dd>
+    <a href="#Disease" title="http://ns.inria.fr/ecocontrol/ontology/Disease">disease</a> <sup class="type-c" title="class">c</sup>, <a href="#Disorder" title="http://ns.inria.fr/ecocontrol/ontology/Disorder">disorder</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+   <dt>
+    is in range of
+   </dt>
+   <dd>
+    <a href="#condition" title="http://ns.inria.fr/ecocontrol/ontology/condition">condition</a> <sup class="type-op" title="object property">op</sup>, <a href="#diagnosis" title="http://ns.inria.fr/ecocontrol/ontology/diagnosis">has diagnosis</a> <sup class="type-op" title="object property">op</sup>
+   </dd>
+  </dl>
+ </div>
+ <div class="entity" id="Damage">
+  <h3>damage<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
+  <p><strong>IRI:</strong> http://ns.inria.fr/ecocontrol/ontology/Damage</p>
+  <div class="comment">
+   <span class="markdown">Alteration resulting from an attack (e.g. a lesion, a blister) or an abiotic factor, but that does not lead to a pathological state.</span>
+  </div>
+  <dl class="description">
+   <dt>
+    has super-classes
+   </dt>
+   <dd>
+    <a href="#PlantAlteration" title="http://ns.inria.fr/ecocontrol/ontology/PlantAlteration">plant alteration</a> <sup class="type-c" title="class">c</sup>
    </dd>
   </dl>
  </div>
@@ -509,13 +555,7 @@ This section provides details for each class and property defined by EcoControl-
     has super-classes
    </dt>
    <dd>
-    <a href="#Disorder" title="http://ns.inria.fr/ecocontrol/ontology/Disorder">disorder</a> <sup class="type-c" title="class">c</sup>
-   </dd>
-   <dt>
-    is in range of
-   </dt>
-   <dd>
-    <a href="#disease" title="http://ns.inria.fr/ecocontrol/ontology/disease">disease</a> <sup class="type-op" title="object property">op</sup>
+    <a href="#Condition" title="http://ns.inria.fr/ecocontrol/ontology/Condition">condition</a> <sup class="type-c" title="class">c</sup>
    </dd>
   </dl>
  </div>
@@ -523,20 +563,14 @@ This section provides details for each class and property defined by EcoControl-
   <h3>disorder<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
   <p><strong>IRI:</strong> http://ns.inria.fr/ecocontrol/ontology/Disorder</p>
   <div class="comment">
-   <span class="markdown">Pathological state resulting from a biotic cause (disease) or an abiotic or physiological cause (nutritional disorder, drought).</span>
+   <span class="markdown">Pathological state resulting from an abiotic or physiological cause.</span>
   </div>
   <dl class="description">
    <dt>
-    has sub-classes
+    has super-classes
    </dt>
    <dd>
-    <a href="#Disease" title="http://ns.inria.fr/ecocontrol/ontology/Disease">disease</a> <sup class="type-c" title="class">c</sup>
-   </dd>
-   <dt>
-    is in range of
-   </dt>
-   <dd>
-    <a href="#disorder" title="http://ns.inria.fr/ecocontrol/ontology/disorder">disorder</a> <sup class="type-op" title="object property">op</sup>, <a href="#hasDiagnosis" title="http://ns.inria.fr/ecocontrol/ontology/hasDiagnosis">has diagnosis</a> <sup class="type-op" title="object property">op</sup>
+    <a href="#Condition" title="http://ns.inria.fr/ecocontrol/ontology/Condition">condition</a> <sup class="type-c" title="class">c</sup>
    </dd>
   </dl>
  </div>
@@ -892,7 +926,7 @@ This section provides details for each class and property defined by EcoControl-
   <h3>manifestation<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
   <p><strong>IRI:</strong> http://ns.inria.fr/ecocontrol/ontology/Manifestation</p>
   <div class="comment">
-   <span class="markdown">A symptom is the manifestation of a disorder or disease for a particular plant (or a plant part, possibly at a development stage).</span>
+   <span class="markdown">A plant alteration (symptom or damage) is the manifestation of a condition for a particular plant (or a plant part, possibly at a development stage). A symptom is the manifestation of a disease or disorder, whereas a damage is the manifestation of an unhealthy state that is not necessarily pathological.</span>
   </div>
   <dl>
    <dt>
@@ -910,7 +944,28 @@ This section provides details for each class and property defined by EcoControl-
     is in domain of
    </dt>
    <dd>
-    <a href="#affects" title="http://ns.inria.fr/ecocontrol/ontology/affects">affects</a> <sup class="type-op" title="object property">op</sup>, <a href="#hasDiagnosis" title="http://ns.inria.fr/ecocontrol/ontology/hasDiagnosis">has diagnosis</a> <sup class="type-op" title="object property">op</sup>, <a href="#sign" title="http://ns.inria.fr/ecocontrol/ontology/sign">sign</a> <sup class="type-op" title="object property">op</sup>
+    <a href="#affects" title="http://ns.inria.fr/ecocontrol/ontology/affects">affects</a> <sup class="type-op" title="object property">op</sup>, <a href="#diagnosis" title="http://ns.inria.fr/ecocontrol/ontology/diagnosis">has diagnosis</a> <sup class="type-op" title="object property">op</sup>, <a href="#sign" title="http://ns.inria.fr/ecocontrol/ontology/sign">sign</a> <sup class="type-op" title="object property">op</sup>
+   </dd>
+  </dl>
+ </div>
+ <div class="entity" id="PlantAlteration">
+  <h3>plant alteration<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
+  <p><strong>IRI:</strong> http://ns.inria.fr/ecocontrol/ontology/PlantAlteration</p>
+  <div class="comment">
+   <span class="markdown">A plant alteration is either a symptom, i.e. the observable manifestation of a disease or disorder, or a damage, i.e. an alteration that does not necessarily lead to a pathological state.</span>
+  </div>
+  <dl class="description">
+   <dt>
+    has sub-classes
+   </dt>
+   <dd>
+    <a href="#Damage" title="http://ns.inria.fr/ecocontrol/ontology/Damage">damage</a> <sup class="type-c" title="class">c</sup>, <a href="#Symptom" title="http://ns.inria.fr/ecocontrol/ontology/Symptom">symptom</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+   <dt>
+    is in range of
+   </dt>
+   <dd>
+    <a href="#sign" title="http://ns.inria.fr/ecocontrol/ontology/sign">sign</a> <sup class="type-op" title="object property">op</sup>
    </dd>
   </dl>
  </div>
@@ -983,14 +1038,14 @@ This section provides details for each class and property defined by EcoControl-
   <h3>symptom<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
   <p><strong>IRI:</strong> http://ns.inria.fr/ecocontrol/ontology/Symptom</p>
   <div class="comment">
-   <span class="markdown">A sign of a disease or disorder.</span>
+   <span class="markdown">Observable manifestation of a disease or a disorder.</span>
   </div>
   <dl class="description">
    <dt>
-    is in range of
+    has super-classes
    </dt>
    <dd>
-    <a href="#sign" title="http://ns.inria.fr/ecocontrol/ontology/sign">sign</a> <sup class="type-op" title="object property">op</sup>
+    <a href="#PlantAlteration" title="http://ns.inria.fr/ecocontrol/ontology/PlantAlteration">plant alteration</a> <sup class="type-c" title="class">c</sup>
    </dd>
   </dl>
  </div>
@@ -1040,7 +1095,7 @@ This section provides details for each class and property defined by EcoControl-
   <h3>time periodicity<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
   <p><strong>IRI:</strong> http://ns.inria.fr/ecocontrol/ontology/Periodicity</p>
   <div class="comment">
-   <span class="markdown">A period of time, e.g. a seasonal, a month of the year, or other type of repetition.</span>
+   <span class="markdown">Broad term denoting a period of time, e.g. a season, a month of the year, or other type of repetition, but also a refuge function like overwintering, aestivation, diapause.</span>
   </div>
   <dl class="description">
    <dt>
@@ -1059,11 +1114,10 @@ This section provides details for each class and property defined by EcoControl-
   <li><a href="#beneficiary" title="http://ns.inria.fr/ecocontrol/ontology/beneficiary">beneficiary</a></li>
   <li><a href="#cause" title="http://ns.inria.fr/ecocontrol/ontology/cause">cause</a></li>
   <li><a href="#commensal" title="http://ns.inria.fr/ecocontrol/ontology/commensal">commensal</a></li>
-  <li><a href="#disease" title="http://ns.inria.fr/ecocontrol/ontology/disease">disease</a></li>
-  <li><a href="#disorder" title="http://ns.inria.fr/ecocontrol/ontology/disorder">disorder</a></li>
+  <li><a href="#condition" title="http://ns.inria.fr/ecocontrol/ontology/condition">condition</a></li>
   <li><a href="#enemy" title="http://ns.inria.fr/ecocontrol/ontology/enemy">enemy</a></li>
   <li><a href="#harbored" title="http://ns.inria.fr/ecocontrol/ontology/harbored">harbored</a></li>
-  <li><a href="#hasDiagnosis" title="http://ns.inria.fr/ecocontrol/ontology/hasDiagnosis">has diagnosis</a></li>
+  <li><a href="#diagnosis" title="http://ns.inria.fr/ecocontrol/ontology/diagnosis">has diagnosis</a></li>
   <li><a href="#hasStage" title="http://ns.inria.fr/ecocontrol/ontology/hasStage">has stage</a></li>
   <li><a href="#host" title="http://ns.inria.fr/ecocontrol/ontology/host">host</a></li>
   <li><a href="#hostAnimal" title="http://ns.inria.fr/ecocontrol/ontology/hostAnimal">host animal</a></li>
@@ -1111,7 +1165,7 @@ This section provides details for each class and property defined by EcoControl-
   <h3>agent<sup class="type-op" title="object property">op</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#objectproperties">Object Property ToC</a> </span></h3>
   <p><strong>IRI:</strong> http://ns.inria.fr/ecocontrol/ontology/agent</p>
   <div class="comment">
-   <span class="markdown">The organism causing a disease.</span>
+   <span class="markdown">The organism (possibly at a development stage) causing a condition.</span>
   </div>
   <div class="description">
    <dl>
@@ -1119,7 +1173,7 @@ This section provides details for each class and property defined by EcoControl-
      has domain
     </dt>
     <dd>
-     <a href="#BioticDisorder" title="http://ns.inria.fr/ecocontrol/ontology/BioticDisorder">biotic disorder</a> <sup class="type-c" title="class">c</sup>
+     <a href="#BioticCondition" title="http://ns.inria.fr/ecocontrol/ontology/BioticCondition">biotic condition</a> <sup class="type-c" title="class">c</sup>
     </dd>
     <dt>
      has range
@@ -1157,7 +1211,7 @@ This section provides details for each class and property defined by EcoControl-
   <h3>cause<sup class="type-op" title="object property">op</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#objectproperties">Object Property ToC</a> </span></h3>
   <p><strong>IRI:</strong> http://ns.inria.fr/ecocontrol/ontology/cause</p>
   <div class="comment">
-   <span class="markdown">The abiotic factor that causes a disorder.</span>
+   <span class="markdown">The abiotic factor that causes a condition.</span>
   </div>
   <div class="description">
    <dl>
@@ -1165,7 +1219,7 @@ This section provides details for each class and property defined by EcoControl-
      has domain
     </dt>
     <dd>
-     <a href="#AbioticDisorder" title="http://ns.inria.fr/ecocontrol/ontology/AbioticDisorder">abiotic disorder</a> <sup class="type-c" title="class">c</sup>
+     <a href="#AbioticCondition" title="http://ns.inria.fr/ecocontrol/ontology/AbioticCondition">abiotic condition</a> <sup class="type-c" title="class">c</sup>
     </dd>
     <dt>
      has range
@@ -1199,11 +1253,11 @@ This section provides details for each class and property defined by EcoControl-
    </dl>
   </div>
  </div>
- <div class="entity" id="disease">
-  <h3>disease<sup class="type-op" title="object property">op</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#objectproperties">Object Property ToC</a> </span></h3>
-  <p><strong>IRI:</strong> http://ns.inria.fr/ecocontrol/ontology/disease</p>
+ <div class="entity" id="condition">
+  <h3>condition<sup class="type-op" title="object property">op</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#objectproperties">Object Property ToC</a> </span></h3>
+  <p><strong>IRI:</strong> http://ns.inria.fr/ecocontrol/ontology/condition</p>
   <div class="comment">
-   <span class="markdown">The disease caused by an organism to a plant.</span>
+   <span class="markdown">The plant health condition involved in an affliction, caused by a biotic or abiotic factor.</span>
   </div>
   <div class="description">
    <dl>
@@ -1211,36 +1265,13 @@ This section provides details for each class and property defined by EcoControl-
      has domain
     </dt>
     <dd>
-     <a href="#BioticDisorder" title="http://ns.inria.fr/ecocontrol/ontology/BioticDisorder">biotic disorder</a> <sup class="type-c" title="class">c</sup>
+     <a href="#AbioticCondition" title="http://ns.inria.fr/ecocontrol/ontology/AbioticCondition">abiotic condition</a> <sup class="type-c" title="class">c</sup> <span class="logic">or</span> <a href="#Affliction" title="http://ns.inria.fr/ecocontrol/ontology/Affliction">affliction</a> <sup class="type-c" title="class">c</sup> <span class="logic">or</span> <a href="#BioticCondition" title="http://ns.inria.fr/ecocontrol/ontology/BioticCondition">biotic condition</a> <sup class="type-c" title="class">c</sup>
     </dd>
     <dt>
      has range
     </dt>
     <dd>
-     <a href="#Disease" title="http://ns.inria.fr/ecocontrol/ontology/Disease">disease</a> <sup class="type-c" title="class">c</sup>
-    </dd>
-   </dl>
-  </div>
- </div>
- <div class="entity" id="disorder">
-  <h3>disorder<sup class="type-op" title="object property">op</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#objectproperties">Object Property ToC</a> </span></h3>
-  <p><strong>IRI:</strong> http://ns.inria.fr/ecocontrol/ontology/disorder</p>
-  <div class="comment">
-   <span class="markdown">A disorder resulting from an affliction or abiotic factor.</span>
-  </div>
-  <div class="description">
-   <dl>
-    <dt>
-     has domain
-    </dt>
-    <dd>
-     <a href="#AbioticDisorder" title="http://ns.inria.fr/ecocontrol/ontology/AbioticDisorder">abiotic disorder</a> <sup class="type-c" title="class">c</sup> <span class="logic">or</span> <a href="#Affliction" title="http://ns.inria.fr/ecocontrol/ontology/Affliction">affliction</a> <sup class="type-c" title="class">c</sup>
-    </dd>
-    <dt>
-     has range
-    </dt>
-    <dd>
-     <a href="#Disorder" title="http://ns.inria.fr/ecocontrol/ontology/Disorder">disorder</a> <sup class="type-c" title="class">c</sup>
+     <a href="#Condition" title="http://ns.inria.fr/ecocontrol/ontology/Condition">condition</a> <sup class="type-c" title="class">c</sup>
     </dd>
    </dl>
   </div>
@@ -1288,11 +1319,11 @@ This section provides details for each class and property defined by EcoControl-
    </dl>
   </div>
  </div>
- <div class="entity" id="hasDiagnosis">
+ <div class="entity" id="diagnosis">
   <h3>has diagnosis<sup class="type-op" title="object property">op</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#objectproperties">Object Property ToC</a> </span></h3>
-  <p><strong>IRI:</strong> http://ns.inria.fr/ecocontrol/ontology/hasDiagnosis</p>
+  <p><strong>IRI:</strong> http://ns.inria.fr/ecocontrol/ontology/diagnosis</p>
   <div class="comment">
-   <span class="markdown">A disorder or disease diagnosed for the manifestation of a symptom.</span>
+   <span class="markdown">A condition diagnosed from the manifestation of a plant alteration.</span>
   </div>
   <div class="description">
    <dl>
@@ -1306,7 +1337,7 @@ This section provides details for each class and property defined by EcoControl-
      has range
     </dt>
     <dd>
-     <a href="#Disorder" title="http://ns.inria.fr/ecocontrol/ontology/Disorder">disorder</a> <sup class="type-c" title="class">c</sup>
+     <a href="#Condition" title="http://ns.inria.fr/ecocontrol/ontology/Condition">condition</a> <sup class="type-c" title="class">c</sup>
     </dd>
    </dl>
   </div>
@@ -1404,7 +1435,7 @@ This section provides details for each class and property defined by EcoControl-
      has domain
     </dt>
     <dd>
-     <a href="#Attacks" title="http://ns.inria.fr/ecocontrol/ontology/Attacks">attacks</a> <sup class="type-c" title="class">c</sup> <span class="logic">or</span> <a href="#BioticDisorder" title="http://ns.inria.fr/ecocontrol/ontology/BioticDisorder">biotic disorder</a> <sup class="type-c" title="class">c</sup> <span class="logic">or</span> <a href="#IsHostPlantOf" title="http://ns.inria.fr/ecocontrol/ontology/IsHostPlantOf">is host plant of</a> <sup class="type-c" title="class">c</sup> <span class="logic">or</span> <a href="#IsVectorOf" title="http://ns.inria.fr/ecocontrol/ontology/IsVectorOf">is vector of</a> <sup class="type-c" title="class">c</sup>
+     <a href="#Attacks" title="http://ns.inria.fr/ecocontrol/ontology/Attacks">attacks</a> <sup class="type-c" title="class">c</sup> <span class="logic">or</span> <a href="#BioticCondition" title="http://ns.inria.fr/ecocontrol/ontology/BioticCondition">biotic condition</a> <sup class="type-c" title="class">c</sup> <span class="logic">or</span> <a href="#IsHostPlantOf" title="http://ns.inria.fr/ecocontrol/ontology/IsHostPlantOf">is host plant of</a> <sup class="type-c" title="class">c</sup> <span class="logic">or</span> <a href="#IsVectorOf" title="http://ns.inria.fr/ecocontrol/ontology/IsVectorOf">is vector of</a> <sup class="type-c" title="class">c</sup>
     </dd>
     <dt>
      has range
@@ -1467,7 +1498,7 @@ This section provides details for each class and property defined by EcoControl-
      has domain
     </dt>
     <dd>
-     <a href="#AbioticDisorder" title="http://ns.inria.fr/ecocontrol/ontology/AbioticDisorder">abiotic disorder</a> <sup class="type-c" title="class">c</sup>
+     <a href="#AbioticCondition" title="http://ns.inria.fr/ecocontrol/ontology/AbioticCondition">abiotic condition</a> <sup class="type-c" title="class">c</sup>
     </dd>
     <dt>
      has range
@@ -1628,7 +1659,7 @@ This section provides details for each class and property defined by EcoControl-
   <h3>sign<sup class="type-op" title="object property">op</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#objectproperties">Object Property ToC</a> </span></h3>
   <p><strong>IRI:</strong> http://ns.inria.fr/ecocontrol/ontology/sign</p>
   <div class="comment">
-   <span class="markdown">A symptom associated with a disorder or disease.</span>
+   <span class="markdown">A plant alteration (symptom or damage) associated with a condition.</span>
   </div>
   <div class="description">
    <dl>
@@ -1642,7 +1673,7 @@ This section provides details for each class and property defined by EcoControl-
      has range
     </dt>
     <dd>
-     <a href="#Symptom" title="http://ns.inria.fr/ecocontrol/ontology/Symptom">symptom</a> <sup class="type-c" title="class">c</sup>
+     <a href="#PlantAlteration" title="http://ns.inria.fr/ecocontrol/ontology/PlantAlteration">plant alteration</a> <sup class="type-c" title="class">c</sup>
     </dd>
    </dl>
   </div>

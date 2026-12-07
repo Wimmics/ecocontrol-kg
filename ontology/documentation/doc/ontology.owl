@@ -65,9 +65,9 @@
 
 
     <owl:ObjectProperty rdf:about="http://ns.inria.fr/ecocontrol/ontology/agent">
-        <rdfs:domain rdf:resource="http://ns.inria.fr/ecocontrol/ontology/BioticDisorder"/>
+        <rdfs:domain rdf:resource="http://ns.inria.fr/ecocontrol/ontology/BioticCondition"/>
         <rdfs:range rdf:resource="http://ns.inria.fr/ecocontrol/ontology/Taxon"/>
-        <rdfs:comment>The organism causing a disease.</rdfs:comment>
+        <rdfs:comment>The organism (possibly at a development stage) causing a condition.</rdfs:comment>
         <rdfs:label>agent</rdfs:label>
     </owl:ObjectProperty>
     
@@ -89,9 +89,9 @@
 
 
     <owl:ObjectProperty rdf:about="http://ns.inria.fr/ecocontrol/ontology/cause">
-        <rdfs:domain rdf:resource="http://ns.inria.fr/ecocontrol/ontology/AbioticDisorder"/>
+        <rdfs:domain rdf:resource="http://ns.inria.fr/ecocontrol/ontology/AbioticCondition"/>
         <rdfs:range rdf:resource="http://ns.inria.fr/ecocontrol/ontology/AbioticFactor"/>
-        <rdfs:comment>The abiotic factor that causes a disorder.</rdfs:comment>
+        <rdfs:comment>The abiotic factor that causes a condition.</rdfs:comment>
         <rdfs:label>cause</rdfs:label>
     </owl:ObjectProperty>
     
@@ -109,33 +109,34 @@
     
 
 
-    <!-- http://ns.inria.fr/ecocontrol/ontology/disease -->
+    <!-- http://ns.inria.fr/ecocontrol/ontology/condition -->
 
 
-    <owl:ObjectProperty rdf:about="http://ns.inria.fr/ecocontrol/ontology/disease">
-        <rdfs:domain rdf:resource="http://ns.inria.fr/ecocontrol/ontology/BioticDisorder"/>
-        <rdfs:range rdf:resource="http://ns.inria.fr/ecocontrol/ontology/Disease"/>
-        <rdfs:comment>The disease caused by an organism to a plant.</rdfs:comment>
-        <rdfs:label>disease</rdfs:label>
+    <owl:ObjectProperty rdf:about="http://ns.inria.fr/ecocontrol/ontology/condition">
+        <rdfs:domain>
+            <owl:Class>
+                <owl:unionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://ns.inria.fr/ecocontrol/ontology/AbioticCondition"/>
+                    <rdf:Description rdf:about="http://ns.inria.fr/ecocontrol/ontology/Affliction"/>
+                    <rdf:Description rdf:about="http://ns.inria.fr/ecocontrol/ontology/BioticCondition"/>
+                </owl:unionOf>
+            </owl:Class>
+        </rdfs:domain>
+        <rdfs:range rdf:resource="http://ns.inria.fr/ecocontrol/ontology/Condition"/>
+        <rdfs:comment>The plant health condition involved in an affliction, caused by a biotic or abiotic factor.</rdfs:comment>
+        <rdfs:label>condition</rdfs:label>
     </owl:ObjectProperty>
     
 
 
-    <!-- http://ns.inria.fr/ecocontrol/ontology/disorder -->
+    <!-- http://ns.inria.fr/ecocontrol/ontology/diagnosis -->
 
 
-    <owl:ObjectProperty rdf:about="http://ns.inria.fr/ecocontrol/ontology/disorder">
-        <rdfs:domain>
-            <owl:Class>
-                <owl:unionOf rdf:parseType="Collection">
-                    <rdf:Description rdf:about="http://ns.inria.fr/ecocontrol/ontology/AbioticDisorder"/>
-                    <rdf:Description rdf:about="http://ns.inria.fr/ecocontrol/ontology/Affliction"/>
-                </owl:unionOf>
-            </owl:Class>
-        </rdfs:domain>
-        <rdfs:range rdf:resource="http://ns.inria.fr/ecocontrol/ontology/Disorder"/>
-        <rdfs:comment>A disorder resulting from an affliction or abiotic factor.</rdfs:comment>
-        <rdfs:label>disorder</rdfs:label>
+    <owl:ObjectProperty rdf:about="http://ns.inria.fr/ecocontrol/ontology/diagnosis">
+        <rdfs:domain rdf:resource="http://ns.inria.fr/ecocontrol/ontology/Manifestation"/>
+        <rdfs:range rdf:resource="http://ns.inria.fr/ecocontrol/ontology/Condition"/>
+        <rdfs:comment>A condition diagnosed from the manifestation of a plant alteration.</rdfs:comment>
+        <rdfs:label>has diagnosis</rdfs:label>
     </owl:ObjectProperty>
     
 
@@ -159,18 +160,6 @@
         <rdfs:range rdf:resource="http://ns.inria.fr/ecocontrol/ontology/Taxon"/>
         <rdfs:comment>The organism that is harbored.</rdfs:comment>
         <rdfs:label>harbored</rdfs:label>
-    </owl:ObjectProperty>
-    
-
-
-    <!-- http://ns.inria.fr/ecocontrol/ontology/hasDiagnosis -->
-
-
-    <owl:ObjectProperty rdf:about="http://ns.inria.fr/ecocontrol/ontology/hasDiagnosis">
-        <rdfs:domain rdf:resource="http://ns.inria.fr/ecocontrol/ontology/Manifestation"/>
-        <rdfs:range rdf:resource="http://ns.inria.fr/ecocontrol/ontology/Disorder"/>
-        <rdfs:comment>A disorder or disease diagnosed for the manifestation of a symptom.</rdfs:comment>
-        <rdfs:label>has diagnosis</rdfs:label>
     </owl:ObjectProperty>
     
 
@@ -227,7 +216,7 @@
             <owl:Class>
                 <owl:unionOf rdf:parseType="Collection">
                     <rdf:Description rdf:about="http://ns.inria.fr/ecocontrol/ontology/Attacks"/>
-                    <rdf:Description rdf:about="http://ns.inria.fr/ecocontrol/ontology/BioticDisorder"/>
+                    <rdf:Description rdf:about="http://ns.inria.fr/ecocontrol/ontology/BioticCondition"/>
                     <rdf:Description rdf:about="http://ns.inria.fr/ecocontrol/ontology/IsHostPlantOf"/>
                     <rdf:Description rdf:about="http://ns.inria.fr/ecocontrol/ontology/IsVectorOf"/>
                 </owl:unionOf>
@@ -266,7 +255,7 @@
 
 
     <owl:ObjectProperty rdf:about="http://ns.inria.fr/ecocontrol/ontology/object">
-        <rdfs:domain rdf:resource="http://ns.inria.fr/ecocontrol/ontology/AbioticDisorder"/>
+        <rdfs:domain rdf:resource="http://ns.inria.fr/ecocontrol/ontology/AbioticCondition"/>
         <rdfs:range rdf:resource="http://ns.inria.fr/ecocontrol/ontology/PlantOrPlantPart"/>
         <rdfs:comment>The plant (or a plant part) that is affected by an abiotic factor.</rdfs:comment>
         <rdfs:label>object</rdfs:label>
@@ -365,8 +354,8 @@
 
     <owl:ObjectProperty rdf:about="http://ns.inria.fr/ecocontrol/ontology/sign">
         <rdfs:domain rdf:resource="http://ns.inria.fr/ecocontrol/ontology/Manifestation"/>
-        <rdfs:range rdf:resource="http://ns.inria.fr/ecocontrol/ontology/Symptom"/>
-        <rdfs:comment>A symptom associated with a disorder or disease.</rdfs:comment>
+        <rdfs:range rdf:resource="http://ns.inria.fr/ecocontrol/ontology/PlantAlteration"/>
+        <rdfs:comment>A plant alteration (symptom or damage) associated with a condition.</rdfs:comment>
         <rdfs:label>sign</rdfs:label>
     </owl:ObjectProperty>
     
@@ -463,12 +452,12 @@
     
 
 
-    <!-- http://ns.inria.fr/ecocontrol/ontology/AbioticDisorder -->
+    <!-- http://ns.inria.fr/ecocontrol/ontology/AbioticCondition -->
 
 
-    <owl:Class rdf:about="http://ns.inria.fr/ecocontrol/ontology/AbioticDisorder">
-        <rdfs:comment>An abiotic factor causes a disorder for a plant (or a plant part, possibly at a development stage).</rdfs:comment>
-        <rdfs:label>abiotic disorder</rdfs:label>
+    <owl:Class rdf:about="http://ns.inria.fr/ecocontrol/ontology/AbioticCondition">
+        <rdfs:comment>An abiotic factor causes a condition for a plant (or a plant part, possibly at a development stage). The condition may be a disorder or a simple damage.</rdfs:comment>
+        <rdfs:label>abiotic condition</rdfs:label>
         <skos:example>The leaves burned/dried because of frost.</skos:example>
         <skos:example>The plants are affected by leaf chlorosis, it is due to lack of sunlight.</skos:example>
     </owl:Class>
@@ -489,7 +478,7 @@
 
 
     <owl:Class rdf:about="http://ns.inria.fr/ecocontrol/ontology/Affliction">
-        <rdfs:comment>An affliction is the result of a disorder or disease that affects a plant (or a plant part, possibly at a development stage) and eventually kills it or not.</rdfs:comment>
+        <rdfs:comment>An affliction is the result of an unhealthy condition (disease, disorder, or non-pathological condition) that affects a plant (or a plant part, possibly at a development stage) and eventually kills it or not.</rdfs:comment>
         <rdfs:label>affliction</rdfs:label>
         <skos:example>Brown spot is a harmful disease caused by Alternaria alternata, a pathogenic fungus. It is moderately infectious but not lethal for potato (Solanum tuberosum).</skos:example>
         <skos:example>Rose leaf affected by black spot disease.</skos:example>
@@ -509,14 +498,35 @@
     
 
 
-    <!-- http://ns.inria.fr/ecocontrol/ontology/BioticDisorder -->
+    <!-- http://ns.inria.fr/ecocontrol/ontology/BioticCondition -->
 
 
-    <owl:Class rdf:about="http://ns.inria.fr/ecocontrol/ontology/BioticDisorder">
-        <rdfs:comment>An animal or a microbe (possibly at a development stage) causes a disease for a host plant (or a plant part, possibly at a development stage). Constraint: either the disease or the plant must be explicitly known (both cannot be anonymous at the same time).</rdfs:comment>
-        <rdfs:label>biotic disorder</rdfs:label>
+    <owl:Class rdf:about="http://ns.inria.fr/ecocontrol/ontology/BioticCondition">
+        <rdfs:comment>An organism (possibly at a development stage) causes a condition for a host plant (or a plant part, possibly at a development stage). The condition may be a disease or a simple damage. Constraint: either the condition or the plant must be explicitly known (both cannot be anonymous at the same time).</rdfs:comment>
+        <rdfs:label>biotic condition</rdfs:label>
         <skos:example>The citrus mite causes acoriosis of the lemon tree.</skos:example>
         <skos:example>Xylella fastidiosa causes Pierce&apos;s disease of the grapevine.</skos:example>
+    </owl:Class>
+    
+
+
+    <!-- http://ns.inria.fr/ecocontrol/ontology/Condition -->
+
+
+    <owl:Class rdf:about="http://ns.inria.fr/ecocontrol/ontology/Condition">
+        <rdfs:comment>State of a plant (or a plant part, possibly at a development stage) that deviates from the healthy state. It may be a disease or a disorder, but may also be a simple local damage.</rdfs:comment>
+        <rdfs:label>condition</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://ns.inria.fr/ecocontrol/ontology/Damage -->
+
+
+    <owl:Class rdf:about="http://ns.inria.fr/ecocontrol/ontology/Damage">
+        <rdfs:subClassOf rdf:resource="http://ns.inria.fr/ecocontrol/ontology/PlantAlteration"/>
+        <rdfs:comment>Alteration resulting from an attack (e.g. a lesion, a blister) or an abiotic factor, but that does not lead to a pathological state.</rdfs:comment>
+        <rdfs:label>damage</rdfs:label>
     </owl:Class>
     
 
@@ -535,7 +545,7 @@
 
 
     <owl:Class rdf:about="http://ns.inria.fr/ecocontrol/ontology/Disease">
-        <rdfs:subClassOf rdf:resource="http://ns.inria.fr/ecocontrol/ontology/Disorder"/>
+        <rdfs:subClassOf rdf:resource="http://ns.inria.fr/ecocontrol/ontology/Condition"/>
         <rdfs:comment>Pathological state resulting from a biotic cause.</rdfs:comment>
         <rdfs:label>disease</rdfs:label>
     </owl:Class>
@@ -546,7 +556,8 @@
 
 
     <owl:Class rdf:about="http://ns.inria.fr/ecocontrol/ontology/Disorder">
-        <rdfs:comment>Pathological state resulting from a biotic cause (disease) or an abiotic or physiological cause (nutritional disorder, drought).</rdfs:comment>
+        <rdfs:subClassOf rdf:resource="http://ns.inria.fr/ecocontrol/ontology/Condition"/>
+        <rdfs:comment>Pathological state resulting from an abiotic or physiological cause.</rdfs:comment>
         <rdfs:label>disorder</rdfs:label>
     </owl:Class>
     
@@ -708,7 +719,7 @@
 
 
     <owl:Class rdf:about="http://ns.inria.fr/ecocontrol/ontology/Manifestation">
-        <rdfs:comment>A symptom is the manifestation of a disorder or disease for a particular plant (or a plant part, possibly at a development stage).</rdfs:comment>
+        <rdfs:comment>A plant alteration (symptom or damage) is the manifestation of a condition for a particular plant (or a plant part, possibly at a development stage). A symptom is the manifestation of a disease or disorder, whereas a damage is the manifestation of an unhealthy state that is not necessarily pathological.</rdfs:comment>
         <rdfs:label>manifestation</rdfs:label>
         <skos:example>Leaf chlorosis affects the leaf of the grapevine.</skos:example>
         <skos:example>Symptoms manifest as the appearance of punctiform spots visible on both sides of the orange tree leaf.</skos:example>
@@ -720,8 +731,18 @@
 
 
     <owl:Class rdf:about="http://ns.inria.fr/ecocontrol/ontology/Periodicity">
-        <rdfs:comment>A period of time, e.g. a seasonal, a month of the year, or other type of repetition.</rdfs:comment>
+        <rdfs:comment>Broad term denoting a period of time, e.g. a season, a month of the year, or other type of repetition, but also a refuge function like overwintering, aestivation, diapause.</rdfs:comment>
         <rdfs:label>time periodicity</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://ns.inria.fr/ecocontrol/ontology/PlantAlteration -->
+
+
+    <owl:Class rdf:about="http://ns.inria.fr/ecocontrol/ontology/PlantAlteration">
+        <rdfs:comment>A plant alteration is either a symptom, i.e. the observable manifestation of a disease or disorder, or a damage, i.e. an alteration that does not necessarily lead to a pathological state.</rdfs:comment>
+        <rdfs:label>plant alteration</rdfs:label>
     </owl:Class>
     
 
@@ -770,7 +791,8 @@
 
 
     <owl:Class rdf:about="http://ns.inria.fr/ecocontrol/ontology/Symptom">
-        <rdfs:comment>A sign of a disease or disorder.</rdfs:comment>
+        <rdfs:subClassOf rdf:resource="http://ns.inria.fr/ecocontrol/ontology/PlantAlteration"/>
+        <rdfs:comment>Observable manifestation of a disease or a disorder.</rdfs:comment>
         <rdfs:label>symptom</rdfs:label>
     </owl:Class>
     

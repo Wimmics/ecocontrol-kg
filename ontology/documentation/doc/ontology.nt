@@ -37,9 +37,9 @@ _:genid1 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/20
 # 
 # http://ns.inria.fr/ecocontrol/ontology/agent
 <http://ns.inria.fr/ecocontrol/ontology/agent> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
-<http://ns.inria.fr/ecocontrol/ontology/agent> <http://www.w3.org/2000/01/rdf-schema#domain> <http://ns.inria.fr/ecocontrol/ontology/BioticDisorder> .
+<http://ns.inria.fr/ecocontrol/ontology/agent> <http://www.w3.org/2000/01/rdf-schema#domain> <http://ns.inria.fr/ecocontrol/ontology/BioticCondition> .
 <http://ns.inria.fr/ecocontrol/ontology/agent> <http://www.w3.org/2000/01/rdf-schema#range> <http://ns.inria.fr/ecocontrol/ontology/Taxon> .
-<http://ns.inria.fr/ecocontrol/ontology/agent> <http://www.w3.org/2000/01/rdf-schema#comment> "The organism causing a disease." .
+<http://ns.inria.fr/ecocontrol/ontology/agent> <http://www.w3.org/2000/01/rdf-schema#comment> "The organism (possibly at a development stage) causing a condition." .
 <http://ns.inria.fr/ecocontrol/ontology/agent> <http://www.w3.org/2000/01/rdf-schema#label> "agent" .
 # 
 # http://ns.inria.fr/ecocontrol/ontology/beneficiary
@@ -51,9 +51,9 @@ _:genid1 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/20
 # 
 # http://ns.inria.fr/ecocontrol/ontology/cause
 <http://ns.inria.fr/ecocontrol/ontology/cause> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
-<http://ns.inria.fr/ecocontrol/ontology/cause> <http://www.w3.org/2000/01/rdf-schema#domain> <http://ns.inria.fr/ecocontrol/ontology/AbioticDisorder> .
+<http://ns.inria.fr/ecocontrol/ontology/cause> <http://www.w3.org/2000/01/rdf-schema#domain> <http://ns.inria.fr/ecocontrol/ontology/AbioticCondition> .
 <http://ns.inria.fr/ecocontrol/ontology/cause> <http://www.w3.org/2000/01/rdf-schema#range> <http://ns.inria.fr/ecocontrol/ontology/AbioticFactor> .
-<http://ns.inria.fr/ecocontrol/ontology/cause> <http://www.w3.org/2000/01/rdf-schema#comment> "The abiotic factor that causes a disorder." .
+<http://ns.inria.fr/ecocontrol/ontology/cause> <http://www.w3.org/2000/01/rdf-schema#comment> "The abiotic factor that causes a condition." .
 <http://ns.inria.fr/ecocontrol/ontology/cause> <http://www.w3.org/2000/01/rdf-schema#label> "cause" .
 # 
 # http://ns.inria.fr/ecocontrol/ontology/commensal
@@ -63,27 +63,30 @@ _:genid1 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/20
 <http://ns.inria.fr/ecocontrol/ontology/commensal> <http://www.w3.org/2000/01/rdf-schema#comment> "The organism that benefits from the relationship." .
 <http://ns.inria.fr/ecocontrol/ontology/commensal> <http://www.w3.org/2000/01/rdf-schema#label> "commensal" .
 # 
-# http://ns.inria.fr/ecocontrol/ontology/disease
-<http://ns.inria.fr/ecocontrol/ontology/disease> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
-<http://ns.inria.fr/ecocontrol/ontology/disease> <http://www.w3.org/2000/01/rdf-schema#domain> <http://ns.inria.fr/ecocontrol/ontology/BioticDisorder> .
-<http://ns.inria.fr/ecocontrol/ontology/disease> <http://www.w3.org/2000/01/rdf-schema#range> <http://ns.inria.fr/ecocontrol/ontology/Disease> .
-<http://ns.inria.fr/ecocontrol/ontology/disease> <http://www.w3.org/2000/01/rdf-schema#comment> "The disease caused by an organism to a plant." .
-<http://ns.inria.fr/ecocontrol/ontology/disease> <http://www.w3.org/2000/01/rdf-schema#label> "disease" .
-# 
-# http://ns.inria.fr/ecocontrol/ontology/disorder
-<http://ns.inria.fr/ecocontrol/ontology/disorder> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
-<http://ns.inria.fr/ecocontrol/ontology/disorder> <http://www.w3.org/2000/01/rdf-schema#domain> _:genid4 .
-_:genid4 <http://www.w3.org/2002/07/owl#unionOf> _:genid6 .
+# http://ns.inria.fr/ecocontrol/ontology/condition
+<http://ns.inria.fr/ecocontrol/ontology/condition> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<http://ns.inria.fr/ecocontrol/ontology/condition> <http://www.w3.org/2000/01/rdf-schema#domain> _:genid4 .
+_:genid4 <http://www.w3.org/2002/07/owl#unionOf> _:genid7 .
+_:genid7 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid6 .
 _:genid6 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid5 .
 _:genid5 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> <http://www.w3.org/1999/02/22-rdf-syntax-ns#nil> .
-_:genid5 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://ns.inria.fr/ecocontrol/ontology/Affliction> .
+_:genid5 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://ns.inria.fr/ecocontrol/ontology/BioticCondition> .
 _:genid5 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
-_:genid6 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://ns.inria.fr/ecocontrol/ontology/AbioticDisorder> .
+_:genid6 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://ns.inria.fr/ecocontrol/ontology/Affliction> .
 _:genid6 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid7 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://ns.inria.fr/ecocontrol/ontology/AbioticCondition> .
+_:genid7 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
 _:genid4 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
-<http://ns.inria.fr/ecocontrol/ontology/disorder> <http://www.w3.org/2000/01/rdf-schema#range> <http://ns.inria.fr/ecocontrol/ontology/Disorder> .
-<http://ns.inria.fr/ecocontrol/ontology/disorder> <http://www.w3.org/2000/01/rdf-schema#comment> "A disorder resulting from an affliction or abiotic factor." .
-<http://ns.inria.fr/ecocontrol/ontology/disorder> <http://www.w3.org/2000/01/rdf-schema#label> "disorder" .
+<http://ns.inria.fr/ecocontrol/ontology/condition> <http://www.w3.org/2000/01/rdf-schema#range> <http://ns.inria.fr/ecocontrol/ontology/Condition> .
+<http://ns.inria.fr/ecocontrol/ontology/condition> <http://www.w3.org/2000/01/rdf-schema#comment> "The plant health condition involved in an affliction, caused by a biotic or abiotic factor." .
+<http://ns.inria.fr/ecocontrol/ontology/condition> <http://www.w3.org/2000/01/rdf-schema#label> "condition" .
+# 
+# http://ns.inria.fr/ecocontrol/ontology/diagnosis
+<http://ns.inria.fr/ecocontrol/ontology/diagnosis> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<http://ns.inria.fr/ecocontrol/ontology/diagnosis> <http://www.w3.org/2000/01/rdf-schema#domain> <http://ns.inria.fr/ecocontrol/ontology/Manifestation> .
+<http://ns.inria.fr/ecocontrol/ontology/diagnosis> <http://www.w3.org/2000/01/rdf-schema#range> <http://ns.inria.fr/ecocontrol/ontology/Condition> .
+<http://ns.inria.fr/ecocontrol/ontology/diagnosis> <http://www.w3.org/2000/01/rdf-schema#comment> "A condition diagnosed from the manifestation of a plant alteration." .
+<http://ns.inria.fr/ecocontrol/ontology/diagnosis> <http://www.w3.org/2000/01/rdf-schema#label> "has diagnosis" .
 # 
 # http://ns.inria.fr/ecocontrol/ontology/enemy
 <http://ns.inria.fr/ecocontrol/ontology/enemy> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
@@ -97,13 +100,6 @@ _:genid4 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/20
 <http://ns.inria.fr/ecocontrol/ontology/harbored> <http://www.w3.org/2000/01/rdf-schema#range> <http://ns.inria.fr/ecocontrol/ontology/Taxon> .
 <http://ns.inria.fr/ecocontrol/ontology/harbored> <http://www.w3.org/2000/01/rdf-schema#comment> "The organism that is harbored." .
 <http://ns.inria.fr/ecocontrol/ontology/harbored> <http://www.w3.org/2000/01/rdf-schema#label> "harbored" .
-# 
-# http://ns.inria.fr/ecocontrol/ontology/hasDiagnosis
-<http://ns.inria.fr/ecocontrol/ontology/hasDiagnosis> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
-<http://ns.inria.fr/ecocontrol/ontology/hasDiagnosis> <http://www.w3.org/2000/01/rdf-schema#domain> <http://ns.inria.fr/ecocontrol/ontology/Manifestation> .
-<http://ns.inria.fr/ecocontrol/ontology/hasDiagnosis> <http://www.w3.org/2000/01/rdf-schema#range> <http://ns.inria.fr/ecocontrol/ontology/Disorder> .
-<http://ns.inria.fr/ecocontrol/ontology/hasDiagnosis> <http://www.w3.org/2000/01/rdf-schema#comment> "A disorder or disease diagnosed for the manifestation of a symptom." .
-<http://ns.inria.fr/ecocontrol/ontology/hasDiagnosis> <http://www.w3.org/2000/01/rdf-schema#label> "has diagnosis" .
 # 
 # http://ns.inria.fr/ecocontrol/ontology/hasStage
 <http://ns.inria.fr/ecocontrol/ontology/hasStage> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
@@ -121,15 +117,15 @@ _:genid4 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/20
 # http://ns.inria.fr/ecocontrol/ontology/hostAnimal
 <http://ns.inria.fr/ecocontrol/ontology/hostAnimal> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
 <http://ns.inria.fr/ecocontrol/ontology/hostAnimal> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <http://ns.inria.fr/ecocontrol/ontology/host> .
-<http://ns.inria.fr/ecocontrol/ontology/hostAnimal> <http://www.w3.org/2000/01/rdf-schema#domain> _:genid7 .
-_:genid7 <http://www.w3.org/2002/07/owl#unionOf> _:genid9 .
-_:genid9 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid8 .
-_:genid8 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> <http://www.w3.org/1999/02/22-rdf-syntax-ns#nil> .
-_:genid8 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://ns.inria.fr/ecocontrol/ontology/IsNaturalEnemyOf> .
-_:genid8 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
-_:genid9 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://ns.inria.fr/ecocontrol/ontology/IsCommensalOf> .
+<http://ns.inria.fr/ecocontrol/ontology/hostAnimal> <http://www.w3.org/2000/01/rdf-schema#domain> _:genid8 .
+_:genid8 <http://www.w3.org/2002/07/owl#unionOf> _:genid10 .
+_:genid10 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid9 .
+_:genid9 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> <http://www.w3.org/1999/02/22-rdf-syntax-ns#nil> .
+_:genid9 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://ns.inria.fr/ecocontrol/ontology/IsNaturalEnemyOf> .
 _:genid9 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
-_:genid7 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+_:genid10 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://ns.inria.fr/ecocontrol/ontology/IsCommensalOf> .
+_:genid10 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid8 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
 <http://ns.inria.fr/ecocontrol/ontology/hostAnimal> <http://www.w3.org/2000/01/rdf-schema#range> <http://ns.inria.fr/ecocontrol/ontology/Taxon> .
 <http://ns.inria.fr/ecocontrol/ontology/hostAnimal> <http://www.w3.org/2000/01/rdf-schema#comment> "The animal that harbors another organism." .
 <http://ns.inria.fr/ecocontrol/ontology/hostAnimal> <http://www.w3.org/2000/01/rdf-schema#label> "host animal" .
@@ -137,21 +133,21 @@ _:genid7 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/20
 # http://ns.inria.fr/ecocontrol/ontology/hostPlant
 <http://ns.inria.fr/ecocontrol/ontology/hostPlant> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
 <http://ns.inria.fr/ecocontrol/ontology/hostPlant> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <http://ns.inria.fr/ecocontrol/ontology/host> .
-<http://ns.inria.fr/ecocontrol/ontology/hostPlant> <http://www.w3.org/2000/01/rdf-schema#domain> _:genid10 .
-_:genid10 <http://www.w3.org/2002/07/owl#unionOf> _:genid14 .
+<http://ns.inria.fr/ecocontrol/ontology/hostPlant> <http://www.w3.org/2000/01/rdf-schema#domain> _:genid11 .
+_:genid11 <http://www.w3.org/2002/07/owl#unionOf> _:genid15 .
+_:genid15 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid14 .
 _:genid14 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid13 .
 _:genid13 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid12 .
-_:genid12 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid11 .
-_:genid11 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> <http://www.w3.org/1999/02/22-rdf-syntax-ns#nil> .
-_:genid11 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://ns.inria.fr/ecocontrol/ontology/IsVectorOf> .
-_:genid11 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
-_:genid12 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://ns.inria.fr/ecocontrol/ontology/IsHostPlantOf> .
+_:genid12 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> <http://www.w3.org/1999/02/22-rdf-syntax-ns#nil> .
+_:genid12 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://ns.inria.fr/ecocontrol/ontology/IsVectorOf> .
 _:genid12 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
-_:genid13 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://ns.inria.fr/ecocontrol/ontology/BioticDisorder> .
+_:genid13 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://ns.inria.fr/ecocontrol/ontology/IsHostPlantOf> .
 _:genid13 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
-_:genid14 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://ns.inria.fr/ecocontrol/ontology/Attacks> .
+_:genid14 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://ns.inria.fr/ecocontrol/ontology/BioticCondition> .
 _:genid14 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
-_:genid10 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+_:genid15 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://ns.inria.fr/ecocontrol/ontology/Attacks> .
+_:genid15 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid11 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
 <http://ns.inria.fr/ecocontrol/ontology/hostPlant> <http://www.w3.org/2000/01/rdf-schema#range> <http://ns.inria.fr/ecocontrol/ontology/PlantOrPlantPart> .
 <http://ns.inria.fr/ecocontrol/ontology/hostPlant> <http://www.w3.org/2000/01/rdf-schema#comment> "The plant that harbors another organism." .
 <http://ns.inria.fr/ecocontrol/ontology/hostPlant> <http://www.w3.org/2000/01/rdf-schema#label> "host plant" .
@@ -170,7 +166,7 @@ _:genid10 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2
 # 
 # http://ns.inria.fr/ecocontrol/ontology/object
 <http://ns.inria.fr/ecocontrol/ontology/object> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
-<http://ns.inria.fr/ecocontrol/ontology/object> <http://www.w3.org/2000/01/rdf-schema#domain> <http://ns.inria.fr/ecocontrol/ontology/AbioticDisorder> .
+<http://ns.inria.fr/ecocontrol/ontology/object> <http://www.w3.org/2000/01/rdf-schema#domain> <http://ns.inria.fr/ecocontrol/ontology/AbioticCondition> .
 <http://ns.inria.fr/ecocontrol/ontology/object> <http://www.w3.org/2000/01/rdf-schema#range> <http://ns.inria.fr/ecocontrol/ontology/PlantOrPlantPart> .
 <http://ns.inria.fr/ecocontrol/ontology/object> <http://www.w3.org/2000/01/rdf-schema#comment> "The plant (or a plant part) that is affected by an abiotic factor." .
 <http://ns.inria.fr/ecocontrol/ontology/object> <http://www.w3.org/2000/01/rdf-schema#label> "object" .
@@ -195,15 +191,15 @@ _:genid10 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2
 # 
 # http://ns.inria.fr/ecocontrol/ontology/periodicity
 <http://ns.inria.fr/ecocontrol/ontology/periodicity> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
-<http://ns.inria.fr/ecocontrol/ontology/periodicity> <http://www.w3.org/2000/01/rdf-schema#domain> _:genid15 .
-_:genid15 <http://www.w3.org/2002/07/owl#unionOf> _:genid17 .
-_:genid17 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid16 .
-_:genid16 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> <http://www.w3.org/1999/02/22-rdf-syntax-ns#nil> .
-_:genid16 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://ns.inria.fr/ecocontrol/ontology/IsRefugeOf> .
-_:genid16 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
-_:genid17 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://ns.inria.fr/ecocontrol/ontology/Attacks> .
+<http://ns.inria.fr/ecocontrol/ontology/periodicity> <http://www.w3.org/2000/01/rdf-schema#domain> _:genid16 .
+_:genid16 <http://www.w3.org/2002/07/owl#unionOf> _:genid18 .
+_:genid18 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid17 .
+_:genid17 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> <http://www.w3.org/1999/02/22-rdf-syntax-ns#nil> .
+_:genid17 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://ns.inria.fr/ecocontrol/ontology/IsRefugeOf> .
 _:genid17 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
-_:genid15 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+_:genid18 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://ns.inria.fr/ecocontrol/ontology/Attacks> .
+_:genid18 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid16 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
 <http://ns.inria.fr/ecocontrol/ontology/periodicity> <http://www.w3.org/2000/01/rdf-schema#range> <http://ns.inria.fr/ecocontrol/ontology/Periodicity> .
 <http://ns.inria.fr/ecocontrol/ontology/periodicity> <http://www.w3.org/2000/01/rdf-schema#comment> "The frequency or regularity of an event or process." .
 <http://ns.inria.fr/ecocontrol/ontology/periodicity> <http://www.w3.org/2000/01/rdf-schema#label> "periodicity" .
@@ -230,8 +226,8 @@ _:genid15 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2
 # http://ns.inria.fr/ecocontrol/ontology/sign
 <http://ns.inria.fr/ecocontrol/ontology/sign> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
 <http://ns.inria.fr/ecocontrol/ontology/sign> <http://www.w3.org/2000/01/rdf-schema#domain> <http://ns.inria.fr/ecocontrol/ontology/Manifestation> .
-<http://ns.inria.fr/ecocontrol/ontology/sign> <http://www.w3.org/2000/01/rdf-schema#range> <http://ns.inria.fr/ecocontrol/ontology/Symptom> .
-<http://ns.inria.fr/ecocontrol/ontology/sign> <http://www.w3.org/2000/01/rdf-schema#comment> "A symptom associated with a disorder or disease." .
+<http://ns.inria.fr/ecocontrol/ontology/sign> <http://www.w3.org/2000/01/rdf-schema#range> <http://ns.inria.fr/ecocontrol/ontology/PlantAlteration> .
+<http://ns.inria.fr/ecocontrol/ontology/sign> <http://www.w3.org/2000/01/rdf-schema#comment> "A plant alteration (symptom or damage) associated with a condition." .
 <http://ns.inria.fr/ecocontrol/ontology/sign> <http://www.w3.org/2000/01/rdf-schema#label> "sign" .
 # 
 # http://ns.inria.fr/ecocontrol/ontology/stageOf
@@ -273,15 +269,15 @@ _:genid15 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2
 # 
 # http://ns.inria.fr/ecocontrol/ontology/hasLethality
 <http://ns.inria.fr/ecocontrol/ontology/hasLethality> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
-<http://ns.inria.fr/ecocontrol/ontology/hasLethality> <http://www.w3.org/2000/01/rdf-schema#domain> _:genid18 .
-_:genid18 <http://www.w3.org/2002/07/owl#unionOf> _:genid20 .
-_:genid20 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid19 .
-_:genid19 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> <http://www.w3.org/1999/02/22-rdf-syntax-ns#nil> .
-_:genid19 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://ns.inria.fr/ecocontrol/ontology/IsNaturalEnemyOf> .
-_:genid19 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
-_:genid20 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://ns.inria.fr/ecocontrol/ontology/Affliction> .
+<http://ns.inria.fr/ecocontrol/ontology/hasLethality> <http://www.w3.org/2000/01/rdf-schema#domain> _:genid19 .
+_:genid19 <http://www.w3.org/2002/07/owl#unionOf> _:genid21 .
+_:genid21 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid20 .
+_:genid20 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> <http://www.w3.org/1999/02/22-rdf-syntax-ns#nil> .
+_:genid20 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://ns.inria.fr/ecocontrol/ontology/IsNaturalEnemyOf> .
 _:genid20 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
-_:genid18 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+_:genid21 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://ns.inria.fr/ecocontrol/ontology/Affliction> .
+_:genid21 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid19 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
 <http://ns.inria.fr/ecocontrol/ontology/hasLethality> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#decimal> .
 <http://ns.inria.fr/ecocontrol/ontology/hasLethality> <http://www.w3.org/2000/01/rdf-schema#comment> "To be completed" .
 <http://ns.inria.fr/ecocontrol/ontology/hasLethality> <http://www.w3.org/2000/01/rdf-schema#label> "has lethality" .
@@ -295,12 +291,12 @@ _:genid18 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2
 # #################################################################
 # 
 # 
-# http://ns.inria.fr/ecocontrol/ontology/AbioticDisorder
-<http://ns.inria.fr/ecocontrol/ontology/AbioticDisorder> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
-<http://ns.inria.fr/ecocontrol/ontology/AbioticDisorder> <http://www.w3.org/2000/01/rdf-schema#comment> "An abiotic factor causes a disorder for a plant (or a plant part, possibly at a development stage)." .
-<http://ns.inria.fr/ecocontrol/ontology/AbioticDisorder> <http://www.w3.org/2000/01/rdf-schema#label> "abiotic disorder" .
-<http://ns.inria.fr/ecocontrol/ontology/AbioticDisorder> <http://www.w3.org/2004/02/skos/core#example> "The leaves burned/dried because of frost." .
-<http://ns.inria.fr/ecocontrol/ontology/AbioticDisorder> <http://www.w3.org/2004/02/skos/core#example> "The plants are affected by leaf chlorosis, it is due to lack of sunlight." .
+# http://ns.inria.fr/ecocontrol/ontology/AbioticCondition
+<http://ns.inria.fr/ecocontrol/ontology/AbioticCondition> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://ns.inria.fr/ecocontrol/ontology/AbioticCondition> <http://www.w3.org/2000/01/rdf-schema#comment> "An abiotic factor causes a condition for a plant (or a plant part, possibly at a development stage). The condition may be a disorder or a simple damage." .
+<http://ns.inria.fr/ecocontrol/ontology/AbioticCondition> <http://www.w3.org/2000/01/rdf-schema#label> "abiotic condition" .
+<http://ns.inria.fr/ecocontrol/ontology/AbioticCondition> <http://www.w3.org/2004/02/skos/core#example> "The leaves burned/dried because of frost." .
+<http://ns.inria.fr/ecocontrol/ontology/AbioticCondition> <http://www.w3.org/2004/02/skos/core#example> "The plants are affected by leaf chlorosis, it is due to lack of sunlight." .
 # 
 # http://ns.inria.fr/ecocontrol/ontology/AbioticFactor
 <http://ns.inria.fr/ecocontrol/ontology/AbioticFactor> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
@@ -309,7 +305,7 @@ _:genid18 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2
 # 
 # http://ns.inria.fr/ecocontrol/ontology/Affliction
 <http://ns.inria.fr/ecocontrol/ontology/Affliction> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
-<http://ns.inria.fr/ecocontrol/ontology/Affliction> <http://www.w3.org/2000/01/rdf-schema#comment> "An affliction is the result of a disorder or disease that affects a plant (or a plant part, possibly at a development stage) and eventually kills it or not." .
+<http://ns.inria.fr/ecocontrol/ontology/Affliction> <http://www.w3.org/2000/01/rdf-schema#comment> "An affliction is the result of an unhealthy condition (disease, disorder, or non-pathological condition) that affects a plant (or a plant part, possibly at a development stage) and eventually kills it or not." .
 <http://ns.inria.fr/ecocontrol/ontology/Affliction> <http://www.w3.org/2000/01/rdf-schema#label> "affliction" .
 <http://ns.inria.fr/ecocontrol/ontology/Affliction> <http://www.w3.org/2004/02/skos/core#example> "Brown spot is a harmful disease caused by Alternaria alternata, a pathogenic fungus. It is moderately infectious but not lethal for potato (Solanum tuberosum)." .
 <http://ns.inria.fr/ecocontrol/ontology/Affliction> <http://www.w3.org/2004/02/skos/core#example> "Rose leaf affected by black spot disease." .
@@ -321,12 +317,23 @@ _:genid18 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2
 <http://ns.inria.fr/ecocontrol/ontology/Attacks> <http://www.w3.org/2000/01/rdf-schema#label> "attacks" .
 <http://ns.inria.fr/ecocontrol/ontology/Attacks> <http://www.w3.org/2004/02/skos/core#example> "The larvae of the Eastern pine shoot borer feed on Pinus species, mainly Pinus strobus and Pinus sylvestris." .
 # 
-# http://ns.inria.fr/ecocontrol/ontology/BioticDisorder
-<http://ns.inria.fr/ecocontrol/ontology/BioticDisorder> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
-<http://ns.inria.fr/ecocontrol/ontology/BioticDisorder> <http://www.w3.org/2000/01/rdf-schema#comment> "An animal or a microbe (possibly at a development stage) causes a disease for a host plant (or a plant part, possibly at a development stage). Constraint: either the disease or the plant must be explicitly known (both cannot be anonymous at the same time)." .
-<http://ns.inria.fr/ecocontrol/ontology/BioticDisorder> <http://www.w3.org/2000/01/rdf-schema#label> "biotic disorder" .
-<http://ns.inria.fr/ecocontrol/ontology/BioticDisorder> <http://www.w3.org/2004/02/skos/core#example> "The citrus mite causes acoriosis of the lemon tree." .
-<http://ns.inria.fr/ecocontrol/ontology/BioticDisorder> <http://www.w3.org/2004/02/skos/core#example> "Xylella fastidiosa causes Pierce's disease of the grapevine." .
+# http://ns.inria.fr/ecocontrol/ontology/BioticCondition
+<http://ns.inria.fr/ecocontrol/ontology/BioticCondition> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://ns.inria.fr/ecocontrol/ontology/BioticCondition> <http://www.w3.org/2000/01/rdf-schema#comment> "An organism (possibly at a development stage) causes a condition for a host plant (or a plant part, possibly at a development stage). The condition may be a disease or a simple damage. Constraint: either the condition or the plant must be explicitly known (both cannot be anonymous at the same time)." .
+<http://ns.inria.fr/ecocontrol/ontology/BioticCondition> <http://www.w3.org/2000/01/rdf-schema#label> "biotic condition" .
+<http://ns.inria.fr/ecocontrol/ontology/BioticCondition> <http://www.w3.org/2004/02/skos/core#example> "The citrus mite causes acoriosis of the lemon tree." .
+<http://ns.inria.fr/ecocontrol/ontology/BioticCondition> <http://www.w3.org/2004/02/skos/core#example> "Xylella fastidiosa causes Pierce's disease of the grapevine." .
+# 
+# http://ns.inria.fr/ecocontrol/ontology/Condition
+<http://ns.inria.fr/ecocontrol/ontology/Condition> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://ns.inria.fr/ecocontrol/ontology/Condition> <http://www.w3.org/2000/01/rdf-schema#comment> "State of a plant (or a plant part, possibly at a development stage) that deviates from the healthy state. It may be a disease or a disorder, but may also be a simple local damage." .
+<http://ns.inria.fr/ecocontrol/ontology/Condition> <http://www.w3.org/2000/01/rdf-schema#label> "condition" .
+# 
+# http://ns.inria.fr/ecocontrol/ontology/Damage
+<http://ns.inria.fr/ecocontrol/ontology/Damage> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://ns.inria.fr/ecocontrol/ontology/Damage> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://ns.inria.fr/ecocontrol/ontology/PlantAlteration> .
+<http://ns.inria.fr/ecocontrol/ontology/Damage> <http://www.w3.org/2000/01/rdf-schema#comment> "Alteration resulting from an attack (e.g. a lesion, a blister) or an abiotic factor, but that does not lead to a pathological state." .
+<http://ns.inria.fr/ecocontrol/ontology/Damage> <http://www.w3.org/2000/01/rdf-schema#label> "damage" .
 # 
 # http://ns.inria.fr/ecocontrol/ontology/DevelopmentStage
 <http://ns.inria.fr/ecocontrol/ontology/DevelopmentStage> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
@@ -335,13 +342,14 @@ _:genid18 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2
 # 
 # http://ns.inria.fr/ecocontrol/ontology/Disease
 <http://ns.inria.fr/ecocontrol/ontology/Disease> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
-<http://ns.inria.fr/ecocontrol/ontology/Disease> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://ns.inria.fr/ecocontrol/ontology/Disorder> .
+<http://ns.inria.fr/ecocontrol/ontology/Disease> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://ns.inria.fr/ecocontrol/ontology/Condition> .
 <http://ns.inria.fr/ecocontrol/ontology/Disease> <http://www.w3.org/2000/01/rdf-schema#comment> "Pathological state resulting from a biotic cause." .
 <http://ns.inria.fr/ecocontrol/ontology/Disease> <http://www.w3.org/2000/01/rdf-schema#label> "disease" .
 # 
 # http://ns.inria.fr/ecocontrol/ontology/Disorder
 <http://ns.inria.fr/ecocontrol/ontology/Disorder> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
-<http://ns.inria.fr/ecocontrol/ontology/Disorder> <http://www.w3.org/2000/01/rdf-schema#comment> "Pathological state resulting from a biotic cause (disease) or an abiotic or physiological cause (nutritional disorder, drought)." .
+<http://ns.inria.fr/ecocontrol/ontology/Disorder> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://ns.inria.fr/ecocontrol/ontology/Condition> .
+<http://ns.inria.fr/ecocontrol/ontology/Disorder> <http://www.w3.org/2000/01/rdf-schema#comment> "Pathological state resulting from an abiotic or physiological cause." .
 <http://ns.inria.fr/ecocontrol/ontology/Disorder> <http://www.w3.org/2000/01/rdf-schema#label> "disorder" .
 # 
 # http://ns.inria.fr/ecocontrol/ontology/IsAlternativeHostPlantOf
@@ -433,27 +441,32 @@ _:genid18 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2
 # 
 # http://ns.inria.fr/ecocontrol/ontology/Manifestation
 <http://ns.inria.fr/ecocontrol/ontology/Manifestation> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
-<http://ns.inria.fr/ecocontrol/ontology/Manifestation> <http://www.w3.org/2000/01/rdf-schema#comment> "A symptom is the manifestation of a disorder or disease for a particular plant (or a plant part, possibly at a development stage)." .
+<http://ns.inria.fr/ecocontrol/ontology/Manifestation> <http://www.w3.org/2000/01/rdf-schema#comment> "A plant alteration (symptom or damage) is the manifestation of a condition for a particular plant (or a plant part, possibly at a development stage). A symptom is the manifestation of a disease or disorder, whereas a damage is the manifestation of an unhealthy state that is not necessarily pathological." .
 <http://ns.inria.fr/ecocontrol/ontology/Manifestation> <http://www.w3.org/2000/01/rdf-schema#label> "manifestation" .
 <http://ns.inria.fr/ecocontrol/ontology/Manifestation> <http://www.w3.org/2004/02/skos/core#example> "Leaf chlorosis affects the leaf of the grapevine." .
 <http://ns.inria.fr/ecocontrol/ontology/Manifestation> <http://www.w3.org/2004/02/skos/core#example> "Symptoms manifest as the appearance of punctiform spots visible on both sides of the orange tree leaf." .
 # 
 # http://ns.inria.fr/ecocontrol/ontology/Periodicity
 <http://ns.inria.fr/ecocontrol/ontology/Periodicity> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
-<http://ns.inria.fr/ecocontrol/ontology/Periodicity> <http://www.w3.org/2000/01/rdf-schema#comment> "A period of time, e.g. a seasonal, a month of the year, or other type of repetition." .
+<http://ns.inria.fr/ecocontrol/ontology/Periodicity> <http://www.w3.org/2000/01/rdf-schema#comment> "Broad term denoting a period of time, e.g. a season, a month of the year, or other type of repetition, but also a refuge function like overwintering, aestivation, diapause." .
 <http://ns.inria.fr/ecocontrol/ontology/Periodicity> <http://www.w3.org/2000/01/rdf-schema#label> "time periodicity" .
+# 
+# http://ns.inria.fr/ecocontrol/ontology/PlantAlteration
+<http://ns.inria.fr/ecocontrol/ontology/PlantAlteration> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://ns.inria.fr/ecocontrol/ontology/PlantAlteration> <http://www.w3.org/2000/01/rdf-schema#comment> "A plant alteration is either a symptom, i.e. the observable manifestation of a disease or disorder, or a damage, i.e. an alteration that does not necessarily lead to a pathological state." .
+<http://ns.inria.fr/ecocontrol/ontology/PlantAlteration> <http://www.w3.org/2000/01/rdf-schema#label> "plant alteration" .
 # 
 # http://ns.inria.fr/ecocontrol/ontology/PlantOrPlantPart
 <http://ns.inria.fr/ecocontrol/ontology/PlantOrPlantPart> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
-<http://ns.inria.fr/ecocontrol/ontology/PlantOrPlantPart> <http://www.w3.org/2002/07/owl#equivalentClass> _:genid21 .
-_:genid21 <http://www.w3.org/2002/07/owl#unionOf> _:genid23 .
-_:genid23 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid22 .
-_:genid22 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> <http://www.w3.org/1999/02/22-rdf-syntax-ns#nil> .
-_:genid22 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://ns.inria.fr/ecocontrol/ontology/Taxon> .
-_:genid22 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
-_:genid23 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://ns.inria.fr/ecocontrol/ontology/PlantPart> .
+<http://ns.inria.fr/ecocontrol/ontology/PlantOrPlantPart> <http://www.w3.org/2002/07/owl#equivalentClass> _:genid22 .
+_:genid22 <http://www.w3.org/2002/07/owl#unionOf> _:genid24 .
+_:genid24 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid23 .
+_:genid23 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> <http://www.w3.org/1999/02/22-rdf-syntax-ns#nil> .
+_:genid23 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://ns.inria.fr/ecocontrol/ontology/Taxon> .
 _:genid23 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
-_:genid21 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+_:genid24 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://ns.inria.fr/ecocontrol/ontology/PlantPart> .
+_:genid24 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid22 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
 <http://ns.inria.fr/ecocontrol/ontology/PlantOrPlantPart> <http://www.w3.org/2000/01/rdf-schema#comment> "Either a plant or a part of a plant." .
 <http://ns.inria.fr/ecocontrol/ontology/PlantOrPlantPart> <http://www.w3.org/2000/01/rdf-schema#label> "plant or plant part" .
 # 
@@ -471,7 +484,8 @@ _:genid21 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2
 # 
 # http://ns.inria.fr/ecocontrol/ontology/Symptom
 <http://ns.inria.fr/ecocontrol/ontology/Symptom> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
-<http://ns.inria.fr/ecocontrol/ontology/Symptom> <http://www.w3.org/2000/01/rdf-schema#comment> "A sign of a disease or disorder." .
+<http://ns.inria.fr/ecocontrol/ontology/Symptom> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://ns.inria.fr/ecocontrol/ontology/PlantAlteration> .
+<http://ns.inria.fr/ecocontrol/ontology/Symptom> <http://www.w3.org/2000/01/rdf-schema#comment> "Observable manifestation of a disease or a disorder." .
 <http://ns.inria.fr/ecocontrol/ontology/Symptom> <http://www.w3.org/2000/01/rdf-schema#label> "symptom" .
 # 
 # http://ns.inria.fr/ecocontrol/ontology/Taxon

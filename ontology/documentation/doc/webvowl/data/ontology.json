@@ -10,7 +10,10 @@
     "id" : "3",
     "type" : "owl:Class"
   }, {
-    "id" : "7",
+    "id" : "4",
+    "type" : "owl:Class"
+  }, {
+    "id" : "8",
     "type" : "owl:Class"
   }, {
     "id" : "11",
@@ -19,103 +22,109 @@
     "id" : "14",
     "type" : "owl:Class"
   }, {
-    "id" : "21",
+    "id" : "26",
     "type" : "owl:Class"
   }, {
-    "id" : "8",
+    "id" : "5",
     "type" : "owl:Class"
   }, {
-    "id" : "25",
+    "id" : "31",
+    "type" : "owl:Class"
+  }, {
+    "id" : "12",
+    "type" : "owl:Class"
+  }, {
+    "id" : "7",
+    "type" : "owl:Class"
+  }, {
+    "id" : "23",
+    "type" : "owl:Class"
+  }, {
+    "id" : "36",
     "type" : "owl:Class"
   }, {
     "id" : "10",
     "type" : "owl:Class"
   }, {
-    "id" : "28",
-    "type" : "owl:Class"
-  }, {
-    "id" : "13",
-    "type" : "owl:Class"
-  }, {
-    "id" : "32",
-    "type" : "owl:Class"
-  }, {
     "id" : "16",
     "type" : "owl:Class"
   }, {
-    "id" : "20",
+    "id" : "18",
     "type" : "owl:Class"
   }, {
-    "id" : "31",
+    "id" : "41",
+    "type" : "owl:Class"
+  }, {
+    "id" : "39",
     "type" : "owl:unionOf"
   }, {
-    "id" : "18",
+    "id" : "35",
+    "type" : "owl:Class"
+  }, {
+    "id" : "48",
     "type" : "owl:Class"
   }, {
     "id" : "27",
     "type" : "owl:Class"
   }, {
-    "id" : "37",
-    "type" : "owl:Class"
-  }, {
-    "id" : "22",
-    "type" : "owl:Class"
-  }, {
-    "id" : "52",
+    "id" : "60",
     "type" : "owl:unionOf"
   }, {
-    "id" : "53",
+    "id" : "61",
     "type" : "owl:unionOf"
   }, {
-    "id" : "54",
+    "id" : "62",
     "type" : "owl:unionOf"
-  }, {
-    "id" : "48",
-    "type" : "owl:unionOf"
-  }, {
-    "id" : "49",
-    "type" : "rdfs:Datatype"
   }, {
     "id" : "56",
+    "type" : "owl:unionOf"
+  }, {
+    "id" : "57",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "63",
     "type" : "owl:Thing"
   }, {
     "id" : "1",
     "type" : "owl:Class"
   }, {
-    "id" : "30",
+    "id" : "71",
     "type" : "owl:Class"
   }, {
-    "id" : "64",
-    "type" : "owl:Class"
-  }, {
-    "id" : "63",
+    "id" : "70",
     "type" : "owl:unionOf"
   }, {
-    "id" : "5",
+    "id" : "19",
+    "type" : "owl:Class"
+  }, {
+    "id" : "34",
     "type" : "owl:unionOf"
   }, {
-    "id" : "23",
+    "id" : "21",
     "type" : "owl:Class"
   }, {
-    "id" : "39",
+    "id" : "50",
     "type" : "owl:Class"
   }, {
-    "id" : "26",
+    "id" : "32",
     "type" : "owl:Class"
   }, {
-    "id" : "74",
+    "id" : "13",
     "type" : "owl:Class"
   }, {
-    "id" : "68",
+    "id" : "76",
     "type" : "owl:Class"
   }, {
-    "id" : "44",
+    "id" : "45",
     "type" : "owl:Class"
   }, {
     "id" : "2",
     "type" : "owl:Class"
   }, {
-    "id" : "6",
+    "id" : "38",
+    "type" : "owl:Class"
+  }, {
+    "id" : "25",
     "type" : "owl:Class"
   } ],
   "classAttribute" : [ {
@@ -157,8 +166,8 @@
     "comment" : {
       "undefined" : "An animal (possibly at a development stage) is a parasitoid of an animal (possibly at a development stage) that is itself a parasitoid."
     },
-    "id" : "7",
-    "superClasses" : [ "8" ]
+    "id" : "4",
+    "superClasses" : [ "5" ]
   }, {
     "iri" : "http://ns.inria.fr/ecocontrol/ontology/DevelopmentStage",
     "baseIri" : "http://ns.inria.fr/ecocontrol/ontology",
@@ -169,6 +178,19 @@
     },
     "comment" : {
       "undefined" : "A phase in the life cycle of an organism."
+    },
+    "id" : "8"
+  }, {
+    "iri" : "http://ns.inria.fr/ecocontrol/ontology/PlantAlteration",
+    "baseIri" : "http://ns.inria.fr/ecocontrol/ontology",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "PlantAlteration",
+      "undefined" : "plant alteration"
+    },
+    "subClasses" : [ "12", "13" ],
+    "comment" : {
+      "undefined" : "A plant alteration is either a symptom, i.e. the observable manifestation of a disease or disorder, or a damage, i.e. an alteration that does not necessarily lead to a pathological state."
     },
     "id" : "11"
   }, {
@@ -184,12 +206,12 @@
       }, {
         "identifier" : "example",
         "language" : "undefined",
-        "value" : "Rose leaf affected by black spot disease.",
+        "value" : "Septoriosis affects soft wheat.",
         "type" : "label"
       }, {
         "identifier" : "example",
         "language" : "undefined",
-        "value" : "Septoriosis affects soft wheat.",
+        "value" : "Rose leaf affected by black spot disease.",
         "type" : "label"
       } ]
     },
@@ -198,7 +220,7 @@
       "undefined" : "affliction"
     },
     "comment" : {
-      "undefined" : "An affliction is the result of a disorder or disease that affects a plant (or a plant part, possibly at a development stage) and eventually kills it or not."
+      "undefined" : "An affliction is the result of an unhealthy condition (disease, disorder, or non-pathological condition) that affects a plant (or a plant part, possibly at a development stage) and eventually kills it or not."
     },
     "id" : "14"
   }, {
@@ -209,11 +231,11 @@
       "IRI-based" : "IsNaturalEnemyOf",
       "undefined" : "is natural enemy of"
     },
-    "subClasses" : [ "8", "22", "23" ],
+    "subClasses" : [ "5", "27", "21" ],
     "comment" : {
       "undefined" : "An animal (possibly at a development stage) is a natural enemy of another animal (possibly at a development stage)."
     },
-    "id" : "21"
+    "id" : "26"
   }, {
     "iri" : "http://ns.inria.fr/ecocontrol/ontology/IsParasitoidOf",
     "baseIri" : "http://ns.inria.fr/ecocontrol/ontology",
@@ -235,12 +257,12 @@
       "IRI-based" : "IsParasitoidOf",
       "undefined" : "is parasitoid of"
     },
-    "subClasses" : [ "7" ],
+    "subClasses" : [ "4" ],
     "comment" : {
       "undefined" : "An animal (possibly at a development stage) is a parasitoid of an animal (possibly at a development stage) that it inevitably kills during or at the end of its development. An insect is said to be host of its parasitoid. Likewise, a parasitoid is host of its hyperparasitoid. Parasitoidism is a special case of parasitism in conjunction with predation (but different from PreysOn, which implies a brief relation). Lethality is the norm (majority of cases). If the host does not die, this usually means the death of the parasitoid."
     },
-    "id" : "8",
-    "superClasses" : [ "21" ]
+    "id" : "5",
+    "superClasses" : [ "26" ]
   }, {
     "iri" : "http://ns.inria.fr/ecocontrol/ontology/IsVectorOf",
     "baseIri" : "http://ns.inria.fr/ecocontrol/ontology",
@@ -260,8 +282,21 @@
     "comment" : {
       "undefined" : "An animal is a vector of an animal/microbe (transmitted) for a host plant. The transmitted organism may be pathogenic (but not necessarily) for the host plant. Vector is understood here in the biotic sense, not to be confused with an abiotic vector, which is a means of dissemination (of a pest or pathogen). Vector is a type of commensalism: the transmitted animal is commensal of the vector animal."
     },
-    "id" : "25",
-    "superClasses" : [ "26" ]
+    "id" : "31",
+    "superClasses" : [ "32" ]
+  }, {
+    "iri" : "http://ns.inria.fr/ecocontrol/ontology/Damage",
+    "baseIri" : "http://ns.inria.fr/ecocontrol/ontology",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "Damage",
+      "undefined" : "damage"
+    },
+    "comment" : {
+      "undefined" : "Alteration resulting from an attack (e.g. a lesion, a blister) or an abiotic factor, but that does not lead to a pathological state."
+    },
+    "id" : "12",
+    "superClasses" : [ "11" ]
   }, {
     "iri" : "http://ns.inria.fr/ecocontrol/ontology/IsBeneficialPlantOf",
     "baseIri" : "http://ns.inria.fr/ecocontrol/ontology",
@@ -281,8 +316,33 @@
     "comment" : {
       "undefined" : "Cultivated or non-cultivated plant, intentionally introduced or encouraged or maintained, providing an agronomic or ecological benefit for a crop (called beneficiary). Examples: protecting crops from a bioaggressor, either by directly attracting the bioaggressor (trap plant) to draw it away from the crops, or by attracting auxiliary insects (predators, parasitoids, food insects of vectors, etc.)."
     },
-    "id" : "10",
-    "superClasses" : [ "27" ]
+    "id" : "7",
+    "superClasses" : [ "35" ]
+  }, {
+    "iri" : "http://ns.inria.fr/ecocontrol/ontology/BioticCondition",
+    "baseIri" : "http://ns.inria.fr/ecocontrol/ontology",
+    "instances" : 0,
+    "annotations" : {
+      "example" : [ {
+        "identifier" : "example",
+        "language" : "undefined",
+        "value" : "The citrus mite causes acoriosis of the lemon tree.",
+        "type" : "label"
+      }, {
+        "identifier" : "example",
+        "language" : "undefined",
+        "value" : "Xylella fastidiosa causes Pierce's disease of the grapevine.",
+        "type" : "label"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "BioticCondition",
+      "undefined" : "biotic condition"
+    },
+    "comment" : {
+      "undefined" : "An organism (possibly at a development stage) causes a condition for a host plant (or a plant part, possibly at a development stage). The condition may be a disease or a simple damage. Constraint: either the condition or the plant must be explicitly known (both cannot be anonymous at the same time)."
+    },
+    "id" : "23"
   }, {
     "iri" : "http://ns.inria.fr/ecocontrol/ontology/IsPrimaryHostPlantOf",
     "baseIri" : "http://ns.inria.fr/ecocontrol/ontology",
@@ -302,8 +362,8 @@
     "comment" : {
       "undefined" : "Main cultivated plant on which a pest, a pathogen or an organism develops, reproduces or causes damage in an optimal way. Often the target crop or the most susceptible plant."
     },
-    "id" : "28",
-    "superClasses" : [ "27" ]
+    "id" : "36",
+    "superClasses" : [ "35" ]
   }, {
     "iri" : "http://ns.inria.fr/ecocontrol/ontology/IsHyperParasiteOf",
     "baseIri" : "http://ns.inria.fr/ecocontrol/ontology",
@@ -315,33 +375,8 @@
     "comment" : {
       "undefined" : "An animal (possibly at a development stage) is a parasite of an animal (possibly at a development stage), itself a parasite of another animal."
     },
-    "id" : "13",
-    "superClasses" : [ "23" ]
-  }, {
-    "iri" : "http://ns.inria.fr/ecocontrol/ontology/Manifestation",
-    "baseIri" : "http://ns.inria.fr/ecocontrol/ontology",
-    "instances" : 0,
-    "annotations" : {
-      "example" : [ {
-        "identifier" : "example",
-        "language" : "undefined",
-        "value" : "Symptoms manifest as the appearance of punctiform spots visible on both sides of the orange tree leaf.",
-        "type" : "label"
-      }, {
-        "identifier" : "example",
-        "language" : "undefined",
-        "value" : "Leaf chlorosis affects the leaf of the grapevine.",
-        "type" : "label"
-      } ]
-    },
-    "label" : {
-      "IRI-based" : "Manifestation",
-      "undefined" : "manifestation"
-    },
-    "comment" : {
-      "undefined" : "A symptom is the manifestation of a disorder or disease for a particular plant (or a plant part, possibly at a development stage)."
-    },
-    "id" : "32"
+    "id" : "10",
+    "superClasses" : [ "21" ]
   }, {
     "iri" : "http://ns.inria.fr/ecocontrol/ontology/PlantPart",
     "baseIri" : "http://ns.inria.fr/ecocontrol/ontology",
@@ -355,6 +390,31 @@
     },
     "id" : "16"
   }, {
+    "iri" : "http://ns.inria.fr/ecocontrol/ontology/Manifestation",
+    "baseIri" : "http://ns.inria.fr/ecocontrol/ontology",
+    "instances" : 0,
+    "annotations" : {
+      "example" : [ {
+        "identifier" : "example",
+        "language" : "undefined",
+        "value" : "Leaf chlorosis affects the leaf of the grapevine.",
+        "type" : "label"
+      }, {
+        "identifier" : "example",
+        "language" : "undefined",
+        "value" : "Symptoms manifest as the appearance of punctiform spots visible on both sides of the orange tree leaf.",
+        "type" : "label"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "Manifestation",
+      "undefined" : "manifestation"
+    },
+    "comment" : {
+      "undefined" : "A plant alteration (symptom or damage) is the manifestation of a condition for a particular plant (or a plant part, possibly at a development stage). A symptom is the manifestation of a disease or disorder, whereas a damage is the manifestation of an unhealthy state that is not necessarily pathological."
+    },
+    "id" : "18"
+  }, {
     "iri" : "http://ns.inria.fr/ecocontrol/ontology/Disease",
     "baseIri" : "http://ns.inria.fr/ecocontrol/ontology",
     "instances" : 0,
@@ -365,8 +425,8 @@
     "comment" : {
       "undefined" : "Pathological state resulting from a biotic cause."
     },
-    "id" : "20",
-    "superClasses" : [ "6" ]
+    "id" : "41",
+    "superClasses" : [ "19" ]
   }, {
     "iri" : "http://ns.inria.fr/ecocontrol/ontology/PlantOrPlantPart",
     "baseIri" : "http://ns.inria.fr/ecocontrol/ontology",
@@ -380,32 +440,7 @@
       "undefined" : "Either a plant or a part of a plant."
     },
     "attributes" : [ "union" ],
-    "id" : "31"
-  }, {
-    "iri" : "http://ns.inria.fr/ecocontrol/ontology/BioticDisorder",
-    "baseIri" : "http://ns.inria.fr/ecocontrol/ontology",
-    "instances" : 0,
-    "annotations" : {
-      "example" : [ {
-        "identifier" : "example",
-        "language" : "undefined",
-        "value" : "Xylella fastidiosa causes Pierce's disease of the grapevine.",
-        "type" : "label"
-      }, {
-        "identifier" : "example",
-        "language" : "undefined",
-        "value" : "The citrus mite causes acoriosis of the lemon tree.",
-        "type" : "label"
-      } ]
-    },
-    "label" : {
-      "IRI-based" : "BioticDisorder",
-      "undefined" : "biotic disorder"
-    },
-    "comment" : {
-      "undefined" : "An animal or a microbe (possibly at a development stage) causes a disease for a host plant (or a plant part, possibly at a development stage). Constraint: either the disease or the plant must be explicitly known (both cannot be anonymous at the same time)."
-    },
-    "id" : "18"
+    "id" : "39"
   }, {
     "iri" : "http://ns.inria.fr/ecocontrol/ontology/IsHostPlantOf",
     "baseIri" : "http://ns.inria.fr/ecocontrol/ontology",
@@ -414,11 +449,11 @@
       "IRI-based" : "IsHostPlantOf",
       "undefined" : "is host plant of"
     },
-    "subClasses" : [ "44", "39", "37", "10", "28" ],
+    "subClasses" : [ "45", "50", "48", "7", "36" ],
     "comment" : {
       "undefined" : "Generic relation between a plant and the organism that it harbors."
     },
-    "id" : "27"
+    "id" : "35"
   }, {
     "iri" : "http://ns.inria.fr/ecocontrol/ontology/IsReservoirOf",
     "baseIri" : "http://ns.inria.fr/ecocontrol/ontology",
@@ -438,8 +473,8 @@
     "comment" : {
       "undefined" : "A reservoir plant is a non-cultivated plant: wild, become wild (e.g. abandoned vine crop), or adventice, which harbors and maintains (often permanently or cyclically) a potential source of contamination for cultivated plants. This excludes auxiliary plants, which have a positive role and are used for it. In ecology, the term alternative host plant is rather used (more general than refuge or reservoir)."
     },
-    "id" : "37",
-    "superClasses" : [ "27" ]
+    "id" : "48",
+    "superClasses" : [ "35" ]
   }, {
     "iri" : "http://ns.inria.fr/ecocontrol/ontology/PreysOn",
     "baseIri" : "http://ns.inria.fr/ecocontrol/ontology",
@@ -459,39 +494,39 @@
     "comment" : {
       "undefined" : "An animal (possibly at a development stage) is a predator of an animal (possibly at a development stage). The relation is brief, unlike parasitoidism, which lasts for the duration of the parasitoid's stage."
     },
-    "id" : "22",
-    "superClasses" : [ "21" ]
+    "id" : "27",
+    "superClasses" : [ "26" ]
   }, {
     "instances" : 0,
-    "union" : [ "26", "21" ],
+    "union" : [ "32", "26" ],
     "attributes" : [ "union", "anonymous" ],
-    "id" : "52"
+    "id" : "60"
   }, {
     "instances" : 0,
-    "union" : [ "18", "3", "27", "25" ],
+    "union" : [ "3", "35", "31", "23" ],
     "attributes" : [ "union", "anonymous" ],
-    "id" : "53"
+    "id" : "61"
   }, {
     "instances" : 0,
-    "union" : [ "3", "39" ],
+    "union" : [ "3", "50" ],
     "attributes" : [ "union", "anonymous" ],
-    "id" : "54"
+    "id" : "62"
   }, {
     "instances" : 0,
-    "union" : [ "14", "21" ],
+    "union" : [ "14", "26" ],
     "attributes" : [ "union", "anonymous" ],
-    "id" : "48"
+    "id" : "56"
   }, {
     "iri" : "http://www.w3.org/2001/XMLSchema#decimal",
     "baseIri" : "http://www.w3.org/2001/XMLSchema",
-    "id" : "49",
+    "id" : "57",
     "label" : {
       "IRI-based" : "decimal"
     }
   }, {
     "iri" : "http://www.w3.org/2002/07/owl#Thing",
     "baseIri" : "http://owl2vowl.de",
-    "id" : "56",
+    "id" : "63",
     "label" : {
       "undefined" : "Thing"
     }
@@ -509,31 +544,6 @@
     "id" : "1",
     "superClasses" : [ "2" ]
   }, {
-    "iri" : "http://ns.inria.fr/ecocontrol/ontology/AbioticDisorder",
-    "baseIri" : "http://ns.inria.fr/ecocontrol/ontology",
-    "instances" : 0,
-    "annotations" : {
-      "example" : [ {
-        "identifier" : "example",
-        "language" : "undefined",
-        "value" : "The plants are affected by leaf chlorosis, it is due to lack of sunlight.",
-        "type" : "label"
-      }, {
-        "identifier" : "example",
-        "language" : "undefined",
-        "value" : "The leaves burned/dried because of frost.",
-        "type" : "label"
-      } ]
-    },
-    "label" : {
-      "IRI-based" : "AbioticDisorder",
-      "undefined" : "abiotic disorder"
-    },
-    "comment" : {
-      "undefined" : "An abiotic factor causes a disorder for a plant (or a plant part, possibly at a development stage)."
-    },
-    "id" : "30"
-  }, {
     "iri" : "http://ns.inria.fr/ecocontrol/ontology/Periodicity",
     "baseIri" : "http://ns.inria.fr/ecocontrol/ontology",
     "instances" : 0,
@@ -542,19 +552,32 @@
       "undefined" : "time periodicity"
     },
     "comment" : {
-      "undefined" : "A period of time, e.g. a seasonal, a month of the year, or other type of repetition."
+      "undefined" : "Broad term denoting a period of time, e.g. a season, a month of the year, or other type of repetition, but also a refuge function like overwintering, aestivation, diapause."
     },
-    "id" : "64"
+    "id" : "71"
   }, {
     "instances" : 0,
-    "union" : [ "32", "14" ],
+    "union" : [ "18", "14" ],
     "attributes" : [ "union", "anonymous" ],
-    "id" : "63"
+    "id" : "70"
+  }, {
+    "iri" : "http://ns.inria.fr/ecocontrol/ontology/Condition",
+    "baseIri" : "http://ns.inria.fr/ecocontrol/ontology",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "Condition",
+      "undefined" : "condition"
+    },
+    "subClasses" : [ "41", "25" ],
+    "comment" : {
+      "undefined" : "State of a plant (or a plant part, possibly at a development stage) that deviates from the healthy state. It may be a disease or a disorder, but may also be a simple local damage."
+    },
+    "id" : "19"
   }, {
     "instances" : 0,
-    "union" : [ "30", "14" ],
+    "union" : [ "14", "38", "23" ],
     "attributes" : [ "union", "anonymous" ],
-    "id" : "5"
+    "id" : "34"
   }, {
     "iri" : "http://ns.inria.fr/ecocontrol/ontology/IsParasiteOf",
     "baseIri" : "http://ns.inria.fr/ecocontrol/ontology",
@@ -571,12 +594,12 @@
       "IRI-based" : "IsParasiteOf",
       "undefined" : "is parasite of"
     },
-    "subClasses" : [ "13" ],
+    "subClasses" : [ "10" ],
     "comment" : {
       "undefined" : "An animal (possibly at a development stage) is a parasite of an animal (possibly at a development stage). Lethality is not necessary for the parasite (unlike parasitoidism), even though the host may die in some cases."
     },
-    "id" : "23",
-    "superClasses" : [ "21" ]
+    "id" : "21",
+    "superClasses" : [ "26" ]
   }, {
     "iri" : "http://ns.inria.fr/ecocontrol/ontology/IsRefugeOf",
     "baseIri" : "http://ns.inria.fr/ecocontrol/ontology",
@@ -601,8 +624,8 @@
     "comment" : {
       "undefined" : "A refuge plant is a non-cultivated plant, offering habitat, food (sap, alternative prey) or protection (egg-laying site) to a harmful or beneficial insect, during unfavorable conditions (cold, drought, temporary absence of the crop). The insect can be a pest, a vector (itself host of the pest or pathogen of something else), or a parasitoid of a pest."
     },
-    "id" : "39",
-    "superClasses" : [ "27" ]
+    "id" : "50",
+    "superClasses" : [ "35" ]
   }, {
     "iri" : "http://ns.inria.fr/ecocontrol/ontology/IsCommensalOf",
     "baseIri" : "http://ns.inria.fr/ecocontrol/ontology",
@@ -624,11 +647,11 @@
       "IRI-based" : "IsCommensalOf",
       "undefined" : "is commensal of"
     },
-    "subClasses" : [ "25" ],
+    "subClasses" : [ "31" ],
     "comment" : {
       "undefined" : "An animal or microbe is a commensal of an animal. The commensal (the species that benefits from the association) may obtain from the host nutrients, shelter, support or a means of locomotion. The host is not significantly affected."
     },
-    "id" : "26"
+    "id" : "32"
   }, {
     "iri" : "http://ns.inria.fr/ecocontrol/ontology/Symptom",
     "baseIri" : "http://ns.inria.fr/ecocontrol/ontology",
@@ -638,9 +661,10 @@
       "undefined" : "symptom"
     },
     "comment" : {
-      "undefined" : "A sign of a disease or disorder."
+      "undefined" : "Observable manifestation of a disease or a disorder."
     },
-    "id" : "74"
+    "id" : "13",
+    "superClasses" : [ "11" ]
   }, {
     "iri" : "http://ns.inria.fr/ecocontrol/ontology/AbioticFactor",
     "baseIri" : "http://ns.inria.fr/ecocontrol/ontology",
@@ -652,7 +676,7 @@
     "comment" : {
       "undefined" : "A non-biological factor affecting an organism or ecosystem."
     },
-    "id" : "68"
+    "id" : "76"
   }, {
     "iri" : "http://ns.inria.fr/ecocontrol/ontology/IsAlternativeHostPlantOf",
     "baseIri" : "http://ns.inria.fr/ecocontrol/ontology",
@@ -664,8 +688,8 @@
     "comment" : {
       "undefined" : "Secondary plant that supports a pest, a pathogen or an organism during at least one stage of its life cycle, in the absence of the primary host plant. Often used during an unfavorable period (e.g. winter) or for a specific phase of the cycle (e.g. sexual reproduction for some pathogens)."
     },
-    "id" : "44",
-    "superClasses" : [ "27" ]
+    "id" : "45",
+    "superClasses" : [ "35" ]
   }, {
     "iri" : "http://ns.inria.fr/ecocontrol/ontology/Taxon",
     "baseIri" : "http://ns.inria.fr/ecocontrol/ontology",
@@ -680,6 +704,31 @@
     },
     "id" : "2"
   }, {
+    "iri" : "http://ns.inria.fr/ecocontrol/ontology/AbioticCondition",
+    "baseIri" : "http://ns.inria.fr/ecocontrol/ontology",
+    "instances" : 0,
+    "annotations" : {
+      "example" : [ {
+        "identifier" : "example",
+        "language" : "undefined",
+        "value" : "The leaves burned/dried because of frost.",
+        "type" : "label"
+      }, {
+        "identifier" : "example",
+        "language" : "undefined",
+        "value" : "The plants are affected by leaf chlorosis, it is due to lack of sunlight.",
+        "type" : "label"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "AbioticCondition",
+      "undefined" : "abiotic condition"
+    },
+    "comment" : {
+      "undefined" : "An abiotic factor causes a condition for a plant (or a plant part, possibly at a development stage). The condition may be a disorder or a simple damage."
+    },
+    "id" : "38"
+  }, {
     "iri" : "http://ns.inria.fr/ecocontrol/ontology/Disorder",
     "baseIri" : "http://ns.inria.fr/ecocontrol/ontology",
     "instances" : 0,
@@ -687,23 +736,20 @@
       "IRI-based" : "Disorder",
       "undefined" : "disorder"
     },
-    "subClasses" : [ "20" ],
     "comment" : {
-      "undefined" : "Pathological state resulting from a biotic cause (disease) or an abiotic or physiological cause (nutritional disorder, drought)."
+      "undefined" : "Pathological state resulting from an abiotic or physiological cause."
     },
-    "id" : "6"
+    "id" : "25",
+    "superClasses" : [ "19" ]
   } ],
   "property" : [ {
     "id" : "0",
     "type" : "owl:objectProperty"
   }, {
-    "id" : "4",
+    "id" : "6",
     "type" : "owl:objectProperty"
   }, {
     "id" : "9",
-    "type" : "owl:objectProperty"
-  }, {
-    "id" : "12",
     "type" : "owl:objectProperty"
   }, {
     "id" : "15",
@@ -712,34 +758,31 @@
     "id" : "17",
     "type" : "owl:objectProperty"
   }, {
-    "id" : "19",
+    "id" : "20",
     "type" : "rdfs:SubClassOf"
   }, {
+    "id" : "22",
+    "type" : "owl:objectProperty"
+  }, {
     "id" : "24",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "28",
     "type" : "owl:objectProperty"
   }, {
     "id" : "29",
-    "type" : "owl:objectProperty"
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "30",
+    "type" : "rdfs:SubClassOf"
   }, {
     "id" : "33",
-    "type" : "rdfs:SubClassOf"
+    "type" : "owl:objectProperty"
   }, {
-    "id" : "34",
-    "type" : "rdfs:SubClassOf"
-  }, {
-    "id" : "35",
-    "type" : "rdfs:SubClassOf"
-  }, {
-    "id" : "36",
-    "type" : "rdfs:SubClassOf"
-  }, {
-    "id" : "38",
-    "type" : "rdfs:SubClassOf"
+    "id" : "37",
+    "type" : "owl:objectProperty"
   }, {
     "id" : "40",
-    "type" : "rdfs:SubClassOf"
-  }, {
-    "id" : "41",
     "type" : "rdfs:SubClassOf"
   }, {
     "id" : "42",
@@ -748,70 +791,64 @@
     "id" : "43",
     "type" : "rdfs:SubClassOf"
   }, {
-    "id" : "45",
+    "id" : "44",
     "type" : "rdfs:SubClassOf"
   }, {
     "id" : "46",
-    "type" : "owl:objectProperty"
+    "type" : "rdfs:SubClassOf"
   }, {
     "id" : "47",
-    "type" : "owl:datatypeProperty"
+    "type" : "rdfs:SubClassOf"
   }, {
-    "id" : "50",
-    "type" : "owl:objectProperty"
+    "id" : "49",
+    "type" : "rdfs:SubClassOf"
   }, {
     "id" : "51",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "52",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "53",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "54",
     "type" : "owl:objectProperty"
   }, {
     "id" : "55",
-    "type" : "owl:objectProperty"
-  }, {
-    "id" : "57",
-    "type" : "rdfs:SubClassOf"
+    "type" : "owl:datatypeProperty"
   }, {
     "id" : "58",
-    "type" : "rdfs:SubClassOf"
+    "type" : "owl:objectProperty"
   }, {
     "id" : "59",
     "type" : "owl:objectProperty"
   }, {
-    "id" : "60",
-    "type" : "owl:objectProperty"
-  }, {
-    "id" : "61",
-    "type" : "owl:objectProperty"
-  }, {
-    "id" : "62",
-    "type" : "owl:objectProperty"
+    "id" : "64",
+    "type" : "rdfs:SubClassOf"
   }, {
     "id" : "65",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "66",
     "type" : "owl:objectProperty"
   }, {
     "id" : "67",
     "type" : "owl:objectProperty"
   }, {
+    "id" : "68",
+    "type" : "owl:objectProperty"
+  }, {
     "id" : "69",
-    "type" : "owl:objectProperty"
-  }, {
-    "id" : "70",
-    "type" : "owl:objectProperty"
-  }, {
-    "id" : "71",
     "type" : "owl:objectProperty"
   }, {
     "id" : "72",
     "type" : "owl:objectProperty"
   }, {
-    "id" : "66",
+    "id" : "74",
     "type" : "owl:objectProperty"
   }, {
     "id" : "75",
-    "type" : "owl:objectProperty"
-  }, {
-    "id" : "76",
-    "type" : "owl:objectProperty"
-  }, {
-    "id" : "73",
     "type" : "owl:objectProperty"
   }, {
     "id" : "77",
@@ -820,7 +857,25 @@
     "id" : "78",
     "type" : "owl:objectProperty"
   }, {
+    "id" : "73",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "80",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "81",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "82",
+    "type" : "owl:objectProperty"
+  }, {
     "id" : "79",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "83",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "84",
     "type" : "owl:objectProperty"
   } ],
   "propertyAttribute" : [ {
@@ -838,20 +893,6 @@
     "attributes" : [ "object" ],
     "id" : "0"
   }, {
-    "iri" : "http://ns.inria.fr/ecocontrol/ontology/disorder",
-    "baseIri" : "http://ns.inria.fr/ecocontrol/ontology",
-    "range" : "6",
-    "label" : {
-      "IRI-based" : "disorder",
-      "undefined" : "disorder"
-    },
-    "domain" : "5",
-    "comment" : {
-      "undefined" : "A disorder resulting from an affliction or abiotic factor."
-    },
-    "attributes" : [ "object" ],
-    "id" : "4"
-  }, {
     "iri" : "http://ns.inria.fr/ecocontrol/ontology/beneficiary",
     "baseIri" : "http://ns.inria.fr/ecocontrol/ontology",
     "range" : "2",
@@ -859,12 +900,12 @@
       "IRI-based" : "beneficiary",
       "undefined" : "beneficiary"
     },
-    "domain" : "10",
+    "domain" : "7",
     "comment" : {
       "undefined" : "The (other) crop that receives the agronomic or ecological benefit."
     },
     "attributes" : [ "object" ],
-    "id" : "9"
+    "id" : "6"
   }, {
     "iri" : "http://ns.inria.fr/ecocontrol/ontology/hyperparasite",
     "baseIri" : "http://ns.inria.fr/ecocontrol/ontology",
@@ -873,9 +914,9 @@
       "IRI-based" : "hyperparasite",
       "undefined" : "hyperparasite"
     },
-    "domain" : "13",
+    "domain" : "10",
     "attributes" : [ "object" ],
-    "id" : "12"
+    "id" : "9"
   }, {
     "iri" : "http://ns.inria.fr/ecocontrol/ontology/partOf",
     "baseIri" : "http://ns.inria.fr/ecocontrol/ontology",
@@ -888,6 +929,25 @@
     "attributes" : [ "object" ],
     "id" : "15"
   }, {
+    "iri" : "http://ns.inria.fr/ecocontrol/ontology/diagnosis",
+    "baseIri" : "http://ns.inria.fr/ecocontrol/ontology",
+    "range" : "19",
+    "label" : {
+      "IRI-based" : "diagnosis",
+      "undefined" : "has diagnosis"
+    },
+    "domain" : "18",
+    "comment" : {
+      "undefined" : "A condition diagnosed from the manifestation of a plant alteration."
+    },
+    "attributes" : [ "object" ],
+    "id" : "17"
+  }, {
+    "range" : "21",
+    "domain" : "10",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "20"
+  }, {
     "iri" : "http://ns.inria.fr/ecocontrol/ontology/agent",
     "baseIri" : "http://ns.inria.fr/ecocontrol/ontology",
     "range" : "2",
@@ -895,17 +955,17 @@
       "IRI-based" : "agent",
       "undefined" : "agent"
     },
-    "domain" : "18",
+    "domain" : "23",
     "comment" : {
-      "undefined" : "The organism causing a disease."
+      "undefined" : "The organism (possibly at a development stage) causing a condition."
     },
     "attributes" : [ "object" ],
-    "id" : "17"
+    "id" : "22"
   }, {
-    "range" : "6",
-    "domain" : "20",
-    "attributes" : [ "object", "anonymous" ],
-    "id" : "19"
+    "range" : "19",
+    "domain" : "25",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "24"
   }, {
     "iri" : "http://ns.inria.fr/ecocontrol/ontology/target",
     "baseIri" : "http://ns.inria.fr/ecocontrol/ontology",
@@ -914,76 +974,100 @@
       "IRI-based" : "target",
       "undefined" : "target"
     },
-    "domain" : "21",
+    "domain" : "26",
     "comment" : {
       "undefined" : "To be completed"
     },
     "attributes" : [ "object" ],
-    "id" : "24"
+    "id" : "28"
+  }, {
+    "range" : "2",
+    "domain" : "1",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "29"
+  }, {
+    "range" : "32",
+    "domain" : "31",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "30"
+  }, {
+    "iri" : "http://ns.inria.fr/ecocontrol/ontology/condition",
+    "baseIri" : "http://ns.inria.fr/ecocontrol/ontology",
+    "range" : "19",
+    "label" : {
+      "IRI-based" : "condition",
+      "undefined" : "condition"
+    },
+    "domain" : "34",
+    "comment" : {
+      "undefined" : "The plant health condition involved in an affliction, caused by a biotic or abiotic factor."
+    },
+    "attributes" : [ "object" ],
+    "id" : "33"
   }, {
     "iri" : "http://ns.inria.fr/ecocontrol/ontology/object",
     "baseIri" : "http://ns.inria.fr/ecocontrol/ontology",
-    "range" : "31",
+    "range" : "39",
     "label" : {
       "IRI-based" : "object",
       "undefined" : "object"
     },
-    "domain" : "30",
+    "domain" : "38",
     "comment" : {
       "undefined" : "The plant (or a plant part) that is affected by an abiotic factor."
     },
     "attributes" : [ "object" ],
-    "id" : "29"
+    "id" : "37"
   }, {
-    "range" : "26",
-    "domain" : "25",
-    "attributes" : [ "object", "anonymous" ],
-    "id" : "33"
-  }, {
-    "range" : "23",
-    "domain" : "13",
-    "attributes" : [ "object", "anonymous" ],
-    "id" : "34"
-  }, {
-    "range" : "2",
-    "domain" : "1",
-    "attributes" : [ "object", "anonymous" ],
-    "id" : "35"
-  }, {
-    "range" : "27",
-    "domain" : "37",
-    "attributes" : [ "object", "anonymous" ],
-    "id" : "36"
-  }, {
-    "range" : "27",
-    "domain" : "39",
-    "attributes" : [ "object", "anonymous" ],
-    "id" : "38"
-  }, {
-    "range" : "27",
-    "domain" : "28",
-    "attributes" : [ "object", "anonymous" ],
+    "range" : "35",
+    "domain" : "36",
+    "attributes" : [ "anonymous", "object" ],
     "id" : "40"
   }, {
-    "range" : "27",
-    "domain" : "10",
-    "attributes" : [ "object", "anonymous" ],
-    "id" : "41"
-  }, {
-    "range" : "21",
-    "domain" : "23",
-    "attributes" : [ "object", "anonymous" ],
+    "range" : "35",
+    "domain" : "7",
+    "attributes" : [ "anonymous", "object" ],
     "id" : "42"
   }, {
-    "range" : "27",
-    "domain" : "44",
-    "attributes" : [ "object", "anonymous" ],
+    "range" : "19",
+    "domain" : "41",
+    "attributes" : [ "anonymous", "object" ],
     "id" : "43"
   }, {
-    "range" : "8",
-    "domain" : "7",
-    "attributes" : [ "object", "anonymous" ],
-    "id" : "45"
+    "range" : "35",
+    "domain" : "45",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "44"
+  }, {
+    "range" : "5",
+    "domain" : "4",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "46"
+  }, {
+    "range" : "35",
+    "domain" : "48",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "47"
+  }, {
+    "range" : "35",
+    "domain" : "50",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "49"
+  }, {
+    "range" : "26",
+    "domain" : "5",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "51"
+  }, {
+    "range" : "26",
+    "domain" : "21",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "52"
+  }, {
+    "range" : "26",
+    "domain" : "27",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "53"
   }, {
     "iri" : "http://ns.inria.fr/ecocontrol/ontology/parasite",
     "baseIri" : "http://ns.inria.fr/ecocontrol/ontology",
@@ -992,23 +1076,23 @@
       "IRI-based" : "parasite",
       "undefined" : "parasite"
     },
-    "domain" : "23",
+    "domain" : "21",
     "attributes" : [ "object" ],
-    "id" : "46"
+    "id" : "54"
   }, {
     "iri" : "http://ns.inria.fr/ecocontrol/ontology/hasLethality",
     "baseIri" : "http://ns.inria.fr/ecocontrol/ontology",
-    "range" : "49",
+    "range" : "57",
     "label" : {
       "IRI-based" : "hasLethality",
       "undefined" : "has lethality"
     },
-    "domain" : "48",
+    "domain" : "56",
     "comment" : {
       "undefined" : "To be completed"
     },
     "attributes" : [ "datatype" ],
-    "id" : "47"
+    "id" : "55"
   }, {
     "iri" : "http://ns.inria.fr/ecocontrol/ontology/harbored",
     "baseIri" : "http://ns.inria.fr/ecocontrol/ontology",
@@ -1017,16 +1101,16 @@
       "IRI-based" : "harbored",
       "undefined" : "harbored"
     },
-    "domain" : "27",
+    "domain" : "35",
     "comment" : {
       "undefined" : "The organism that is harbored."
     },
     "attributes" : [ "object" ],
-    "id" : "50"
+    "id" : "58"
   }, {
     "iri" : "http://ns.inria.fr/ecocontrol/ontology/hasStage",
     "baseIri" : "http://ns.inria.fr/ecocontrol/ontology",
-    "range" : "11",
+    "range" : "8",
     "label" : {
       "IRI-based" : "hasStage",
       "undefined" : "has stage"
@@ -1036,31 +1120,17 @@
       "undefined" : "The development stage that applies to the taxon."
     },
     "attributes" : [ "object" ],
-    "id" : "51"
+    "id" : "59"
   }, {
-    "iri" : "http://ns.inria.fr/ecocontrol/ontology/disease",
-    "baseIri" : "http://ns.inria.fr/ecocontrol/ontology",
-    "range" : "20",
-    "label" : {
-      "IRI-based" : "disease",
-      "undefined" : "disease"
-    },
-    "domain" : "18",
-    "comment" : {
-      "undefined" : "The disease caused by an organism to a plant."
-    },
-    "attributes" : [ "object" ],
-    "id" : "55"
+    "range" : "11",
+    "domain" : "12",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "64"
   }, {
-    "range" : "21",
-    "domain" : "8",
-    "attributes" : [ "object", "anonymous" ],
-    "id" : "57"
-  }, {
-    "range" : "21",
-    "domain" : "22",
-    "attributes" : [ "object", "anonymous" ],
-    "id" : "58"
+    "range" : "11",
+    "domain" : "13",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "65"
   }, {
     "iri" : "http://ns.inria.fr/ecocontrol/ontology/parasitoid",
     "baseIri" : "http://ns.inria.fr/ecocontrol/ontology",
@@ -1069,9 +1139,9 @@
       "IRI-based" : "parasitoid",
       "undefined" : "parasitoid"
     },
-    "domain" : "8",
+    "domain" : "5",
     "attributes" : [ "object" ],
-    "id" : "59"
+    "id" : "66"
   }, {
     "iri" : "http://ns.inria.fr/ecocontrol/ontology/pest",
     "baseIri" : "http://ns.inria.fr/ecocontrol/ontology",
@@ -1085,7 +1155,7 @@
       "undefined" : "The organism that attacks a plant."
     },
     "attributes" : [ "object" ],
-    "id" : "60"
+    "id" : "67"
   }, {
     "iri" : "http://ns.inria.fr/ecocontrol/ontology/predator",
     "baseIri" : "http://ns.inria.fr/ecocontrol/ontology",
@@ -1094,66 +1164,38 @@
       "IRI-based" : "predator",
       "undefined" : "predator"
     },
-    "domain" : "22",
+    "domain" : "27",
     "attributes" : [ "object" ],
-    "id" : "61"
+    "id" : "68"
   }, {
     "iri" : "http://ns.inria.fr/ecocontrol/ontology/affects",
     "baseIri" : "http://ns.inria.fr/ecocontrol/ontology",
-    "range" : "31",
+    "range" : "39",
     "label" : {
       "IRI-based" : "affects",
       "undefined" : "affects"
     },
-    "domain" : "63",
+    "domain" : "70",
     "comment" : {
       "undefined" : "The plant (or a plant part, possibly at a development stage) that is affected by an affliction or manifestation."
     },
     "attributes" : [ "object" ],
-    "id" : "62"
+    "id" : "69"
   }, {
     "iri" : "http://ns.inria.fr/ecocontrol/ontology/hostPlant",
     "baseIri" : "http://ns.inria.fr/ecocontrol/ontology",
-    "range" : "31",
+    "range" : "39",
     "label" : {
       "IRI-based" : "hostPlant",
       "undefined" : "host plant"
     },
-    "superproperty" : [ "66" ],
-    "domain" : "53",
+    "superproperty" : [ "73" ],
+    "domain" : "61",
     "comment" : {
       "undefined" : "The plant that harbors another organism."
     },
     "attributes" : [ "object" ],
-    "id" : "65"
-  }, {
-    "iri" : "http://ns.inria.fr/ecocontrol/ontology/cause",
-    "baseIri" : "http://ns.inria.fr/ecocontrol/ontology",
-    "range" : "68",
-    "label" : {
-      "IRI-based" : "cause",
-      "undefined" : "cause"
-    },
-    "domain" : "30",
-    "comment" : {
-      "undefined" : "The abiotic factor that causes a disorder."
-    },
-    "attributes" : [ "object" ],
-    "id" : "67"
-  }, {
-    "iri" : "http://ns.inria.fr/ecocontrol/ontology/hasDiagnosis",
-    "baseIri" : "http://ns.inria.fr/ecocontrol/ontology",
-    "range" : "6",
-    "label" : {
-      "IRI-based" : "hasDiagnosis",
-      "undefined" : "has diagnosis"
-    },
-    "domain" : "32",
-    "comment" : {
-      "undefined" : "A disorder or disease diagnosed for the manifestation of a symptom."
-    },
-    "attributes" : [ "object" ],
-    "id" : "69"
+    "id" : "72"
   }, {
     "iri" : "http://ns.inria.fr/ecocontrol/ontology/enemy",
     "baseIri" : "http://ns.inria.fr/ecocontrol/ontology",
@@ -1162,9 +1204,23 @@
       "IRI-based" : "enemy",
       "undefined" : "enemy"
     },
-    "domain" : "21",
+    "domain" : "26",
     "attributes" : [ "object" ],
-    "id" : "70"
+    "id" : "74"
+  }, {
+    "iri" : "http://ns.inria.fr/ecocontrol/ontology/cause",
+    "baseIri" : "http://ns.inria.fr/ecocontrol/ontology",
+    "range" : "76",
+    "label" : {
+      "IRI-based" : "cause",
+      "undefined" : "cause"
+    },
+    "domain" : "38",
+    "comment" : {
+      "undefined" : "The abiotic factor that causes a condition."
+    },
+    "attributes" : [ "object" ],
+    "id" : "75"
   }, {
     "iri" : "http://ns.inria.fr/ecocontrol/ontology/transmitted",
     "baseIri" : "http://ns.inria.fr/ecocontrol/ontology",
@@ -1173,12 +1229,12 @@
       "IRI-based" : "transmitted",
       "undefined" : "transmitted"
     },
-    "domain" : "25",
+    "domain" : "31",
     "comment" : {
       "undefined" : "The organism that is transmitted by a vector."
     },
     "attributes" : [ "object" ],
-    "id" : "71"
+    "id" : "77"
   }, {
     "iri" : "http://ns.inria.fr/ecocontrol/ontology/vector",
     "baseIri" : "http://ns.inria.fr/ecocontrol/ontology",
@@ -1187,12 +1243,12 @@
       "IRI-based" : "vector",
       "undefined" : "vector"
     },
-    "domain" : "25",
+    "domain" : "31",
     "comment" : {
       "undefined" : "Transmitting organism."
     },
     "attributes" : [ "object" ],
-    "id" : "72"
+    "id" : "78"
   }, {
     "iri" : "http://ns.inria.fr/ecocontrol/ontology/host",
     "baseIri" : "http://ns.inria.fr/ecocontrol/ontology",
@@ -1201,13 +1257,13 @@
       "IRI-based" : "host",
       "undefined" : "host"
     },
-    "domain" : "56",
-    "subproperty" : [ "73", "65" ],
+    "domain" : "63",
+    "subproperty" : [ "79", "72" ],
     "comment" : {
       "undefined" : "The organism that harbors another organism."
     },
     "attributes" : [ "object" ],
-    "id" : "66"
+    "id" : "73"
   }, {
     "iri" : "http://ns.inria.fr/ecocontrol/ontology/hyperparasitoid",
     "baseIri" : "http://ns.inria.fr/ecocontrol/ontology",
@@ -1216,38 +1272,23 @@
       "IRI-based" : "hyperparasitoid",
       "undefined" : "hyperparasitoid"
     },
-    "domain" : "7",
+    "domain" : "4",
     "attributes" : [ "object" ],
-    "id" : "75"
+    "id" : "80"
   }, {
     "iri" : "http://ns.inria.fr/ecocontrol/ontology/periodicity",
     "baseIri" : "http://ns.inria.fr/ecocontrol/ontology",
-    "range" : "64",
+    "range" : "71",
     "label" : {
       "IRI-based" : "periodicity",
       "undefined" : "periodicity"
     },
-    "domain" : "54",
+    "domain" : "62",
     "comment" : {
       "undefined" : "The frequency or regularity of an event or process."
     },
     "attributes" : [ "object" ],
-    "id" : "76"
-  }, {
-    "iri" : "http://ns.inria.fr/ecocontrol/ontology/hostAnimal",
-    "baseIri" : "http://ns.inria.fr/ecocontrol/ontology",
-    "range" : "2",
-    "label" : {
-      "IRI-based" : "hostAnimal",
-      "undefined" : "host animal"
-    },
-    "superproperty" : [ "66" ],
-    "domain" : "52",
-    "comment" : {
-      "undefined" : "The animal that harbors another organism."
-    },
-    "attributes" : [ "object" ],
-    "id" : "73"
+    "id" : "81"
   }, {
     "iri" : "http://ns.inria.fr/ecocontrol/ontology/prey",
     "baseIri" : "http://ns.inria.fr/ecocontrol/ontology",
@@ -1256,23 +1297,38 @@
       "IRI-based" : "prey",
       "undefined" : "prey"
     },
-    "domain" : "22",
+    "domain" : "27",
     "attributes" : [ "object" ],
-    "id" : "77"
+    "id" : "82"
+  }, {
+    "iri" : "http://ns.inria.fr/ecocontrol/ontology/hostAnimal",
+    "baseIri" : "http://ns.inria.fr/ecocontrol/ontology",
+    "range" : "2",
+    "label" : {
+      "IRI-based" : "hostAnimal",
+      "undefined" : "host animal"
+    },
+    "superproperty" : [ "73" ],
+    "domain" : "60",
+    "comment" : {
+      "undefined" : "The animal that harbors another organism."
+    },
+    "attributes" : [ "object" ],
+    "id" : "79"
   }, {
     "iri" : "http://ns.inria.fr/ecocontrol/ontology/sign",
     "baseIri" : "http://ns.inria.fr/ecocontrol/ontology",
-    "range" : "74",
+    "range" : "11",
     "label" : {
       "IRI-based" : "sign",
       "undefined" : "sign"
     },
-    "domain" : "32",
+    "domain" : "18",
     "comment" : {
-      "undefined" : "A symptom associated with a disorder or disease."
+      "undefined" : "A plant alteration (symptom or damage) associated with a condition."
     },
     "attributes" : [ "object" ],
-    "id" : "78"
+    "id" : "83"
   }, {
     "iri" : "http://ns.inria.fr/ecocontrol/ontology/commensal",
     "baseIri" : "http://ns.inria.fr/ecocontrol/ontology",
@@ -1281,11 +1337,11 @@
       "IRI-based" : "commensal",
       "undefined" : "commensal"
     },
-    "domain" : "26",
+    "domain" : "32",
     "comment" : {
       "undefined" : "The organism that benefits from the relationship."
     },
     "attributes" : [ "object" ],
-    "id" : "79"
+    "id" : "84"
   } ]
 }

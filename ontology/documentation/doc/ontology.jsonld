@@ -9,13 +9,13 @@
     } ]
   } ]
 }, {
-  "@id" : "_:genid10",
+  "@id" : "_:genid11",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2002/07/owl#unionOf" : [ {
     "@list" : [ {
       "@id" : "http://ns.inria.fr/ecocontrol/ontology/Attacks"
     }, {
-      "@id" : "http://ns.inria.fr/ecocontrol/ontology/BioticDisorder"
+      "@id" : "http://ns.inria.fr/ecocontrol/ontology/BioticCondition"
     }, {
       "@id" : "http://ns.inria.fr/ecocontrol/ontology/IsHostPlantOf"
     }, {
@@ -23,7 +23,7 @@
     } ]
   } ]
 }, {
-  "@id" : "_:genid15",
+  "@id" : "_:genid16",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2002/07/owl#unionOf" : [ {
     "@list" : [ {
@@ -33,7 +33,7 @@
     } ]
   } ]
 }, {
-  "@id" : "_:genid18",
+  "@id" : "_:genid19",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2002/07/owl#unionOf" : [ {
     "@list" : [ {
@@ -43,7 +43,7 @@
     } ]
   } ]
 }, {
-  "@id" : "_:genid21",
+  "@id" : "_:genid22",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2002/07/owl#unionOf" : [ {
     "@list" : [ {
@@ -57,13 +57,15 @@
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2002/07/owl#unionOf" : [ {
     "@list" : [ {
-      "@id" : "http://ns.inria.fr/ecocontrol/ontology/AbioticDisorder"
+      "@id" : "http://ns.inria.fr/ecocontrol/ontology/AbioticCondition"
     }, {
       "@id" : "http://ns.inria.fr/ecocontrol/ontology/Affliction"
+    }, {
+      "@id" : "http://ns.inria.fr/ecocontrol/ontology/BioticCondition"
     } ]
   } ]
 }, {
-  "@id" : "_:genid7",
+  "@id" : "_:genid8",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2002/07/owl#unionOf" : [ {
     "@list" : [ {
@@ -76,13 +78,13 @@
   "@id" : "http://ns.inria.fr/ecocontrol/ontology/",
   "@type" : [ "http://www.w3.org/2002/07/owl#Ontology" ]
 }, {
-  "@id" : "http://ns.inria.fr/ecocontrol/ontology/AbioticDisorder",
+  "@id" : "http://ns.inria.fr/ecocontrol/ontology/AbioticCondition",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
-    "@value" : "An abiotic factor causes a disorder for a plant (or a plant part, possibly at a development stage)."
+    "@value" : "An abiotic factor causes a condition for a plant (or a plant part, possibly at a development stage). The condition may be a disorder or a simple damage."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
-    "@value" : "abiotic disorder"
+    "@value" : "abiotic condition"
   } ],
   "http://www.w3.org/2004/02/skos/core#example" : [ {
     "@value" : "The leaves burned/dried because of frost."
@@ -102,7 +104,7 @@
   "@id" : "http://ns.inria.fr/ecocontrol/ontology/Affliction",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
-    "@value" : "An affliction is the result of a disorder or disease that affects a plant (or a plant part, possibly at a development stage) and eventually kills it or not."
+    "@value" : "An affliction is the result of an unhealthy condition (disease, disorder, or non-pathological condition) that affects a plant (or a plant part, possibly at a development stage) and eventually kills it or not."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@value" : "affliction"
@@ -127,18 +129,39 @@
     "@value" : "The larvae of the Eastern pine shoot borer feed on Pinus species, mainly Pinus strobus and Pinus sylvestris."
   } ]
 }, {
-  "@id" : "http://ns.inria.fr/ecocontrol/ontology/BioticDisorder",
+  "@id" : "http://ns.inria.fr/ecocontrol/ontology/BioticCondition",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
-    "@value" : "An animal or a microbe (possibly at a development stage) causes a disease for a host plant (or a plant part, possibly at a development stage). Constraint: either the disease or the plant must be explicitly known (both cannot be anonymous at the same time)."
+    "@value" : "An organism (possibly at a development stage) causes a condition for a host plant (or a plant part, possibly at a development stage). The condition may be a disease or a simple damage. Constraint: either the condition or the plant must be explicitly known (both cannot be anonymous at the same time)."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
-    "@value" : "biotic disorder"
+    "@value" : "biotic condition"
   } ],
   "http://www.w3.org/2004/02/skos/core#example" : [ {
     "@value" : "The citrus mite causes acoriosis of the lemon tree."
   }, {
     "@value" : "Xylella fastidiosa causes Pierce's disease of the grapevine."
+  } ]
+}, {
+  "@id" : "http://ns.inria.fr/ecocontrol/ontology/Condition",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@value" : "State of a plant (or a plant part, possibly at a development stage) that deviates from the healthy state. It may be a disease or a disorder, but may also be a simple local damage."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@value" : "condition"
+  } ]
+}, {
+  "@id" : "http://ns.inria.fr/ecocontrol/ontology/Damage",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@value" : "Alteration resulting from an attack (e.g. a lesion, a blister) or an abiotic factor, but that does not lead to a pathological state."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@value" : "damage"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://ns.inria.fr/ecocontrol/ontology/PlantAlteration"
   } ]
 }, {
   "@id" : "http://ns.inria.fr/ecocontrol/ontology/DevelopmentStage",
@@ -159,16 +182,19 @@
     "@value" : "disease"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
-    "@id" : "http://ns.inria.fr/ecocontrol/ontology/Disorder"
+    "@id" : "http://ns.inria.fr/ecocontrol/ontology/Condition"
   } ]
 }, {
   "@id" : "http://ns.inria.fr/ecocontrol/ontology/Disorder",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
-    "@value" : "Pathological state resulting from a biotic cause (disease) or an abiotic or physiological cause (nutritional disorder, drought)."
+    "@value" : "Pathological state resulting from an abiotic or physiological cause."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@value" : "disorder"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://ns.inria.fr/ecocontrol/ontology/Condition"
   } ]
 }, {
   "@id" : "http://ns.inria.fr/ecocontrol/ontology/IsAlternativeHostPlantOf",
@@ -354,7 +380,7 @@
   "@id" : "http://ns.inria.fr/ecocontrol/ontology/Manifestation",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
-    "@value" : "A symptom is the manifestation of a disorder or disease for a particular plant (or a plant part, possibly at a development stage)."
+    "@value" : "A plant alteration (symptom or damage) is the manifestation of a condition for a particular plant (or a plant part, possibly at a development stage). A symptom is the manifestation of a disease or disorder, whereas a damage is the manifestation of an unhealthy state that is not necessarily pathological."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@value" : "manifestation"
@@ -368,10 +394,19 @@
   "@id" : "http://ns.inria.fr/ecocontrol/ontology/Periodicity",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
-    "@value" : "A period of time, e.g. a seasonal, a month of the year, or other type of repetition."
+    "@value" : "Broad term denoting a period of time, e.g. a season, a month of the year, or other type of repetition, but also a refuge function like overwintering, aestivation, diapause."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@value" : "time periodicity"
+  } ]
+}, {
+  "@id" : "http://ns.inria.fr/ecocontrol/ontology/PlantAlteration",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@value" : "A plant alteration is either a symptom, i.e. the observable manifestation of a disease or disorder, or a damage, i.e. an alteration that does not necessarily lead to a pathological state."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@value" : "plant alteration"
   } ]
 }, {
   "@id" : "http://ns.inria.fr/ecocontrol/ontology/PlantOrPlantPart",
@@ -383,7 +418,7 @@
     "@value" : "plant or plant part"
   } ],
   "http://www.w3.org/2002/07/owl#equivalentClass" : [ {
-    "@id" : "_:genid21"
+    "@id" : "_:genid22"
   } ]
 }, {
   "@id" : "http://ns.inria.fr/ecocontrol/ontology/PlantPart",
@@ -413,10 +448,13 @@
   "@id" : "http://ns.inria.fr/ecocontrol/ontology/Symptom",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
-    "@value" : "A sign of a disease or disorder."
+    "@value" : "Observable manifestation of a disease or a disorder."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@value" : "symptom"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://ns.inria.fr/ecocontrol/ontology/PlantAlteration"
   } ]
 }, {
   "@id" : "http://ns.inria.fr/ecocontrol/ontology/Taxon",
@@ -458,10 +496,10 @@
   "@id" : "http://ns.inria.fr/ecocontrol/ontology/agent",
   "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
-    "@value" : "The organism causing a disease."
+    "@value" : "The organism (possibly at a development stage) causing a condition."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
-    "@id" : "http://ns.inria.fr/ecocontrol/ontology/BioticDisorder"
+    "@id" : "http://ns.inria.fr/ecocontrol/ontology/BioticCondition"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@value" : "agent"
@@ -488,10 +526,10 @@
   "@id" : "http://ns.inria.fr/ecocontrol/ontology/cause",
   "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
-    "@value" : "The abiotic factor that causes a disorder."
+    "@value" : "The abiotic factor that causes a condition."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
-    "@id" : "http://ns.inria.fr/ecocontrol/ontology/AbioticDisorder"
+    "@id" : "http://ns.inria.fr/ecocontrol/ontology/AbioticCondition"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@value" : "cause"
@@ -515,34 +553,34 @@
     "@id" : "http://ns.inria.fr/ecocontrol/ontology/Taxon"
   } ]
 }, {
-  "@id" : "http://ns.inria.fr/ecocontrol/ontology/disease",
+  "@id" : "http://ns.inria.fr/ecocontrol/ontology/condition",
   "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
-    "@value" : "The disease caused by an organism to a plant."
-  } ],
-  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
-    "@id" : "http://ns.inria.fr/ecocontrol/ontology/BioticDisorder"
-  } ],
-  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
-    "@value" : "disease"
-  } ],
-  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
-    "@id" : "http://ns.inria.fr/ecocontrol/ontology/Disease"
-  } ]
-}, {
-  "@id" : "http://ns.inria.fr/ecocontrol/ontology/disorder",
-  "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
-  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
-    "@value" : "A disorder resulting from an affliction or abiotic factor."
+    "@value" : "The plant health condition involved in an affliction, caused by a biotic or abiotic factor."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
     "@id" : "_:genid4"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
-    "@value" : "disorder"
+    "@value" : "condition"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
-    "@id" : "http://ns.inria.fr/ecocontrol/ontology/Disorder"
+    "@id" : "http://ns.inria.fr/ecocontrol/ontology/Condition"
+  } ]
+}, {
+  "@id" : "http://ns.inria.fr/ecocontrol/ontology/diagnosis",
+  "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@value" : "A condition diagnosed from the manifestation of a plant alteration."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
+    "@id" : "http://ns.inria.fr/ecocontrol/ontology/Manifestation"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@value" : "has diagnosis"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "http://ns.inria.fr/ecocontrol/ontology/Condition"
   } ]
 }, {
   "@id" : "http://ns.inria.fr/ecocontrol/ontology/enemy",
@@ -572,28 +610,13 @@
     "@id" : "http://ns.inria.fr/ecocontrol/ontology/Taxon"
   } ]
 }, {
-  "@id" : "http://ns.inria.fr/ecocontrol/ontology/hasDiagnosis",
-  "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
-  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
-    "@value" : "A disorder or disease diagnosed for the manifestation of a symptom."
-  } ],
-  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
-    "@id" : "http://ns.inria.fr/ecocontrol/ontology/Manifestation"
-  } ],
-  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
-    "@value" : "has diagnosis"
-  } ],
-  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
-    "@id" : "http://ns.inria.fr/ecocontrol/ontology/Disorder"
-  } ]
-}, {
   "@id" : "http://ns.inria.fr/ecocontrol/ontology/hasLethality",
   "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@value" : "To be completed"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
-    "@id" : "_:genid18"
+    "@id" : "_:genid19"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@value" : "has lethality"
@@ -635,7 +658,7 @@
     "@value" : "The animal that harbors another organism."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
-    "@id" : "_:genid7"
+    "@id" : "_:genid8"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@value" : "host animal"
@@ -653,7 +676,7 @@
     "@value" : "The plant that harbors another organism."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
-    "@id" : "_:genid10"
+    "@id" : "_:genid11"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@value" : "host plant"
@@ -695,7 +718,7 @@
     "@value" : "The plant (or a plant part) that is affected by an abiotic factor."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
-    "@id" : "http://ns.inria.fr/ecocontrol/ontology/AbioticDisorder"
+    "@id" : "http://ns.inria.fr/ecocontrol/ontology/AbioticCondition"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@value" : "object"
@@ -746,7 +769,7 @@
     "@value" : "The frequency or regularity of an event or process."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
-    "@id" : "_:genid15"
+    "@id" : "_:genid16"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@value" : "periodicity"
@@ -797,7 +820,7 @@
   "@id" : "http://ns.inria.fr/ecocontrol/ontology/sign",
   "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
-    "@value" : "A symptom associated with a disorder or disease."
+    "@value" : "A plant alteration (symptom or damage) associated with a condition."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
     "@id" : "http://ns.inria.fr/ecocontrol/ontology/Manifestation"
@@ -806,7 +829,7 @@
     "@value" : "sign"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
-    "@id" : "http://ns.inria.fr/ecocontrol/ontology/Symptom"
+    "@id" : "http://ns.inria.fr/ecocontrol/ontology/PlantAlteration"
   } ]
 }, {
   "@id" : "http://ns.inria.fr/ecocontrol/ontology/stageOf",
