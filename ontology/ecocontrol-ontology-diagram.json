@@ -1,0 +1,733 @@
+{
+  "ontoink_view": 1,
+  "saved": "2026-12-11T16:59:48.659Z",
+  "ontology": {
+    "fingerprint": "19ngd2y-53",
+    "nodes": 53,
+    "title": ""
+  },
+  "level": 6,
+  "show": {
+    "classes": true,
+    "hierarchy": true,
+    "rdfType": true,
+    "instances": true,
+    "objectProps": true,
+    "annotations": true,
+    "restrictions": true,
+    "shacl": true,
+    "dataProps": true,
+    "inferred": true
+  },
+  "group": true,
+  "style": "ontoink",
+  "layout": {
+    "algorithm": "stratified",
+    "params": {
+      "stratified": {
+        "aspect": "fit",
+        "hierarchy": "rdfs:subClassOf, skos:broader, ^skos:narrower",
+        "instances": "under-class",
+        "floor": 9,
+        "maxCols": 0,
+        "nodeGap": 14,
+        "levelGap": 34,
+        "bandGap": 60
+      },
+      "dagre": {
+        "rankDir": "BT",
+        "ranker": "network-simplex",
+        "nodeSep": 60,
+        "rankSep": 80,
+        "edgeSep": 20
+      },
+      "cose": {
+        "nodeRepulsion": 8000,
+        "idealEdgeLength": 80,
+        "gravity": 1,
+        "numIter": 1000,
+        "componentSpacing": 40
+      },
+      "circle": {
+        "spacingFactor": 1,
+        "avoidOverlap": true
+      },
+      "concentric": {
+        "levelWidth": 2,
+        "minNodeSpacing": 10,
+        "spacingFactor": 1
+      },
+      "breadthfirst": {
+        "directed": false,
+        "circle": false,
+        "spacingFactor": 1.25
+      },
+      "grid": {
+        "spacingFactor": 1,
+        "avoidOverlap": true,
+        "condense": false
+      }
+    }
+  },
+  "pinned": {
+    "http://ns.inria.fr/ecocontrol/ontology/Affliction": [
+      540,
+      265
+    ],
+    "http://ns.inria.fr/ecocontrol/ontology/Manifestation": [
+      371,
+      265
+    ],
+    "http://ns.inria.fr/ecocontrol/ontology/BioticCondition": [
+      860,
+      265
+    ],
+    "http://ns.inria.fr/ecocontrol/ontology/AbioticCondition": [
+      1055,
+      265
+    ],
+    "http://ns.inria.fr/ecocontrol/ontology/PreysOn": [
+      346,
+      1013
+    ],
+    "http://ns.inria.fr/ecocontrol/ontology/IsNaturalEnemyOf": [
+      330,
+      938
+    ],
+    "http://ns.inria.fr/ecocontrol/ontology/IsParasiteOf": [
+      473,
+      1014
+    ],
+    "http://ns.inria.fr/ecocontrol/ontology/IsHyperParasiteOf": [
+      478,
+      1078
+    ],
+    "http://ns.inria.fr/ecocontrol/ontology/IsParasitoidOf": [
+      213,
+      1014
+    ],
+    "http://ns.inria.fr/ecocontrol/ontology/IsHyperParasitoidOf": [
+      221,
+      1077
+    ],
+    "http://ns.inria.fr/ecocontrol/ontology/IsVectorOf": [
+      1426,
+      652
+    ],
+    "http://ns.inria.fr/ecocontrol/ontology/IsCommensalOf": [
+      1426,
+      747
+    ],
+    "http://ns.inria.fr/ecocontrol/ontology/IsRefugeOf": [
+      1485,
+      1028
+    ],
+    "http://ns.inria.fr/ecocontrol/ontology/IsHostPlantOf": [
+      1349,
+      933
+    ],
+    "http://ns.inria.fr/ecocontrol/ontology/IsReservoirOf": [
+      1209,
+      1031
+    ],
+    "http://ns.inria.fr/ecocontrol/ontology/IsBeneficialPlantOf": [
+      1250,
+      1095
+    ],
+    "http://ns.inria.fr/ecocontrol/ontology/IsPrimaryHostPlantOf": [
+      1467,
+      1095
+    ],
+    "http://ns.inria.fr/ecocontrol/ontology/IsAlternativeHostPlantOf": [
+      1355,
+      1146
+    ],
+    "http://ns.inria.fr/ecocontrol/ontology/Disease": [
+      569,
+      634
+    ],
+    "http://ns.inria.fr/ecocontrol/ontology/Condition": [
+      514,
+      538
+    ],
+    "http://ns.inria.fr/ecocontrol/ontology/Disorder": [
+      454,
+      634
+    ],
+    "http://ns.inria.fr/ecocontrol/ontology/Symptom": [
+      312,
+      631
+    ],
+    "http://ns.inria.fr/ecocontrol/ontology/PlantAlteration": [
+      249,
+      540
+    ],
+    "http://ns.inria.fr/ecocontrol/ontology/Damage": [
+      191,
+      630
+    ],
+    "http://ns.inria.fr/ecocontrol/ontology/TaxonInStage": [
+      763,
+      994
+    ],
+    "http://ns.inria.fr/ecocontrol/ontology/Taxon": [
+      710,
+      732
+    ],
+    "http://ns.inria.fr/ecocontrol/ontology/condition": [
+      600,
+      400
+    ],
+    "http://ns.inria.fr/ecocontrol/ontology/affects": [
+      474,
+      400
+    ],
+    "http://ns.inria.fr/ecocontrol/ontology/PlantOrPlantPart": [
+      884,
+      576
+    ],
+    "http://ns.inria.fr/ecocontrol/ontology/sign": [
+      246,
+      400
+    ],
+    "http://ns.inria.fr/ecocontrol/ontology/diagnosis": [
+      362,
+      400
+    ],
+    "http://ns.inria.fr/ecocontrol/ontology/agent": [
+      841,
+      400
+    ],
+    "http://ns.inria.fr/ecocontrol/ontology/host": [
+      1048,
+      695
+    ],
+    "http://ns.inria.fr/ecocontrol/ontology/hostPlant": [
+      969,
+      400
+    ],
+    "http://ns.inria.fr/ecocontrol/ontology/hostAnimal": [
+      1054,
+      830
+    ],
+    "http://ns.inria.fr/ecocontrol/ontology/cause": [
+      1220,
+      400
+    ],
+    "http://ns.inria.fr/ecocontrol/ontology/AbioticFactor": [
+      1381,
+      507
+    ],
+    "http://ns.inria.fr/ecocontrol/ontology/object": [
+      1103,
+      400
+    ],
+    "http://ns.inria.fr/ecocontrol/ontology/pest": [
+      720,
+      400
+    ],
+    "http://ns.inria.fr/ecocontrol/ontology/Attacks": [
+      691,
+      265
+    ],
+    "http://ns.inria.fr/ecocontrol/ontology/commensal": [
+      1053,
+      763
+    ],
+    "http://ns.inria.fr/ecocontrol/ontology/vector": [
+      1024,
+      701
+    ],
+    "http://ns.inria.fr/ecocontrol/ontology/transmitted": [
+      1007,
+      634
+    ],
+    "http://ns.inria.fr/ecocontrol/ontology/harbored": [
+      1057,
+      937
+    ],
+    "http://ns.inria.fr/ecocontrol/ontology/beneficiary": [
+      1005,
+      1094
+    ],
+    "http://ns.inria.fr/ecocontrol/ontology/enemy": [
+      493,
+      773
+    ],
+    "http://ns.inria.fr/ecocontrol/ontology/target": [
+      540,
+      849
+    ],
+    "http://ns.inria.fr/ecocontrol/ontology/stageOf": [
+      632,
+      938
+    ],
+    "http://ns.inria.fr/ecocontrol/ontology/hasStage": [
+      765,
+      1080
+    ],
+    "http://ns.inria.fr/ecocontrol/ontology/DevelopmentStage": [
+      763,
+      1167
+    ],
+    "http://ns.inria.fr/ecocontrol/ontology/partOf": [
+      883,
+      759
+    ],
+    "http://ns.inria.fr/ecocontrol/ontology/PlantPart": [
+      1049,
+      809
+    ],
+    "http://www.w3.org/2002/07/owl#Class": [
+      -157,
+      243
+    ],
+    "_grp_eco": [
+      50,
+      28
+    ]
+  },
+  "pinnedByLayout": {
+    "dagre": {},
+    "stratified": {
+      "http://ns.inria.fr/ecocontrol/ontology/Affliction": [
+        540,
+        265
+      ],
+      "http://ns.inria.fr/ecocontrol/ontology/Manifestation": [
+        371,
+        265
+      ],
+      "http://ns.inria.fr/ecocontrol/ontology/BioticCondition": [
+        860,
+        265
+      ],
+      "http://ns.inria.fr/ecocontrol/ontology/AbioticCondition": [
+        1055,
+        265
+      ],
+      "http://ns.inria.fr/ecocontrol/ontology/PreysOn": [
+        346,
+        1013
+      ],
+      "http://ns.inria.fr/ecocontrol/ontology/IsNaturalEnemyOf": [
+        330,
+        938
+      ],
+      "http://ns.inria.fr/ecocontrol/ontology/IsParasiteOf": [
+        473,
+        1014
+      ],
+      "http://ns.inria.fr/ecocontrol/ontology/IsHyperParasiteOf": [
+        478,
+        1078
+      ],
+      "http://ns.inria.fr/ecocontrol/ontology/IsParasitoidOf": [
+        213,
+        1014
+      ],
+      "http://ns.inria.fr/ecocontrol/ontology/IsHyperParasitoidOf": [
+        221,
+        1077
+      ],
+      "http://ns.inria.fr/ecocontrol/ontology/IsVectorOf": [
+        1426,
+        652
+      ],
+      "http://ns.inria.fr/ecocontrol/ontology/IsCommensalOf": [
+        1426,
+        747
+      ],
+      "http://ns.inria.fr/ecocontrol/ontology/IsRefugeOf": [
+        1485,
+        1028
+      ],
+      "http://ns.inria.fr/ecocontrol/ontology/IsHostPlantOf": [
+        1349,
+        933
+      ],
+      "http://ns.inria.fr/ecocontrol/ontology/IsReservoirOf": [
+        1209,
+        1031
+      ],
+      "http://ns.inria.fr/ecocontrol/ontology/IsBeneficialPlantOf": [
+        1250,
+        1095
+      ],
+      "http://ns.inria.fr/ecocontrol/ontology/IsPrimaryHostPlantOf": [
+        1467,
+        1095
+      ],
+      "http://ns.inria.fr/ecocontrol/ontology/IsAlternativeHostPlantOf": [
+        1355,
+        1146
+      ],
+      "http://ns.inria.fr/ecocontrol/ontology/Disease": [
+        569,
+        634
+      ],
+      "http://ns.inria.fr/ecocontrol/ontology/Condition": [
+        514,
+        538
+      ],
+      "http://ns.inria.fr/ecocontrol/ontology/Disorder": [
+        454,
+        634
+      ],
+      "http://ns.inria.fr/ecocontrol/ontology/Symptom": [
+        312,
+        631
+      ],
+      "http://ns.inria.fr/ecocontrol/ontology/PlantAlteration": [
+        249,
+        540
+      ],
+      "http://ns.inria.fr/ecocontrol/ontology/Damage": [
+        191,
+        630
+      ],
+      "http://ns.inria.fr/ecocontrol/ontology/TaxonInStage": [
+        763,
+        994
+      ],
+      "http://ns.inria.fr/ecocontrol/ontology/Taxon": [
+        710,
+        732
+      ],
+      "http://ns.inria.fr/ecocontrol/ontology/condition": [
+        600,
+        400
+      ],
+      "http://ns.inria.fr/ecocontrol/ontology/affects": [
+        474,
+        400
+      ],
+      "http://ns.inria.fr/ecocontrol/ontology/PlantOrPlantPart": [
+        884,
+        576
+      ],
+      "http://ns.inria.fr/ecocontrol/ontology/sign": [
+        246,
+        400
+      ],
+      "http://ns.inria.fr/ecocontrol/ontology/diagnosis": [
+        362,
+        400
+      ],
+      "http://ns.inria.fr/ecocontrol/ontology/agent": [
+        841,
+        400
+      ],
+      "http://ns.inria.fr/ecocontrol/ontology/host": [
+        1048,
+        695
+      ],
+      "http://ns.inria.fr/ecocontrol/ontology/hostPlant": [
+        969,
+        400
+      ],
+      "http://ns.inria.fr/ecocontrol/ontology/hostAnimal": [
+        1054,
+        830
+      ],
+      "http://ns.inria.fr/ecocontrol/ontology/cause": [
+        1220,
+        400
+      ],
+      "http://ns.inria.fr/ecocontrol/ontology/AbioticFactor": [
+        1381,
+        507
+      ],
+      "http://ns.inria.fr/ecocontrol/ontology/object": [
+        1103,
+        400
+      ],
+      "http://ns.inria.fr/ecocontrol/ontology/pest": [
+        720,
+        400
+      ],
+      "http://ns.inria.fr/ecocontrol/ontology/Attacks": [
+        691,
+        265
+      ],
+      "http://ns.inria.fr/ecocontrol/ontology/commensal": [
+        1053,
+        763
+      ],
+      "http://ns.inria.fr/ecocontrol/ontology/vector": [
+        1024,
+        701
+      ],
+      "http://ns.inria.fr/ecocontrol/ontology/transmitted": [
+        1007,
+        634
+      ],
+      "http://ns.inria.fr/ecocontrol/ontology/harbored": [
+        1057,
+        937
+      ],
+      "http://ns.inria.fr/ecocontrol/ontology/beneficiary": [
+        1005,
+        1094
+      ],
+      "http://ns.inria.fr/ecocontrol/ontology/enemy": [
+        493,
+        773
+      ],
+      "http://ns.inria.fr/ecocontrol/ontology/target": [
+        540,
+        849
+      ],
+      "http://ns.inria.fr/ecocontrol/ontology/stageOf": [
+        632,
+        938
+      ],
+      "http://ns.inria.fr/ecocontrol/ontology/hasStage": [
+        765,
+        1080
+      ],
+      "http://ns.inria.fr/ecocontrol/ontology/DevelopmentStage": [
+        763,
+        1167
+      ],
+      "http://ns.inria.fr/ecocontrol/ontology/partOf": [
+        883,
+        759
+      ],
+      "http://ns.inria.fr/ecocontrol/ontology/PlantPart": [
+        1049,
+        809
+      ],
+      "http://www.w3.org/2002/07/owl#Class": [
+        -157,
+        243
+      ],
+      "_grp_eco": [
+        50,
+        28
+      ]
+    },
+    "cose": {},
+    "concentric": {
+      "http://ns.inria.fr/ecocontrol/ontology/Affliction": [
+        595,
+        -1328
+      ],
+      "http://ns.inria.fr/ecocontrol/ontology/Manifestation": [
+        806,
+        -1313
+      ],
+      "http://ns.inria.fr/ecocontrol/ontology/BioticCondition": [
+        1014,
+        -1270
+      ],
+      "http://ns.inria.fr/ecocontrol/ontology/AbioticCondition": [
+        1214,
+        -1199
+      ],
+      "http://ns.inria.fr/ecocontrol/ontology/PreysOn": [
+        1402,
+        -1102
+      ],
+      "http://ns.inria.fr/ecocontrol/ontology/IsNaturalEnemyOf": [
+        595,
+        -92
+      ],
+      "http://ns.inria.fr/ecocontrol/ontology/IsParasiteOf": [
+        897,
+        127
+      ],
+      "http://ns.inria.fr/ecocontrol/ontology/IsHyperParasiteOf": [
+        1575,
+        -979
+      ],
+      "http://ns.inria.fr/ecocontrol/ontology/IsParasitoidOf": [
+        782,
+        483
+      ],
+      "http://ns.inria.fr/ecocontrol/ontology/IsHyperParasitoidOf": [
+        1730,
+        -835
+      ],
+      "http://ns.inria.fr/ecocontrol/ontology/IsVectorOf": [
+        1864,
+        -670
+      ],
+      "http://ns.inria.fr/ecocontrol/ontology/IsCommensalOf": [
+        1974,
+        -489
+      ],
+      "http://ns.inria.fr/ecocontrol/ontology/IsRefugeOf": [
+        2059,
+        -295
+      ],
+      "http://ns.inria.fr/ecocontrol/ontology/IsHostPlantOf": [
+        595,
+        120
+      ],
+      "http://ns.inria.fr/ecocontrol/ontology/IsReservoirOf": [
+        2116,
+        -90
+      ],
+      "http://ns.inria.fr/ecocontrol/ontology/IsBeneficialPlantOf": [
+        2145,
+        120
+      ],
+      "http://ns.inria.fr/ecocontrol/ontology/IsPrimaryHostPlantOf": [
+        2145,
+        332
+      ],
+      "http://ns.inria.fr/ecocontrol/ontology/IsAlternativeHostPlantOf": [
+        2116,
+        542
+      ],
+      "http://ns.inria.fr/ecocontrol/ontology/Disease": [
+        2059,
+        746
+      ],
+      "http://ns.inria.fr/ecocontrol/ontology/Condition": [
+        408,
+        483
+      ],
+      "http://ns.inria.fr/ecocontrol/ontology/Disorder": [
+        1974,
+        940
+      ],
+      "http://ns.inria.fr/ecocontrol/ontology/Symptom": [
+        1864,
+        1121
+      ],
+      "http://ns.inria.fr/ecocontrol/ontology/PlantAlteration": [
+        292,
+        127
+      ],
+      "http://ns.inria.fr/ecocontrol/ontology/Damage": [
+        1730,
+        1286
+      ],
+      "http://ns.inria.fr/ecocontrol/ontology/TaxonInStage": [
+        1575,
+        1430
+      ],
+      "http://ns.inria.fr/ecocontrol/ontology/Taxon": [
+        1402,
+        1553
+      ],
+      "http://ns.inria.fr/ecocontrol/ontology/condition": [
+        1214,
+        1650
+      ],
+      "http://ns.inria.fr/ecocontrol/ontology/affects": [
+        1014,
+        1721
+      ],
+      "http://ns.inria.fr/ecocontrol/ontology/PlantOrPlantPart": [
+        806,
+        1764
+      ],
+      "http://ns.inria.fr/ecocontrol/ontology/sign": [
+        595,
+        1779
+      ],
+      "http://ns.inria.fr/ecocontrol/ontology/diagnosis": [
+        383,
+        1764
+      ],
+      "http://ns.inria.fr/ecocontrol/ontology/agent": [
+        176,
+        1721
+      ],
+      "http://ns.inria.fr/ecocontrol/ontology/host": [
+        -24,
+        1650
+      ],
+      "http://ns.inria.fr/ecocontrol/ontology/hostPlant": [
+        -212,
+        1553
+      ],
+      "http://ns.inria.fr/ecocontrol/ontology/hostAnimal": [
+        -385,
+        1430
+      ],
+      "http://ns.inria.fr/ecocontrol/ontology/cause": [
+        -540,
+        1286
+      ],
+      "http://ns.inria.fr/ecocontrol/ontology/AbioticFactor": [
+        -674,
+        1121
+      ],
+      "http://ns.inria.fr/ecocontrol/ontology/object": [
+        -784,
+        940
+      ],
+      "http://ns.inria.fr/ecocontrol/ontology/pest": [
+        -869,
+        746
+      ],
+      "http://ns.inria.fr/ecocontrol/ontology/Attacks": [
+        -926,
+        542
+      ],
+      "http://ns.inria.fr/ecocontrol/ontology/commensal": [
+        -955,
+        332
+      ],
+      "http://ns.inria.fr/ecocontrol/ontology/vector": [
+        -955,
+        120
+      ],
+      "http://ns.inria.fr/ecocontrol/ontology/transmitted": [
+        -926,
+        -90
+      ],
+      "http://ns.inria.fr/ecocontrol/ontology/harbored": [
+        -869,
+        -295
+      ],
+      "http://ns.inria.fr/ecocontrol/ontology/beneficiary": [
+        -784,
+        -489
+      ],
+      "http://ns.inria.fr/ecocontrol/ontology/enemy": [
+        -674,
+        -670
+      ],
+      "http://ns.inria.fr/ecocontrol/ontology/target": [
+        -540,
+        -835
+      ],
+      "http://ns.inria.fr/ecocontrol/ontology/stageOf": [
+        -385,
+        -979
+      ],
+      "http://ns.inria.fr/ecocontrol/ontology/hasStage": [
+        -212,
+        -1102
+      ],
+      "http://ns.inria.fr/ecocontrol/ontology/DevelopmentStage": [
+        -24,
+        -1199
+      ],
+      "http://ns.inria.fr/ecocontrol/ontology/partOf": [
+        176,
+        -1270
+      ],
+      "http://ns.inria.fr/ecocontrol/ontology/PlantPart": [
+        383,
+        -1313
+      ]
+    }
+  },
+  "folded": [],
+  "unfolded": [],
+  "satFolded": [],
+  "manualFolds": false,
+  "viewport": {
+    "zoom": 0.64347,
+    "pan": {
+      "x": -67,
+      "y": -112
+    }
+  }
+}

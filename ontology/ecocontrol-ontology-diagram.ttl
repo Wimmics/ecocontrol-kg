@@ -1,0 +1,191 @@
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+@prefix eco: <http://ns.inria.fr/ecocontrol/ontology/> .
+
+# WARNING: This is a modified version with INCORRECT OWL CONSTRUCTS (e.g. multiple domains/ranges) to be used for diagram generation only.
+
+eco: a owl:Ontology .
+
+# -----------------------------------------------------------
+# --- Relations between plants, conditions and alterations
+# -----------------------------------------------------------
+
+eco:Affliction rdfs:subClassOf owl:Class .
+
+eco:Manifestation rdfs:subClassOf owl:Class .
+
+eco:BioticCondition rdfs:subClassOf owl:Class .
+
+eco:AbioticCondition rdfs:subClassOf owl:Class .
+
+# -----------------------------------------------------------
+# --- Interactions insect-insect
+# -----------------------------------------------------------
+
+eco:PlantOrPlantPart a owl:Class .
+
+eco:IsNaturalEnemyOf a owl:Class .
+
+eco:PreysOn a owl:Class ;
+    rdfs:subClassOf eco:IsNaturalEnemyOf .
+
+eco:IsParasiteOf a owl:Class ;
+    rdfs:subClassOf eco:IsNaturalEnemyOf .
+
+eco:IsHyperParasiteOf a owl:Class ;
+    rdfs:subClassOf eco:IsParasiteOf .
+
+eco:IsParasitoidOf a owl:Class ;
+    rdfs:subClassOf eco:IsNaturalEnemyOf .
+
+eco:IsHyperParasitoidOf a owl:Class ;
+    rdfs:subClassOf eco:IsParasitoidOf .
+
+eco:IsCommensalOf a owl:Class .
+
+eco:IsVectorOf a owl:Class ;
+    rdfs:subClassOf eco:IsCommensalOf .
+
+# -----------------------------------------------------------
+# --- Interactions insect-plant
+# -----------------------------------------------------------
+eco:Attacks a owl:Class .
+
+eco:IsHostPlantOf a owl:Class .
+
+eco:IsRefugeOf a owl:Class ;
+    rdfs:subClassOf eco:IsHostPlantOf .
+
+eco:IsReservoirOf a owl:Class ;
+    rdfs:subClassOf eco:IsHostPlantOf .
+
+eco:IsBeneficialPlantOf a owl:Class ;
+    rdfs:subClassOf eco:IsHostPlantOf .
+
+eco:IsPrimaryHostPlantOf a owl:Class ;
+    rdfs:subClassOf eco:IsHostPlantOf .
+
+eco:IsAlternativeHostPlantOf a owl:Class ;
+    rdfs:subClassOf eco:IsHostPlantOf .
+
+# -----------------------------------------------------------
+# --- Parameter classes
+# -----------------------------------------------------------
+
+eco:Condition a owl:Class .
+
+eco:Disease a owl:Class ;
+    rdfs:subClassOf eco:Condition .
+
+eco:Disorder a owl:Class ;
+    rdfs:subClassOf eco:Condition .
+
+eco:PlantAlteration a owl:Class .
+
+eco:Symptom a owl:Class ;
+    rdfs:subClassOf eco:PlantAlteration .
+
+eco:Damage a owl:Class ;
+    rdfs:subClassOf eco:PlantAlteration .
+
+eco:Taxon a owl:Class .
+
+eco:TaxonInStage a owl:Class ;
+    rdfs:subClassOf eco:Taxon .
+
+eco:DevelopmentStage a owl:Class .
+
+eco:AbioticFactor a owl:Class .
+
+# -----------------------------------------------------------
+# --- Object Properties
+# -----------------------------------------------------------
+
+eco:condition a owl:ObjectProperty ;
+    rdfs:domain eco:Affliction, eco:BioticCondition,  eco:AbioticCondition ;
+    rdfs:range eco:Condition .
+
+eco:affects a owl:ObjectProperty ;
+    rdfs:domain eco:Affliction, eco:Manifestation ;
+    rdfs:range eco:PlantOrPlantPart .
+
+eco:sign a owl:ObjectProperty ;
+    rdfs:domain eco:Manifestation ;
+    rdfs:range eco:PlantAlteration .
+
+eco:diagnosis a owl:ObjectProperty ;
+    rdfs:domain eco:Manifestation ;
+    rdfs:range eco:Condition .
+
+eco:agent a owl:ObjectProperty ;
+    rdfs:domain eco:BioticCondition ;
+    rdfs:range eco:Taxon .
+
+eco:hostPlant a owl:ObjectProperty ;
+    rdfs:subPropertyOf eco:host ;
+    rdfs:domain eco:BioticCondition, eco:Attacks, eco:IsVectorOf, eco:IsHostPlantOf ;
+    rdfs:range eco:PlantOrPlantPart .
+
+eco:hostAnimal a owl:ObjectProperty ;
+    rdfs:subPropertyOf eco:host ;
+    rdfs:domain eco:IsNaturalEnemyOf, eco:IsCommensalOf ;
+    rdfs:range eco:Taxon .
+
+eco:cause a owl:ObjectProperty ;
+    rdfs:domain eco:AbioticCondition ;
+    rdfs:range eco:AbioticFactor .
+
+eco:object a owl:ObjectProperty ;
+    rdfs:domain eco:AbioticCondition ;
+    rdfs:range eco:PlantOrPlantPart .
+
+eco:pest a owl:ObjectProperty ;
+    rdfs:domain eco:Attacks ;
+    rdfs:range eco:Taxon .
+
+eco:commensal a owl:ObjectProperty ;
+    rdfs:domain eco:IsCommensalOf ;
+    rdfs:range eco:Taxon .
+
+eco:vector a owl:ObjectProperty ;
+    rdfs:domain eco:IsVectorOf ;
+    rdfs:range eco:Taxon .
+
+eco:transmitted a owl:ObjectProperty ;
+    rdfs:domain eco:IsVectorOf ;
+    rdfs:range eco:Taxon .
+
+eco:harbored a owl:ObjectProperty ;
+    rdfs:domain eco:IsHostPlantOf ;
+    rdfs:range eco:Taxon .
+
+eco:beneficiary a owl:ObjectProperty ;
+    rdfs:domain eco:IsBeneficialPlantOf ;
+    rdfs:range eco:Taxon .
+
+eco:enemy a owl:ObjectProperty ;
+    rdfs:domain eco:IsNaturalEnemyOf ;
+    rdfs:range eco:Taxon .
+
+eco:target a owl:ObjectProperty ;
+    rdfs:domain eco:IsNaturalEnemyOf ;
+    rdfs:range eco:Taxon .
+
+eco:stageOf a owl:ObjectProperty ;
+    rdfs:domain eco:TaxonInStage ;
+    rdfs:range eco:Taxon .
+
+eco:hasStage a owl:ObjectProperty ;
+    rdfs:domain eco:TaxonInStage ;
+    rdfs:range eco:DevelopmentStage .
+
+eco:partOf a owl:ObjectProperty ;
+    rdfs:domain eco:PlantPart ;
+    rdfs:range eco:Taxon .
+
+# -----------------------------------------------------------
+# --- Datatype Properties
+# -----------------------------------------------------------
