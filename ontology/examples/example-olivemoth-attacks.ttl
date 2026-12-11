@@ -6,6 +6,13 @@
 @prefix eco: <http://ns.inria.fr/ecocontrol/ontology/> .
 @prefix ecd: <http://ns.inria.fr/ecocontrol/data/> .
 
+
+# --- Ontology
+
+eco:TaxonInStage a owl:Class ;
+    rdfs:subClassOf eco:Taxon .
+
+
 # --- Taxa
 
 ecd:OleaEuropaea a eco:Taxon ;

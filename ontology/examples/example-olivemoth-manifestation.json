@@ -1,9 +1,9 @@
 {
   "ontoink_view": 1,
-  "saved": "2026-12-07T17:06:43.673Z",
+  "saved": "2026-12-11T09:05:29.873Z",
   "ontology": {
-    "fingerprint": "1bkoen5-22",
-    "nodes": 22,
+    "fingerprint": "1b3gbz0-26",
+    "nodes": 26,
     "title": ""
   },
   "level": 6,
@@ -103,16 +103,16 @@
       256
     ],
     "http://ns.inria.fr/ecocontrol/ontology/Disease": [
-      112,
-      -46
+      181,
+      35
     ],
     "http://ns.inria.fr/ecocontrol/data/Damage_FlowerFeeding": [
       204,
       260
     ],
     "http://ns.inria.fr/ecocontrol/ontology/Damage": [
-      159,
-      370
+      141,
+      393
     ],
     "http://ns.inria.fr/ecocontrol/data/OliveBud": [
       347,
@@ -139,12 +139,24 @@
       378
     ],
     "http://ns.inria.fr/ecocontrol/ontology/Condition": [
-      147,
-      -41
+      125,
+      -39
     ],
     "http://ns.inria.fr/ecocontrol/data/OliveMoth_Condition": [
       346,
       -42
+    ],
+    "http://ns.inria.fr/ecocontrol/ontology/Symptom": [
+      1,
+      393
+    ],
+    "http://ns.inria.fr/ecocontrol/ontology/PlantAlteration": [
+      62,
+      312
+    ],
+    "http://ns.inria.fr/ecocontrol/ontology/Disorder": [
+      57,
+      35
     ]
   },
   "pinnedByLayout": {
@@ -183,16 +195,16 @@
         256
       ],
       "http://ns.inria.fr/ecocontrol/ontology/Disease": [
-        112,
-        -46
+        181,
+        35
       ],
       "http://ns.inria.fr/ecocontrol/data/Damage_FlowerFeeding": [
         204,
         260
       ],
       "http://ns.inria.fr/ecocontrol/ontology/Damage": [
-        159,
-        370
+        141,
+        393
       ],
       "http://ns.inria.fr/ecocontrol/data/OliveBud": [
         347,
@@ -219,12 +231,24 @@
         378
       ],
       "http://ns.inria.fr/ecocontrol/ontology/Condition": [
-        147,
-        -41
+        125,
+        -39
       ],
       "http://ns.inria.fr/ecocontrol/data/OliveMoth_Condition": [
         346,
         -42
+      ],
+      "http://ns.inria.fr/ecocontrol/ontology/Symptom": [
+        1,
+        393
+      ],
+      "http://ns.inria.fr/ecocontrol/ontology/PlantAlteration": [
+        62,
+        312
+      ],
+      "http://ns.inria.fr/ecocontrol/ontology/Disorder": [
+        57,
+        35
       ]
     }
   },
@@ -235,8 +259,8 @@
   "viewport": {
     "zoom": 0.85203,
     "pan": {
-      "x": 89,
-      "y": 103
+      "x": 240,
+      "y": 93
     }
   }
 }

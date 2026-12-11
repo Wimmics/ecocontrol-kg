@@ -6,6 +6,23 @@
 @prefix eco: <http://ns.inria.fr/ecocontrol/ontology/> .
 @prefix ecd: <http://ns.inria.fr/ecocontrol/data/> .
 
+# --- Ontology
+
+eco:Disease a owl:Class ;
+    rdfs:subClassOf eco:Condition .
+
+eco:Disorder a owl:Class ;
+    rdfs:subClassOf eco:Condition .
+
+eco:PlantAlteration a owl:Class .
+
+eco:Symptom a owl:Class ;
+    rdfs:subClassOf eco:PlantAlteration .
+
+eco:Damage a owl:Class ;
+    rdfs:subClassOf eco:PlantAlteration .
+
+
 # --- Taxa
 
 ecd:OleaEuropaea a eco:Taxon ;

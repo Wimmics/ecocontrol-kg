@@ -1,9 +1,9 @@
 {
   "ontoink_view": 1,
-  "saved": "2026-12-07T17:01:28.337Z",
+  "saved": "2026-12-11T08:50:22.713Z",
   "ontology": {
-    "fingerprint": "2pphb2-14",
-    "nodes": 14,
+    "fingerprint": "1wk99vo-16",
+    "nodes": 16,
     "title": ""
   },
   "level": 6,
@@ -79,12 +79,12 @@
       481
     ],
     "http://ns.inria.fr/ecocontrol/ontology/Disease": [
-      592,
-      481
+      670,
+      621
     ],
     "http://ns.inria.fr/ecocontrol/ontology/Taxon": [
-      16,
-      586
+      -10,
+      588
     ],
     "http://ns.inria.fr/ecocontrol/data/PraysOleae": [
       240,
@@ -99,8 +99,8 @@
       342
     ],
     "http://ns.inria.fr/ecocontrol/ontology/BioticCondition": [
-      501,
-      342
+      483,
+      340
     ],
     "http://ns.inria.fr/ecocontrol/ontology/Afflication": [
       492,
@@ -115,8 +115,12 @@
       700
     ],
     "http://ns.inria.fr/ecocontrol/ontology/Condition": [
-      535,
-      544
+      599,
+      543
+    ],
+    "http://ns.inria.fr/ecocontrol/ontology/Disorder": [
+      541,
+      623
     ]
   },
   "pinnedByLayout": {
@@ -131,12 +135,12 @@
         481
       ],
       "http://ns.inria.fr/ecocontrol/ontology/Disease": [
-        592,
-        481
+        670,
+        621
       ],
       "http://ns.inria.fr/ecocontrol/ontology/Taxon": [
-        16,
-        586
+        -10,
+        588
       ],
       "http://ns.inria.fr/ecocontrol/data/PraysOleae": [
         240,
@@ -151,8 +155,8 @@
         342
       ],
       "http://ns.inria.fr/ecocontrol/ontology/BioticCondition": [
-        501,
-        342
+        483,
+        340
       ],
       "http://ns.inria.fr/ecocontrol/ontology/Afflication": [
         492,
@@ -167,8 +171,12 @@
         700
       ],
       "http://ns.inria.fr/ecocontrol/ontology/Condition": [
-        535,
-        544
+        599,
+        543
+      ],
+      "http://ns.inria.fr/ecocontrol/ontology/Disorder": [
+        541,
+        623
       ]
     }
   },
@@ -177,10 +185,10 @@
   "satFolded": [],
   "manualFolds": false,
   "viewport": {
-    "zoom": 0.95227,
+    "zoom": 1.1055,
     "pan": {
-      "x": 217,
-      "y": -259
+      "x": 215,
+      "y": -294
     }
   }
 }

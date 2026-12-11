@@ -6,6 +6,25 @@
 @prefix eco: <http://ns.inria.fr/ecocontrol/ontology/> .
 @prefix ecd: <http://ns.inria.fr/ecocontrol/data/> .
 
+# --- Ontology
+
+eco:IsNaturalEnemyOf a owl:Class .
+
+eco:PreysOn a owl:Class ;
+    rdfs:subClassOf eco:IsNaturalEnemyOf .
+
+eco:IsParasiteOf a owl:Class ;
+    rdfs:subClassOf eco:IsNaturalEnemyOf .
+
+eco:IsHyperParasiteOf a owl:Class ;
+    rdfs:subClassOf eco:IsParasiteOf .
+
+eco:IsParasitoidOf a owl:Class ;
+    rdfs:subClassOf eco:IsNaturalEnemyOf .
+
+eco:IsHyperParasitoidOf a owl:Class ;
+    rdfs:subClassOf eco:IsParasitoidOf .
+
 # --- Taxa
 
 ecd:PraysOleae a eco:Taxon ;

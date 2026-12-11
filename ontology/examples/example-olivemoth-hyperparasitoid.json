@@ -1,9 +1,9 @@
 {
   "ontoink_view": 1,
-  "saved": "2026-11-25T08:47:54.316Z",
+  "saved": "2026-12-11T09:00:41.312Z",
   "ontology": {
-    "fingerprint": "10v7an3-21",
-    "nodes": 21,
+    "fingerprint": "1te9tl1-20",
+    "nodes": 20,
     "title": ""
   },
   "level": 6,
@@ -75,8 +75,8 @@
       7
     ],
     "http://ns.inria.fr/ecocontrol/ontology/IsParasitoidOf": [
-      99,
-      7
+      77,
+      10
     ],
     "http://ns.inria.fr/ecocontrol/data/AgeniaspisFuscicollis": [
       11,
@@ -109,6 +109,26 @@
     "http://ns.inria.fr/ecocontrol/ontology/DevelopmentStage": [
       512,
       331
+    ],
+    "http://ns.inria.fr/ecocontrol/ontology/IsHyperParasitoidOf": [
+      78,
+      85
+    ],
+    "http://ns.inria.fr/ecocontrol/ontology/IsHyperParasiteOf": [
+      -96,
+      86
+    ],
+    "http://ns.inria.fr/ecocontrol/ontology/IsParasiteOf": [
+      -98,
+      10
+    ],
+    "http://ns.inria.fr/ecocontrol/ontology/IsNaturalEnemyOf": [
+      -86,
+      -87
+    ],
+    "http://ns.inria.fr/ecocontrol/ontology/PreysOn": [
+      -238,
+      11
     ]
   },
   "pinnedByLayout": {
@@ -118,8 +138,8 @@
         7
       ],
       "http://ns.inria.fr/ecocontrol/ontology/IsParasitoidOf": [
-        99,
-        7
+        77,
+        10
       ],
       "http://ns.inria.fr/ecocontrol/data/AgeniaspisFuscicollis": [
         11,
@@ -152,6 +172,26 @@
       "http://ns.inria.fr/ecocontrol/ontology/DevelopmentStage": [
         512,
         331
+      ],
+      "http://ns.inria.fr/ecocontrol/ontology/IsHyperParasitoidOf": [
+        78,
+        85
+      ],
+      "http://ns.inria.fr/ecocontrol/ontology/IsHyperParasiteOf": [
+        -96,
+        86
+      ],
+      "http://ns.inria.fr/ecocontrol/ontology/IsParasiteOf": [
+        -98,
+        10
+      ],
+      "http://ns.inria.fr/ecocontrol/ontology/IsNaturalEnemyOf": [
+        -86,
+        -87
+      ],
+      "http://ns.inria.fr/ecocontrol/ontology/PreysOn": [
+        -238,
+        11
       ]
     }
   },
@@ -160,10 +200,10 @@
   "satFolded": [],
   "manualFolds": false,
   "viewport": {
-    "zoom": 1.04764,
+    "zoom": 0.90243,
     "pan": {
-      "x": 133,
-      "y": 74
+      "x": 314,
+      "y": 152
     }
   }
 }
